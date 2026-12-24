@@ -119,6 +119,12 @@ def painel():
         md.append("| %s | %s | %s | %s | %s |" % (
             n.replace("|", "/"), c, "nao existe mais" if c not in la else "codigo repetido",
             la.get(c, "").replace("|", "/"), "; ".join("%s=%s" % (k, v.replace("|", "/")) for k, v in par)))
+    # linhas "procurar:nome" de candidatos.txt: canais que faltam na lista e podem existir no painel
+    for x in open("epg/candidatos.txt", encoding="utf-8").read().splitlines():
+        if x.startswith("procurar:"):
+            p = set(simples(x[9:]))
+            r = ["%s=%s" % (k, v) for k, v in la.items() if any(w.startswith(q) for q in p for w in simples(v))]
+            md += ["", "Procura por %s: %s" % (x[9:], "; ".join(r[:20]) or "nada")]
     return "\n".join(md) + "\n"
 
 
