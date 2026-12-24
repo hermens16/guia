@@ -11,9 +11,90 @@ FONTES = {
     "P": G + "LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.gz",
     "V": G + "LITUATUI/M3UPT/main/EPG/epg-vivoplay-br.xml.xz",
     "C": G + "limaalef/BrazilTVEPG/main/claro.xml",
+    "L": G + "BuddyChewChew/lg-playlist-generator/main/LG_Channels_EPG_output/LG_Channels_BR.xml",
 }
 # nome na lista = fonte:codigo da fonte (o primeiro com programacao vale)
 MAPA = """
+Veja+ TV=L:gpavj6000000012
+Canal GOAT=L:cnggo6000000012_BR
+Desimpedidos=L:br-offgrid_creative_plus_content_llc_desimpedidos_1
+GPTV=L:br-offgrid_creative_plus_content_llc_gptv_1
+Acelerados=L:br-offgrid_creative_plus_content_llc_acelerados_1
+Fuel TV=L:fueltvbr_fuelbr_BR
+People Are Awesome=L:br-jukin_peopleareawesome_international_4
+Glory Kickboxing=L:br-glorykickboxing_glorykickboxing_1
+World Billiards TV=L:newid_003
+Runtime=L:runrt6000002967
+Runtime Romance=L:runrt6000006804
+Runtime Ação=L:runrt6000004675
+Runtime Comédia=L:runrt6000004677
+Runtime Crime=L:runrt6000006802
+Runtime Família=L:runrt6000006806
+Sony One Cinema=L:br-spt_sonyoneclassicas_1
+Xumo Filmes Grátis=L:99992307
+Dark Matter TV Brasil=L:99992147
+Spark TV Luz e Amor=L:br-candlelightmedia_sparklightlove_3
+Sessão Trash=L:sessaotrash_amg00711c11_br
+Filmelier TV Vida Real=L:filmeliertvvidareal_fmvirl_BR
+Filmelier TV Esperança=L:filmeliertvesperana_espca_BR
+Filmelier TV Paixão=L:filmeliertvpaixo_paixao_BR
+Adrenalina Pura TV Terror=L:adrenalinapuratvhalloween_tvapt_BR
+The Chosen=L:thechosen_lgtcheng_BR
+Malhação Fast=L:malhao_mhlaco_BR
+Sony One Emoções=L:br-spt_sonyoneemocoes_1
+Heartland=L:heartland_amg00353c45_br
+FilmRise Séries Gratuitas=L:99992531
+Wedo TV Pele Selvagem=L:wedotvamorpielsalvajepor_wapispor_BR
+Misty=L:newid_233
+Romcom K-Drama=L:newid_232
+Minha Vênus=L:newid_205
+Herdeiros=L:newid_207
+Where Stars Land=L:newid_206
+Fatos Desconhecidos=L:br-offgrid_creative_plus_content_llc_fatosdesconhecidos_1
+Weather Spy=L:br-jukin_weatherspy_4
+Stingray Naturescape=L:StingrayA003
+ZenLife by Stingray=L:StingrayZEN-001
+Sato+=L:stosb6000000066_BR
+D.P.A. Fast=L:dpa_dpa_BR
+Winx Club TV=L:winxclubtv_amg27847c1_br
+Baby Einstein=L:99992129
+Cocobi=L:newid_104
+Kongsuni=L:newid_105
+Tobot=L:newid_106
+Robocar Poli=L:newid_230
+Qello Concerts=L:StingrayQELLO002
+Qwest TV=L:qwestjazzbr_qwjazbr_BR
+New KPop=L:wnew-br-newidco_newkid_1
+SMTown=L:newid_381_BR
+Show Champion=L:newid_037
+Trace Brasil=L:tracebrasil_tracebrazucabr_BR
+Stingray Hinos de Futebol=L:Stingray347ADS-PT
+Stingray Pop Adult=L:Stingray104ADS
+Stingray Hip Hop=L:Stingray133ADS
+Stingray Today's Latin Pop=L:Stingray190ADS
+Stingray Hit List=L:Stingray107ADS
+Stingray Remember the 80's=L:Stingray128ADS
+SBT News=L:sbtnews_sbtnews_BR
+CNN Brasil Money=L:cnnmoney_cnnmoney_BR
+Metrópoles TV=L:metropoles_metpo_BR
+AuriVerde Brasil=L:avbau6000000012_BR
+Superfinanças=L:spfrf6000000012_BR
+Kwai=L:kwakw6000000012_BR
+DiaTV=L:diatv_amg19706c1eng_BR
+Podpah TV=L:br-offgrid_creative_plus_content_llc_podpah_1
+TV Flow=L:gpfgr6000000021
+Manual do Mundo=L:br-offgrid_creative_plus_content_llc_manualdomundo_1
+Canal Like=L:cnlli6000000009
+Receitas Fast=L:receitasfast_recita_BR
+Travel Plus=L:trava6000000014_BR
+BR IN TV=L:brintv_brintv_BR
+WhE Play=L:br-offgrid_creative_plus_content_llc_wheplay_1
+TVPS=L:tvps_tvps_BR
+Fit Dance=L:br-offgrid_creative_plus_content_llc_fitdance_1
+Ubisoft TV Brasil=L:ublut6000000114_BR
+Good Game=L:br-offgrid_creative_plus_content_llc_goodgame_1
+BandNews FM | SP=L:bandnewsfm_bndnws_BR
+Cazé TV=L:cazetv3_cazliv_BR
 IMPERIAL TV - MA=M:br#tv-imperial
 TV PANTANAL - MT=M:br#tv-pantanal
 TV SÃO LUIS - MA=M:br#tv-s-o-luis
@@ -226,6 +307,9 @@ def capitalizar(s):
 
 
 def nome_bonito(nome):
+    letras = [c for c in nome if c.isalpha()]
+    if len(letras) > 3 and sum(c.isupper() for c in letras) / len(letras) < 0.8:
+        return nome
     s = capitalizar(re.sub(r",(?=[^\W\d])", ", ", nome).upper())
     s = s.replace("TV a Folha", "TV A Folha").replace("TV Tem ", "TV TEM ").replace("XXX a ", "XXX A ").replace("TV a Critica", "TV A Crítica")
     # sigla do estado no fim: "TV Brusque - SC"
@@ -278,7 +362,7 @@ def main(saida):
     mapa = {}
     for l in MAPA.strip().splitlines():
         nome, alvos = l.rsplit("=", 1)
-        mapa[slug(nome)] = [x for x in re.split(r" (?=[RMPVC]:)", alvos)]
+        mapa[slug(nome)] = [x for x in re.split(r" (?=[RMPVCL]:)", alvos)]
 
     canais, real, aviso = {}, 0, 0
     linhas = open("canais.m3u8", encoding="utf-8").read().splitlines()
@@ -293,7 +377,7 @@ def main(saida):
             cid, progs = slug(nome), {}
             for alvo in mapa[slug(nome)]:
                 novos = dados[alvo[0]].get(alvo[2:], {})
-                if sum(z > AGORA for z, _ in novos.values()) > 3:
+                if sum(z > AGORA for z, _ in novos.values()) > (0 if alvo[0] == "L" else 3):
                     # a primeira fonte tem prioridade; as outras so preenchem buracos
                     usados = [(a, v[0]) for a, v in progs.items()]
                     for a, v in novos.items():
