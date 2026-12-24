@@ -1,0 +1,62 @@
+name: Manutencao da lista
+
+on:
+  schedule:
+    - cron: "40 11 * * 1"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/manutencao.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - env:
+          TOKEN: ${{ github.token }}
+        run: |
+          mkdir saida
+          curl -sfL -o saida/estado.json "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/relatorio/estado.json" || rm -f saida/estado.json
+          python3 epg/verificar_links.py saida
+          cd saida
+          git init -q -b relatorio
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add .
+          git commit -q -m "Relatorio de links"
+          git push --force "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" relatorio
+
+  logos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - env:
+          TOKEN: ${{ github.token }}
+        run: |
+          pip install -q pillow
+          REPO="https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          # guarda as copias ja feitas e so acrescenta as novas
+          if git ls-remote --exit-code --heads "$REPO" logos; then
+            git clone -q --depth 1 -b logos "$REPO" saida
+          else
+            git clone -q --depth 1 -b logos https://github.com/hermens16/h.git saida
+          fi
+          python3 epg/espelhar_logos.py "$PWD/saida"
+          cd saida
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add .
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Copia das logos"
+          git push "$REPO" logos
