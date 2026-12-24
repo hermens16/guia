@@ -8353,7 +8353,7 @@ https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8
 https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tv-j-sid-ba" tvg-logo="https://i.imgur.com/yy8uBPW.png" group-title="VARIEDADES",TV J.SID - BA
 https://video05.logicahost.com.br/tvjsid/tvjsid/playlist.m3u8
-#EXTINF:-1 tvg-id="h-tv-aldeia-ac" tvg-name="TV Aldeia - AC" tvg-logo="https://i.imgur.com/rsfnv4Z.png" group-title="VARIEDADES",TV Aldeia - AC
+#EXTINF:-1 tvg-id="h-tv-aldeia-rj" tvg-name="TV Aldeia - RJ" tvg-logo="https://i.imgur.com/rsfnv4Z.png" group-title="VARIEDADES",TV Aldeia - RJ
 https://stmv1.samcast.com.br/giovane7843/giovane7843/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tv-maanaim-es" tvg-name="TV Maanaim - ES" tvg-logo="https://i.imgur.com/PZhdHvf.png" group-title="VARIEDADES",TV Maanaim - ES
 https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8
