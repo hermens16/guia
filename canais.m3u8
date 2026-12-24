@@ -7786,13 +7786,13 @@ https://d12e4o88jd8gex.cloudfront.net/out/v1/cea3de0b76ac4e82ab8ee0fd3f17ce12/in
 #EXTINF:-1 tvg-id="TVAPARECIDA" tvg-logo="https://i.imgur.com/NJCEHbQ.png" group-title="RELIGIOSO",TV Aparecida
 -
 #EXTINF:-1 tvg-id="h-tv-evangelizar" tvg-logo="https://i.imgur.com/wVPZqXa.png" group-title="RELIGIOSO",TV Evangelizar
-https://tvevangelizar.brasilstream.com.br/hls/tvevangelizar/index.m3u8
+https://df1.cdnsimba.com.br/bpk-tv/Df1_TVEVCTB2_HLS/hls/master.m3u8
 #EXTINF:-1 tvg-id="h-tv-imaculada" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/LOGO_TV_2019.png/500px-LOGO_TV_2019.png" group-title="RELIGIOSO",TV Imaculada
 https://video08.logicahost.com.br/redeimaculada/redeimaculada/playlist.m3u8
 #EXTINF:-1 tvg-id="PAIETERNO" tvg-logo="https://i.imgur.com/H5zWaCa.png" group-title="RELIGIOSO",TV Pai Eterno
 https://video09.logicahost.com.br/paieterno/paieterno/playlist.m3u8
 #EXTINF:-1 tvg-id="h-katholika" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/d09ec01cf270.png" group-title="RELIGIOSO",Katholika
-https://acesso.ecast.site:3743/live/katholikalive.m3u8
+https://video03.logicahost.com.br/katholika/katholika/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tv-paroquia-sao-joao-batista-sp" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/e2ca7c74bfb4.png" group-title="RELIGIOSO",TV Paróquia São João Batista - SP
 https://5cf4a2c2512a2.streamlock.net/sjbcampinas/sjbcampinas/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tv-santa-cruz" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/3a4b15c06f51dbc362a2cf204a7ce042.webp" group-title="RELIGIOSO",TV Santa Cruz
