@@ -79,3 +79,58 @@ md += ["## Fora do ar", "", tabela([x for x in ruins if x not in bloq]), "",
        "## Bloqueados no teste (podem funcionar no Brasil)", "", tabela(bloq), ""]
 open(os.path.join(pasta, "README.md"), "w", encoding="utf-8").write("\n".join(md))
 print(md[4])
+
+# ---- painel: confere se cada codigo da lista ainda existe la (nao abre video) ----
+def simples(s):
+    import unicodedata
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"\b(fhd|uhd|hd|sd|4k|h265|alt)\b|[^a-z0-9]+", " ", s).split()
+
+
+def painel():
+    base = "https://raw.githubusercontent.com/hermens16/h/main/"
+    script = abrir(base + "script.py", 10 ** 6)[2].decode()
+    lista = abrir(base + "h.m3u8", 10 ** 8)[2].decode("utf-8").splitlines()
+    endereco = re.search(r'URL_ORIGINAL = "([^"]+)"', script)[1]
+    la, nome = {}, ""
+    for x in abrir(endereco, 10 ** 9)[2].decode("utf-8", "ignore").splitlines():
+        if x.startswith("#EXTINF"):
+            nome = x.rsplit(",", 1)[-1].strip()
+        else:
+            m = re.search(r"/(\d+)(?:\.\w+)?$", x.strip())
+            if m and "/movie/" not in x and "/series/" not in x:
+                la[m[1]] = nome
+    itens = []
+    for a, b in zip(lista, lista[1:]):
+        m = PAINEL.search(b)
+        if a.startswith("#EXTINF") and m and '"EVENTOS"' not in a:
+            itens.append((a.split('",')[-1].strip(), re.search(r"/(\d+)(?:\.\w+)?$", b.strip())[1]))
+    vezes = {}
+    for _, c in itens:
+        vezes[c] = vezes.get(c, 0) + 1
+    md = ["# Canais do painel", "", "Atualizado em %s." % data, "",
+          "**%d** canais da lista usam o painel, que tem **%d** canais hoje." % (len(itens), len(la)), "",
+          "| Canal | Codigo | Situacao | No painel | Parecidos no painel |", "|---|---|---|---|---|"]
+    for n, c in itens:
+        if c in la and vezes[c] == 1:
+            continue
+        chave = set(simples(n.split(" - ")[0]))
+        par = [(k, v) for k, v in la.items() if chave and chave <= set(simples(v))][:6]
+        md.append("| %s | %s | %s | %s | %s |" % (
+            n.replace("|", "/"), c, "nao existe mais" if c not in la else "codigo repetido",
+            la.get(c, "").replace("|", "/"), "; ".join("%s=%s" % (k, v.replace("|", "/")) for k, v in par)))
+    return "\n".join(md) + "\n"
+
+
+if len(sys.argv) > 1:
+    try:
+        texto = painel()
+    except Exception as e:  # nunca mostra o endereco do painel
+        texto = "# Canais do painel\n\nNao foi possivel consultar: %s\n" % type(e).__name__
+    open(os.path.join(pasta, "painel.md"), "w", encoding="utf-8").write(texto)
+    if os.path.exists("epg/candidatos.txt"):
+        cand = [("", *l.split("|", 1)) for l in open("epg/candidatos.txt", encoding="utf-8").read().splitlines() if "|" in l]
+        with ThreadPoolExecutor(10) as ex:
+            r = list(ex.map(tentar, cand))
+        open(os.path.join(pasta, "candidatos.md"), "w", encoding="utf-8").write(
+            "\n".join("%s | %s | %s" % (n, u, m or "OK") for (_, n, u), m in r) + "\n")

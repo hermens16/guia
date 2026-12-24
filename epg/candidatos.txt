@@ -1,0 +1,15 @@
+TV Evangelizar|https://cdn-tiva-tvevangelizar-brasilstream-com-br.smartbit.co/hls/tvevangelizar/index.m3u8
+Rede Metrópole - SP|https://cdn-tiva-isaocorp-cloudecast-com.smartbit.co/metropole/index.m3u8
+AraruTV|https://59f2354c05961.streamlock.net:1443/ararutv/_definst_/ararutv/playlist.m3u8
+AraruTV b|https://video05.logicahost.com.br/ararutv/ararutv/playlist.m3u8
+Canal Saúde|https://arkyvbre1g.zoeweb.tv/fiocruz/fiocruz.stream/playlist.m3u8
+Canal Saúde b|https://eitv7.cdn.broadpeak.io/account351-i1495/event/canalsaude/format720p.m3u8
+TV Santa Cecília - SP|http://flash1.crossdigital.com.br/2063/2063/playlist.m3u8
+TV A Folha - PR|https://video01.logicahost.com.br/tvafolha/tvafolha/playlist.m3u8
+Maná Argentina|https://w2.manasat.com/tvmana-ar/smil:tvmana-ar.smil/playlist.m3u8
+Polar TV - República Tcheca|https://dash4.antik.sk/live/test_polar_tv_atktv/playlist.m3u8
+Cristo Vive|https://cdn.live.br1.jmvstream.com/w/LVW-10893/LVW10893_gYHYD18Dqy/playlist.m3u8
+TV Futuro - RN|https://tv01.zas.media:1936/tvfuturo/tvfuturo/playlist.m3u8
+Katholika|https://acesso.ecast.site:3743/hybrid/play.m3u8
+Reisen Clube TV - SC|https://pop.uniquetv.com.br/reisenclubetv/playlist.m3u8
+Unique TV|https://pop.uniquetv.com.br/uniquetv/playlist.m3u8
