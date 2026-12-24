@@ -487,6 +487,8 @@ def main(saida):
             titulo = bonito + " - 24 Horas"
         elif grupo == "ADULTO":
             titulo = "Programação Adulta"
+        elif grupo == "CÂMERAS AO VIVO":
+            titulo = "Imagens ao Vivo"
         else:
             titulo = "Programação " + bonito
         ini = AGORA.astimezone(BR).replace(hour=0, minute=0, second=0, microsecond=0)
