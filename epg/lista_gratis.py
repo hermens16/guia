@@ -4,7 +4,7 @@ import re, sys
 PAINEL = re.compile(r":80/\w+/\w+/\d+")
 # fora da lista: retransmissoes de canal pago ou de origem duvidosa
 FORA = re.compile(r"^(RS PREMIERE.*|RSSP PREMIERE.*|RS SPORTS.*|RS PLAY.*|RS SÉRIES"
-                  r"|TVI REALITY|TVI FICÇÃO|CANAL 29|ANIME TV|OTAKU SIGN TV|XTREME TV)( - [A-Z]{3})?$")
+                  r"|TVI REALITY|TVI FICÇÃO|CANAL 29|ANIME TV|OTAKU SIGN TV|XTREME TV)( - PORTUGAL)?$")
 
 linhas = open("canais.m3u8", encoding="utf-8").read().splitlines()
 saida, n = [linhas[0]], 0
