@@ -1,6 +1,6 @@
 # Gera o guia (EPG) da lista canais.m3u8 juntando fontes gratuitas.
 # Publicado todo dia pela tarefa .github/workflows/epg.yml no ramo "epg".
-import gzip, io, lzma, re, sys, unicodedata, urllib.request
+import gzip, html, io, lzma, re, sys, unicodedata, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
@@ -18,6 +18,19 @@ FONTES = {
     "J": G + "BuddyChewChew/lg-playlist-generator/main/LG_Channels_EPG_output/LG_Channels_JP.xml",
     "S": G + "BuddyChewChew/lg-playlist-generator/main/LG_Channels_EPG_output/LG_Channels_SG.xml",
 }
+# Fontes extras, usadas so para quem ficou sem grade: casa pelo nome do canal dentro do mesmo pais.
+MJ = G + "matthuisman/i.mjh.nz/master/"
+LG = G + "BuddyChewChew/lg-playlist-generator/main/LG_Channels_EPG_output/LG_Channels_%s.xml"
+SH = "https://epgshare01.online/epgshare01/epg_ripper_%s.xml.gz"
+TK = G + "acidjesuz/EPGTalk/master/%s_guide.xml.gz"
+PAISES = """EUA us US US2|GBR gb GB UK1|CAN ca CA CA2|AUS au AU AU1|NZL nz NZ NZ1|MEX mx MX MX1|ESP es ES ES1|FRA fr FR FR1
+ITA it IT IT1|ALE de DE DE1|AUT at AT AT1|SUI ch CH CH1|ARG - AR AR1|CHI - CL CL1|COL - CO CO1|PER - PE PE1|POR - PT PT1|BEL - BE BE2
+HOL - NL NL1|POL - PL PL1|SUE - SE SE1|NOR - NO NO1|DIN - DK DK1|FIN - FI FI1|IRL - IE IE1|IND in IN IN1 IN2 IN4|COR kr KR KR1|JAP - JP JP1
+EAU - AE AE1|SGP - SG SG1|TUR - - TR1 TR3|GRE - - GR1|ROM - - RO1 RO2|HUN - - HU1|TCH - - CZ1|ESL - - SK1|SER - - RS1|CRO - - HR1|BIH - - BA1
+BUL - - BG1|ALB - - AL1|MKD - - MK1|UCR - - UA1|RUS - - RU1|ISR - - IL1|EGI - - EG1|SAU - - SA1 SA2|LIB - - LB1|CAT - - QA1|INA - - ID1
+TAI - - TH1|FIL - - PH1 PH2|VIE - - VN1|PAQ - - PK1|NIG - - NG1|RSA - - ZA1|MLT - - MT1|CHP - - CY1|LIT - - LT1|LET - - LV1|EST - - EE1
+CRC - - CR1|DOM - - DO1|EQU - - EC1|URU - - UY1|PAN - - PA1|HON - - HN1|SLV - - SV1|PAR - - PY1|VEN - - VE1|BOL - - BO1|HKG - - HK1|TWN - - TW1|CHN - - CN1
+BRA - - BR1 BR2"""
 # nome na lista = fonte:codigo da fonte (o primeiro com programacao vale)
 MAPA = """
 Arirang - COR=J:arirang_arirng_JP
@@ -408,16 +421,30 @@ def hora(t):
     return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
 
 
-def baixar(url):
+def baixar(url, alvo=None):
+    """Sem alvo: {canal: grade}. Com alvo ({chave do nome: ids}): (grades, {canal: (ordem, ids)}) so do que casou."""
     r = urllib.request.Request(url, headers={"User-Agent": "epg-h"})
-    b = urllib.request.urlopen(r, timeout=120).read()
+    b = urllib.request.urlopen(r, timeout=120 if alvo is None else 25).read()
     if url.endswith(".gz"):
         b = gzip.decompress(b)
     elif url.endswith(".xz"):
         b = lzma.decompress(b)
-    progs = {}
+    progs, nomes = {}, {}
+    if alvo is not None:
+        for c in re.finditer(rb'<channel\b[^>]*?\bid="([^"]*)"[^>]*>(.*?)</channel>', b, re.S):
+            cid = html.unescape(c[1].decode("utf-8", "ignore"))
+            for d in re.findall(rb"<display-name[^>]*>([^<]*)<", c[2]):
+                for k in chaves(html.unescape(d.decode("utf-8", "ignore"))):
+                    if k in alvo:
+                        o = nomes.setdefault(cid, (k[0] == "~", set()))
+                        nomes[cid] = (min(o[0], k[0] == "~"), o[1] | alvo[k])
+        if not nomes:
+            return {}, {}
     for _, p in ET.iterparse(io.BytesIO(b)):
         if p.tag != "programme":
+            continue
+        if alvo is not None and p.get("channel") not in nomes:
+            p.clear()
             continue
         try:
             a, z = hora(p.get("start")), hora(p.get("stop"))
@@ -429,7 +456,72 @@ def baixar(url):
             if campos and campos[0][0] == "title":
                 progs.setdefault(p.get("channel"), {})[a] = (z, campos)
         p.clear()
-    return progs
+    return progs if alvo is None else (progs, nomes)
+
+
+def chaves(nome):
+    """Formas do nome para comparar: completo e sem palavras que variam (TV, HD, Channel)."""
+    n = unicodedata.normalize("NFD", nome.replace("+", " mais ").replace("&", " e ")).encode("ascii", "ignore").decode().lower()
+    n = re.sub(r"[\(\[].*?[\)\]]", " ", n)
+    p = re.findall(r"[a-z0-9]+", n)
+    p = [x for x in p if x not in ("hd", "fhd", "uhd", "4k", "sd")]
+    curto = [x for x in p if x not in ("tv", "channel", "canal", "the", "canale", "television", "televisione")]
+    r = ["".join(p)]
+    if len("".join(curto)) >= 4:
+        r.append("~" + "".join(curto))
+    return [x for x in r if len(x) > 1]
+
+
+def extras(faltam):
+    """faltam: {sigla do pais: {id na lista: nome}}. Devolve {id: grade} casando nome dentro do pais."""
+    from concurrent.futures import ThreadPoolExecutor
+    tarefas = []
+    for p in re.split(r"[|\n]", PAISES):
+        sigla, mj, lg, *sh = p.split()
+        urls = []
+        if mj != "-":
+            urls += [MJ + "SamsungTVPlus/%s.xml.gz" % mj, MJ + "Plex/%s.xml.gz" % mj]
+        if lg != "-":
+            urls.append(LG % lg)
+        urls += {"EUA": [MJ + "Roku/all.xml.gz", TK % "US", TK % "FreeTV"], "GBR": [TK % "UK"], "MEX": [TK % "Latino"],
+                 "AUS": [MJ + "au/all/epg.xml.gz"], "NZL": [MJ + "nz/epg.xml.gz"]}.get(sigla, [])
+        urls += [SH % x for x in sh]
+        if faltam.get(sigla):
+            tarefas.append((sigla, urls))
+    achados = {}
+
+    def pais(t):
+        sigla, urls = t
+        alvo = {}
+        for cid, nome in faltam[sigla].items():
+            for i, k in enumerate(chaves(nome)):
+                alvo.setdefault(k, set()).add(cid)
+        ok = {}
+        for url in urls:
+            if len(ok) == len(faltam[sigla]) or datetime.now(timezone.utc) - AGORA > timedelta(minutes=8):
+                break
+            try:
+                progs, nomes = baixar(url, alvo)
+            except Exception as e:
+                print("extra", sigla, url.rsplit("/", 2)[-2:], "sem resposta:", type(e).__name__, getattr(e, "code", ""))
+                continue
+            n = 0
+            for fid, ids in sorted(nomes.items(), key=lambda x: x[1][0]):
+                g = progs.get(fid, {})
+                if not any(a <= AGORA < v[0] for a, v in g.items()):
+                    continue
+                for cid in ids[1]:
+                    if cid not in ok:
+                        ok[cid] = g
+                        n += 1
+            if n:
+                print("extra", sigla, url.rsplit("/", 1)[-1], "+%d" % n)
+        return ok
+
+    with ThreadPoolExecutor(4) as ex:
+        for r in ex.map(pais, tarefas):
+            achados.update(r)
+    return achados
 
 
 def main(saida):
@@ -449,7 +541,7 @@ def main(saida):
         nome, alvos = l.rsplit("=", 1)
         mapa[slug(nome)] = [x for x in re.split(r" (?=[RMPVCLKIJS]:)", alvos)]
 
-    canais, real, aviso = {}, 0, 0
+    canais, semgrade, real, aviso = {}, {}, 0, 0
     linhas = open("canais.m3u8", encoding="utf-8").read().splitlines()
     for l in linhas:
         if not l.startswith("#EXTINF") or 'group-title="EVENTOS"' in l:
@@ -496,6 +588,27 @@ def main(saida):
             ("title", titulo), ("desc", "Grade de programação não disponível para este canal.")])
             for i in range(16)})
         aviso += 1
+        if grupo not in ("ADULTO", "CÂMERAS AO VIVO", "RÁDIO") and (PAIS.search(nome) or grupo not in ("SÉRIES", "DESENHOS 24H", "ANIME & TOKUSATSU")):
+            semgrade[cid] = nome
+
+    # segunda chance: fontes extras por nome e pais
+    faltam = {}
+    for cid, nome in semgrade.items():
+        m = PAIS.search(nome)
+        faltam.setdefault(m[0][-3:] if m else "BRA", {})[cid] = nome[:m.start()] if m else nome
+    for cid, g in extras(faltam).items():
+        nome = canais[cid][0]
+        canais[cid] = (nome, {a: (z, [c for c in campos if c[0] != "desc" or not PAIS.search(nome)]) for a, (z, campos) in g.items()})
+        real, aviso = real + 1, aviso - 1
+
+    # depois do fim da grade (ou em buracos no momento atual), mostra o aviso em vez de nada
+    for cid, (nome, progs) in canais.items():
+        fim = max(z for z, _ in progs.values())
+        if fim < AGORA + timedelta(hours=24):
+            ini = max(fim, AGORA - timedelta(hours=1))
+            for i in range(8):
+                a = ini + timedelta(hours=6 * i)
+                progs[a] = (a + timedelta(hours=6), [("title", "Programação " + nome_bonito(nome))])
 
     tv = ET.Element("tv", {"generator-info-name": "hermens16/guia"})
     for cid, (nome, _) in canais.items():
