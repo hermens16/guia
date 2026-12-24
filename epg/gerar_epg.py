@@ -20,80 +20,80 @@ FONTES = {
 }
 # nome na lista = fonte:codigo da fonte (o primeiro com programacao vale)
 MAPA = """
-Arirang | Inglês=J:arirang_arirng_JP
-YTN | Coreano=J:ytn_amg01614c1_jp
-Yonhap News TV | Coreano=K:kr_yhnew_live_260904
-Yonhap Economy TV | Coreano=K:kr_yheconomy_live_260825
-Maeil Business TV | Coreano=K:kr_mbnmoney_live_260904
-Korea Economic TV | Coreano=K:kr_wowtv_live_260904
-MTN | Coreano=K:kr_moneytoday_live_260904
-CGTN Global Biz | Inglês=S:cgtnglobalbiz_cgtnglb_SG
-NDTV | Inglês=I:ndtv24x7_ndtv24x7_IN
-Republic TV | Inglês=I:republictv_republictv_IN
-India Today | Inglês=I:indiatoday_indiatodayin_IN
-NDTV India | Hindi=I:ndtvinda_ndtvindia_IN
-India TV News | Hindi=I:indiatvlive_inliv_IN
-Republic Bharat | Hindi=I:republicbharat_republicbharat_IN
-News24 | Hindi=I:news24
-Times Now Navbharat | Hindi=I:timesnownavbharatlg_amg00790c1_in
-Sakshi TV | Télugo=I:sakshi-tv
-News Tamil 24x7 | Tâmil=I:news-tamil-24x7
-News Malayalam | Malaiala=I:news-malayalam
-Republic Bangla | Bengali=I:rbangla_rpbngl_IN
-Kolkata TV | Bengali=I:kolkata-tv
-Republic Kannada | Canarês=I:republickannada_repkan_IN
-Odisha TV | Oriá=I:odishatv_odishatv_IN
-Zee Telugu News | Télugo=I:zeetelugu_amg02481c9_in
-Black Combat | Coreano=K:kr-k20_corp_blackcombat_1
-K-Star Golf | Coreano=L:newid_172
-Pickleball Now | Inglês=I:pickleballnowlg_amg00790c3_in
-New KMovies | Coreano=L:newid_012
-Kung Fu Action | Inglês=I:kung fu action
-Tolly TV | Télugo=I:tolly-tv
-Thalaa TV | Tâmil=I:thalaa-tv
-Pitaara | Punjabi=I:Pitaara
-tvN Reply | Coreano=K:kr-cj_enm_kr_channel_6
-tvN Hospital Playlist | Coreano=K:kr-cj_enm_kr_channel_7
-tvN Three Meals a Day | Coreano=K:kr-cj_enm_kr_channel_1
-tvN House on Wheels | Coreano=K:kr-cj_enm_kr_channel_2
-tvN Genius Paik | Coreano=K:kr-cj_enm_kr_channel_3
-tvN Fresh Off the Sea | Coreano=K:kr-cj_enm_kr_channel_10
-My ID is Gangnam Beauty | Coreano=L:newid_208
-Friendly Rivalry | Coreano=L:newid_209
-I Am Solo | Coreano=S:newid_103
-Weekly Idol | Coreano=L:newid_038
-Epic TV | Hindi=I:Epic-tv
-Zee Kannada | Canarês=I:zeekannada_amg02481c10_in
-Tarang TV | Oriá=I:Tarang TV
-Pitaara Comedy | Punjabi=I:Pitaaracomedy
-China Travel | Inglês=S:cgtnchinatravel_cgtnct_SG
-Discovering China | Inglês=S:cgtndiscoverychina_cgtndc_SG
-tvN World History | Coreano=K:kr-cj_enm_kr_channel_4
-TravelON | Coreano=J:jp-k20_corp_travelon_1
-DocuBay | Inglês=I:Docubay
-History TV18 | Hindi=I:historytvhdhindi_amg30820c3_in
-Epic Kids | Hindi=I:Epic-kids
-KidDo+ | Hindi=I:kiddo-eng
-@K-Music | Coreano=J:newid_194
-YG TV | Coreano=L:newid_005
-Mubeat | Coreano=L:newid_004
-Essential | Coreano=J:newid_246
-K-Vibe | Coreano=L:kvibe_amg30822c1_br
-9X Jhakaas | Marata=I:9xjhakkas_9xjhakkas_IN
-9X Tashan | Punjabi=I:9xtashan_9xtashan_IN
-Epic Music | Hindi=I:Epic-music
-Saga Music | Punjabi=I:sagamusic_samhar_IN
-Divya | Hindi=I:Divya
-Divya Bhajan | Hindi=I:DivyaBhajan
-We Play | Coreano=L:newid_041
-TrendON | Coreano=J:jp-k20_corp_trendon_1
-FoodON | Coreano=J:jp-k20_corp_foodon_1
-GameON | Coreano=K:kr-k20_corp_gameonenglish_1
-A-Play | Coreano=K:kr-k20_corp_aplay_1
-Channel Fullmoon | Coreano=K:kr-cj_enm_kr_channel_5
-New KFood | Coreano=L:newid_002
-K-ASMR | Coreano=J:newid_263
-Punjabi Shorts | Punjabi=I:Punjabi Shorts
+Arirang - COR=J:arirang_arirng_JP
+YTN - COR=J:ytn_amg01614c1_jp
+Yonhap News TV - COR=K:kr_yhnew_live_260904
+Yonhap Economy TV - COR=K:kr_yheconomy_live_260825
+Maeil Business TV - COR=K:kr_mbnmoney_live_260904
+Korea Economic TV - COR=K:kr_wowtv_live_260904
+MTN - COR=K:kr_moneytoday_live_260904
+CGTN Global Biz - CHN=S:cgtnglobalbiz_cgtnglb_SG
+NDTV - IND=I:ndtv24x7_ndtv24x7_IN
+Republic TV - IND=I:republictv_republictv_IN
+India Today - IND=I:indiatoday_indiatodayin_IN
+NDTV India - IND=I:ndtvinda_ndtvindia_IN
+India TV News - IND=I:indiatvlive_inliv_IN
+Republic Bharat - IND=I:republicbharat_republicbharat_IN
+News24 - IND=I:news24
+Times Now Navbharat - IND=I:timesnownavbharatlg_amg00790c1_in
+Sakshi TV - IND=I:sakshi-tv
+News Tamil 24x7 - IND=I:news-tamil-24x7
+News Malayalam - IND=I:news-malayalam
+Republic Bangla - IND=I:rbangla_rpbngl_IN
+Kolkata TV - IND=I:kolkata-tv
+Republic Kannada - IND=I:republickannada_repkan_IN
+Odisha TV - IND=I:odishatv_odishatv_IN
+Zee Telugu News - IND=I:zeetelugu_amg02481c9_in
+Black Combat - COR=K:kr-k20_corp_blackcombat_1
+K-Star Golf - COR=L:newid_172
+Pickleball Now - EUA=I:pickleballnowlg_amg00790c3_in
+New KMovies - COR=L:newid_012
+Kung Fu Action - EUA=I:kung fu action
+Tolly TV - IND=I:tolly-tv
+Thalaa TV - IND=I:thalaa-tv
+Pitaara - IND=I:Pitaara
+tvN Reply - COR=K:kr-cj_enm_kr_channel_6
+tvN Hospital Playlist - COR=K:kr-cj_enm_kr_channel_7
+tvN Three Meals a Day - COR=K:kr-cj_enm_kr_channel_1
+tvN House on Wheels - COR=K:kr-cj_enm_kr_channel_2
+tvN Genius Paik - COR=K:kr-cj_enm_kr_channel_3
+tvN Fresh Off the Sea - COR=K:kr-cj_enm_kr_channel_10
+My ID is Gangnam Beauty - COR=L:newid_208
+Friendly Rivalry - COR=L:newid_209
+I Am Solo - COR=S:newid_103
+Weekly Idol - COR=L:newid_038
+Epic TV - IND=I:Epic-tv
+Zee Kannada - IND=I:zeekannada_amg02481c10_in
+Tarang TV - IND=I:Tarang TV
+Pitaara Comedy - IND=I:Pitaaracomedy
+China Travel - CHN=S:cgtnchinatravel_cgtnct_SG
+Discovering China - CHN=S:cgtndiscoverychina_cgtndc_SG
+tvN World History - COR=K:kr-cj_enm_kr_channel_4
+TravelON - COR=J:jp-k20_corp_travelon_1
+DocuBay - IND=I:Docubay
+History TV18 - IND=I:historytvhdhindi_amg30820c3_in
+Epic Kids - IND=I:Epic-kids
+KidDo+ - IND=I:kiddo-eng
+@K-Music - COR=J:newid_194
+YG TV - COR=L:newid_005
+Mubeat - COR=L:newid_004
+Essential - COR=J:newid_246
+K-Vibe - COR=L:kvibe_amg30822c1_br
+9X Jhakaas - IND=I:9xjhakkas_9xjhakkas_IN
+9X Tashan - IND=I:9xtashan_9xtashan_IN
+Epic Music - IND=I:Epic-music
+Saga Music - IND=I:sagamusic_samhar_IN
+Divya - IND=I:Divya
+Divya Bhajan - IND=I:DivyaBhajan
+We Play - COR=L:newid_041
+TrendON - COR=J:jp-k20_corp_trendon_1
+FoodON - COR=J:jp-k20_corp_foodon_1
+GameON - COR=K:kr-k20_corp_gameonenglish_1
+A-Play - COR=K:kr-k20_corp_aplay_1
+Channel Fullmoon - COR=K:kr-cj_enm_kr_channel_5
+New KFood - COR=L:newid_002
+K-ASMR - COR=J:newid_263
+Punjabi Shorts - IND=I:Punjabi Shorts
 Veja+ TV=L:gpavj6000000012
 Canal GOAT=L:cnggo6000000012_BR
 Desimpedidos=L:br-offgrid_creative_plus_content_llc_desimpedidos_1
@@ -297,7 +297,7 @@ CANAL EDUCAÇÃO=C:Canal Educacao V:lch48
 TV ESCOLA=M:TVEscola.br@SD
 PREMIERE 8=V:lch2439 M:br#premiere-8
 TRUTV=M:truTV.br@SD
-FOX NEWS=V:lch2045 M:FoxNewsChannel.us@SD
+Fox News - EUA=V:lch2045 M:FoxNewsChannel.us@SD
 TV CÂMARA=M:TVCamara.br@SD C:TV Camara P:TVCamara.br
 REDE SÉCULO 21=V:lch3401 M:br#rede-seculo-21-hd
 TV EVANGELIZAR=V:lch7185
@@ -305,19 +305,19 @@ REDE GOSPEL=M:RedeGospel.br@SD C:REDE GOSPEL
 REDE SUPER=M:RedeSuper.br@SD
 REDE FAMÍLIA=M:br#rede-familia-hd
 FONTE TV=C:FONTE TV
-CANÇÃO NOVA | PORTUGAL=P:TVCancaoNova.pt
-KURIAKOS TV | PORTUGAL=P:KuriakosTV.pt
+Canção Nova - POR=P:TVCancaoNova.pt
+Kuriakos TV - POR=P:KuriakosTV.pt
 MOVIESPHERE=P:MovieSphere.us
 MYTIME MOVIE NETWORK=P:MyTimeMovieNetwork.br
-TVI REALITY=P:TVIReality.pt
-TVI FICÇÃO=P:TVIFiccao.pt P:VPlusTVI.pt
-SPORT TV +=P:SportTVPlus.pt
-SPORT TV 1=P:SportTV1.pt
-SPORT TV 2=P:SportTV2.pt
-SPORT TV 3=P:SportTV3.pt
-SPORT TV 4=P:SportTV4.pt
-SPORT TV 5=P:SportTV5.pt
-SPORT TV 6=P:SportTV6.pt
+TVI Reality - POR=P:TVIReality.pt
+TVI Ficção - POR=P:TVIFiccao.pt P:VPlusTVI.pt
+Sport TV + - POR=P:SportTVPlus.pt
+Sport TV 1 - POR=P:SportTV1.pt
+Sport TV 2 - POR=P:SportTV2.pt
+Sport TV 3 - POR=P:SportTV3.pt
+Sport TV 4 - POR=P:SportTV4.pt
+Sport TV 5 - POR=P:SportTV5.pt
+Sport TV 6 - POR=P:SportTV6.pt
 DAZN 1=P:DAZN1.pt
 DAZN 2=P:DAZN2.pt
 DAZN 3=P:DAZN3.pt
@@ -385,7 +385,13 @@ def capitalizar(s):
     return " ".join(saida)
 
 
+# sigla do pais no fim: "MTV - SUE"
+PAIS = re.compile(r" - [A-Z]{3}$")
+
+
 def nome_bonito(nome):
+    if PAIS.search(nome):
+        return nome
     letras = [c for c in nome if c.isalpha()]
     if len(letras) > 3 and sum(c.isupper() for c in letras) / len(letras) < 0.8:
         return nome
@@ -466,7 +472,7 @@ def main(saida):
             cid, progs = tid, dados["R"].get(tid, {}) if tid else {}
             if pluto and not progs:
                 # Pluto TV: guia oficial; sem descricao nos canais estrangeiros, para o arquivo ficar leve
-                progs = {a: (z, [c for c in campos if c[0] != "desc" or " | " not in nome])
+                progs = {a: (z, [c for c in campos if c[0] != "desc" or not PAIS.search(nome)])
                          for a, (z, campos) in dados["T"].get(tid, {}).items()}
         if progs:
             if cid not in canais:
