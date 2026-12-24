@@ -7043,8 +7043,6 @@ https://amg01391-sbtinfast-amg01391c4-lg-br-4597.playouts.now.amagi.tv/playlist/
 -
 #EXTINF:-1 tvg-id="BLOOMBERGTV" tvg-name="Bloomberg" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/93f961b9798d.png" group-title="NOTÍCIAS",Bloomberg
 -
-#EXTINF:-1 tvg-id="h-folha-politica" tvg-name="Folha Política" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/43194edd6316.png" group-title="NOTÍCIAS",Folha Política
-https://raw.githubusercontent.com/hermens16/h/main/lives/folhapolitica.m3u8
 #EXTINF:-1 tvg-id="h-fox-news-eua" tvg-name="Fox News - EUA" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/1878d974a2fb.png" group-title="NOTÍCIAS",Fox News - EUA
 -
 #EXTINF:-1 tvg-id="AGROMAIS" tvg-name="Agro Mais" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Agromais-band-logo.png/500px-Agromais-band-logo.png" group-title="NOTÍCIAS",Agro Mais
@@ -7815,12 +7813,8 @@ https://srv1.zcast.com.br/anderson7754/anderson7754/playlist.m3u8
 https://cdn.jmvstream.com/w/LVW-10631/LVW10631_1bPdW6WyOP/chunklist.m3u8
 #EXTINF:-1 tvg-id="h-cancao-nova-por" tvg-logo="https://i.imgur.com/wacTreN.png" group-title="RELIGIOSO",Canção Nova - POR
 https://5c643ed5107b7.streamlock.net/cancaonova/CancaoNova.stream_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="h-santuario-de-fatima-por" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u26ea.png" group-title="RELIGIOSO",Santuário de Fátima - POR
-https://raw.githubusercontent.com/hermens16/h/main/lives/santuariodefatima.m3u8
-#EXTINF:-1 tvg-id="h-capelinha-das-aparicoes-por" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u271d.png" group-title="RELIGIOSO",Capelinha das Aparições - POR
-https://raw.githubusercontent.com/hermens16/h/main/lives/capelinhadefatima.m3u8
-#EXTINF:-1 tvg-id="h-santuario-de-lourdes-fra" tvg-logo="https://i.imgur.com/QHH61PS.png" group-title="RELIGIOSO",Santuário de Lourdes - FRA
-https://raw.githubusercontent.com/hermens16/h/main/lives/santuariodelourdes.m3u8
+#EXTINF:-1 tvg-id="h-kto-fra" tvg-name="KTO - FRA" tvg-logo="https://i.imgur.com/EY6TsdV.png" group-title="RELIGIOSO",KTO - FRA
+https://livekto.akamaized.net/hls/live/20000018/ktotv/master.m3u8
 #EXTINF:-1 tvg-id="h-vaticano-news-ita" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/e85e8dd021e6.png" group-title="RELIGIOSO",Vaticano News - ITA
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/vatican_media_europa/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="h-canal-orbe-21-arg" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/c0dfc7c6a0bc.png" group-title="RELIGIOSO",Canal Orbe 21 - ARG
@@ -8011,8 +8005,6 @@ https://lbs-us1.suprememastertv.com/720p.m3u8
 https://mahaasintv.livebox.co.in/mahaasintvhls/mahaasintv.m3u8
 #EXTINF:-1 tvg-id="h-dream-tv-uga" tvg-name="Dream TV - UGA" tvg-logo="https://i.imgur.com/XRUDhqQ.png" group-title="RELIGIOSO",Dream TV - UGA
 https://streamfi-dreamtv1.zettawiseroutes.com:8181/hls/stream.m3u8
-#EXTINF:-1 tvg-id="h-kto-fra" tvg-name="KTO - FRA" tvg-logo="https://i.imgur.com/EY6TsdV.png" group-title="RELIGIOSO",KTO - FRA
-https://livekto.akamaized.net/hls/live/20000018/ktotv/master.m3u8
 #EXTINF:-1 tvg-id="h-tv-al-bayane-civ" tvg-name="TV Al Bayane - CIV" tvg-logo="https://i.imgur.com/Xs9oEG8.png" group-title="RELIGIOSO",TV Al Bayane - CIV
 https://api.albayane.ci/streams/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="h-ahlou-sunnah-tv-sen" tvg-name="Ahlou Sunnah TV - SEN" tvg-logo="https://sunnahmediagroupe.com/logo.webp" group-title="RELIGIOSO",Ahlou Sunnah TV - SEN
