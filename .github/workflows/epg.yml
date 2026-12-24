@@ -2,7 +2,7 @@ name: Atualizar guia EPG
 
 on:
   schedule:
-    - cron: "17 4,10,16,22 * * *"
+    - cron: "17 1-22/3 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -29,7 +29,8 @@ jobs:
 
       - run: |
           mkdir saida
-          python3 epg/gerar_epg.py saida/guia.xml.gz
+          set -o pipefail
+          python3 epg/gerar_epg.py saida/guia.xml.gz | tee saida/registro.txt
           python3 epg/lista_gratis.py saida/gratis.m3u8
 
       # O guia fica no ramo "epg", sempre com um commit so, para nao pesar o repositorio.
@@ -40,6 +41,6 @@ jobs:
           git init -q -b epg
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add guia.xml.gz gratis.m3u8
+          git add guia.xml.gz gratis.m3u8 registro.txt
           git commit -q -m "Guia EPG"
           git push --force "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" epg
