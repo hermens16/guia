@@ -1,0 +1,345 @@
+# Gera o guia (EPG) da lista canais.m3u8 juntando fontes gratuitas.
+# Publicado todo dia pela tarefa .github/workflows/epg.yml no ramo "epg".
+import gzip, io, lzma, re, sys, unicodedata, urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+
+G = "https://raw.githubusercontent.com/"
+FONTES = {
+    "R": G + "rootcoder/epgtv/main/guide.xml.gz",
+    "M": G + "LITUATUI/M3UPT/main/EPG/epg-mitv-br.xml.xz",
+    "P": G + "LITUATUI/M3UPT/main/EPG/epg-m3upt.xml.gz",
+    "V": G + "LITUATUI/M3UPT/main/EPG/epg-vivoplay-br.xml.xz",
+    "C": G + "limaalef/BrazilTVEPG/main/claro.xml",
+}
+# nome na lista = fonte:codigo da fonte (o primeiro com programacao vale)
+MAPA = """
+IMPERIAL TV - MA=M:br#tv-imperial
+TV PANTANAL - MT=M:br#tv-pantanal
+TV SÃO LUIS - MA=M:br#tv-s-o-luis
+TVE RS=M:TVERS.br@SD
+TV BRASIL | TVE - RS=M:TVERS.br@SD
+SYFY=M:SyfyLatinAmerica.us@Brazil
+BOOMERANG=M:br#boomerang-hd
+ZOOMOO=M:br#zoomoo-hd
+TV FELIZ=M:br#tv-feliz-hd
+GLOBO=M:TVGloboRiodeJaneiro.br@SD R:GLOBORJ
+TV BAHIA - BA=M:TVBahia.br@HD M:br#tv-bahia-hd R:GLOBORJ
+TV GAZETA DE ALAGOAS - AL=M:br#tv-gazeta-de-alagoas M:br#tv-gazeta-alagoas-hd R:GLOBORJ
+TV VERDES MARES - CE=M:TVVerdesMares.br@SD R:GLOBORJ
+TV MIRANTE SÃO LUÍS - MA=M:br#tv-mirante-s-o-luis R:GLOBORJ
+TV CABO BRANCO - PB=M:TVCaboBranco.br@SD R:GLOBORJ
+TV GRANDE RIO - PE=M:br#tv-grande-rio M:TVGloboNordeste.br@SD R:GLOBORJ
+TV GLOBO PERNAMBUCO - PE=M:TVGloboNordeste.br@SD M:br#globo-recife R:GLOBORJ
+GLOBO TV CLUBE - PI=M:br#rede-globo-teresina R:GLOBORJ
+TV SERGIPE - SE=M:TVSergipe.br@SD M:br#rede-globo-aracaju R:GLOBORJ
+TV GLOBO BRASÍLIA - DF=M:TVGloboBrasilia.br@SD R:GLOBORJ
+TV ANHANGUERA - GO=M:TVAnhangueraGoiania.br@SD M:br#globo-anhanguera R:GLOBORJ
+TV ANHANGUERA CATALÃO - GO=M:TVAnhangueraGoiania.br@SD M:br#globo-anhanguera R:GLOBORJ
+TV ANHANGUERA PALMAS - TO=M:br#tv-anhanguera-palmas R:GLOBORJ
+TV CENTRO AMÉRICA - MT=M:TVCentroAmericaCuiaba.br@SD M:br#tv-centro-america-cuiaba-hd
+TV MORENA - MS=M:br#tv-morena M:br#tv-morena-hd
+REDE AMAZÔNICA RIO BRANCO - AC=M:br#rede-amazonica-rio-branco
+REDE AMAZÔNICA MACAPÁ - AP=M:TVAmapa.br@SD R:GLOBORJ
+REDE AMAZÔNICA PARINTINS - AM=M:RedeAmazonicaManaus.br@SD M:RedeAmazonica.br@SD
+REDE AMAZÔNICA ARIQUEMES - RO=M:TVRondonia.br@SD M:br#tv-rondonia-hd
+REDE AMAZÔNICA PORTO VELHO - RO=M:TVRondonia.br@SD M:br#tv-rondonia-hd
+TV LIBERAL BELÉM - PA=M:TVLiberal.br@SD M:br#tv-liberal R:GLOBORJ
+TV GLOBO - SP=M:TVGloboSaoPaulo.br@SD R:GLOBOSP R:GLOBORJ
+TV TEM BAURU - SP=M:br#globo-tv-tem-bauru M:TVGloboSaoPaulo.br@SD R:GLOBORJ
+TV TEM SOROCABA - SP=M:br#tv-tem-sorocaba-1 M:br#tv-tem-sorocaba-hd M:TVGloboSaoPaulo.br@SD R:GLOBORJ
+TV TRIBUNA - SP=M:br#globo-tv-tribuna M:TVGloboSaoPaulo.br@SD R:GLOBORJ
+TV VANGUARDA TAUBATÉ - SP=M:br#globo-tv-vanguarda M:br#tv-vanguarda-hd M:TVGloboSaoPaulo.br@SD R:GLOBORJ
+TV FRONTEIRA PAULISTA - SP=M:br#tv-fronteira M:TVGloboSaoPaulo.br@SD R:GLOBORJ
+TV TEM SJRP - SP=M:TVGloboSaoPaulo.br@SD R:GLOBORJ
+EPTV CAMPINAS - SP=M:TVGloboSaoPaulo.br@SD R:GLOBORJ
+EPTV CENTRAL - SP=M:TVGloboSaoPaulo.br@SD R:GLOBORJ
+EPTV RIBEIRÃO PRETO - SP=M:EPTVSuldeMinas.br@SD R:GLOBORJ
+TV GLOBO - RJ=M:TVGloboRiodeJaneiro.br@SD R:GLOBORJ
+TV RIO SUL - RJ=M:TVRioSul.br@SD R:GLOBORJ
+INTERTV ALTO LITORAL - RJ=M:InterTVAltoLitoral.br@SD R:GLOBORJ
+INTERTV CABUGI - RN=M:InterTVCabugi.br@SD R:GLOBORJ
+INTER TV GRANDE MINAS - MG=M:InterTVGrandeMinas.br@SD R:GLOBORJ
+TV GLOBO MINAS - MG=M:br#globo-belo-horizonte R:GLOBORJ
+TV INTEGRAÇÃO UBERLÂNDIA - MG=M:br#tv-integrac-o-uberlandia-hd M:br#globo-belo-horizonte R:GLOBORJ
+TV INTEGRAÇÃO ARAXÁ - MG=M:br#tv-integrac-o-araxa M:br#globo-belo-horizonte R:GLOBORJ
+RPC TV PONTA GROSSA - PR=M:RPCTVPontaGrossa.br@SD R:GLOBORJ
+RPC FOZ DO IGUAÇU - PR=M:RPCTVFozdoIguacu.br@SD R:GLOBORJ
+RPC PARANAVAI - PR=M:RPCTVParanavai.br@SD R:GLOBORJ
+RPC CURITIBA - PR=M:RPCTVCuritiba.br@SD R:GLOBORJ
+NSC TV CHAPECÓ - SC=M:NSCTVChapeco.br@SD R:GLOBORJ
+NSC TV FLORIANÓPOLIS - SC=M:NSCTVFlorianopolis.br@SD R:GLOBORJ
+NSC TV CRICIÚMA - SC=M:NSCTVCriciuma.br@SD R:GLOBORJ
+NSC TV BLUMENAU - SC=M:NSCTVBlumenau.br@SD R:GLOBORJ
+NSC TV JOINVILLE - SC=M:NSCTVJoinville.br@SD R:GLOBORJ
+RBS TV PORTO ALEGRE - RS=M:RBSTVPortoAlegre.br@SD R:GLOBORJ
+RECORD SP=M:RecordTVSaoPaulo.br@SD R:RECORSP R:RECORDRJ
+RECORD - SP=M:RecordTVSaoPaulo.br@SD R:RECORSP R:RECORDRJ
+RECORD BAHIA - BA=M:RecordTVItapoan.br@SD M:br#record-bahia R:RECORDRJ
+RECORD GOIÁS - GO=M:RecordTVGoias.br@SD R:RECORDRJ
+RECORD MINAS - MG=M:RecordTVMinas.br@SD R:RECORDRJ
+RECORD BELÉM - PA=M:RecordTVBelem.br@SD R:RECORDRJ
+RECORD RIO - RJ=M:RecordTVRio.br@SD R:RECORDRJ
+RECORD - RS=M:RecordRS.br@SD M:br#record-tv-rs R:RECORDRJ
+RECORD LITORAL E VALE - SP=M:RecordTVPaulista.br@SD R:RECORDRJ
+TV THATHI CAMPINAS - SP=M:RecordTVPaulista.br@SD R:RECORDRJ
+TV PAJUÇARA - AL=M:TVPajucara.br@SD R:RECORDRJ
+TV TROPICAL - RN=R:RECORDRJ
+SIC TV - RO=M:br#sic-tv-hd M:SICTV.br@SD
+NDTV JOINVILLE - SC=M:br#record-florianopolis R:RECORDRJ
+SBT=M:SBTNacional.br@SD R:SBTSP R:SBTRJ
+SBT - SP=M:br#sbt-s-o-paulo R:SBTSP R:SBTRJ
+SBT INTERIOR - SP=M:br#sbt-s-o-paulo R:SBTRJ
+SBT RIO - RJ=M:SBTRio.br@SD R:SBTRJ
+SBT - RS=M:br#sbt-rs R:SBTRJ
+SBT PARÁ - PA=M:SBTPara.br@SD R:SBTRJ
+SBT BRASÍLIA - DF=M:br#sbt-brasilia R:SBTRJ
+TV PONTA VERDE - AL=M:br#sbt-maceio R:SBTRJ
+TV CIDADE VERDE - PI=M:br#sbt-piaui R:SBTRJ
+TV SERRA DOURADA - GO=M:TVSerraDourada.br@SD M:br#sbt-goiania-tv-serra-dourada R:SBTRJ
+TV ALTEROSA - MG=M:br#tv-alterosa R:SBTRJ
+TV ARATU - BA=M:TVAratu.br@SD R:SBTRJ
+REDE MASSA - PR=M:RedeMassa.br@SD R:SBTRJ
+TV JORNAL - PE=M:TVJornalCaruaru.br@SD M:br#tv-jornal-hd R:SBTRJ
+TV JANGADEIRO - CE=M:TVJangadeiro.br@SD R:SBTRJ
+TV DIFUSORA SÃO LUÍS - MA=M:TVDifusoraSaoLuis.br@SD R:SBTRJ
+TV DIFUSORA SÃO LUÍS 2 - MA=M:TVDifusoraSaoLuis.br@SD R:SBTRJ
+BAND=M:BandSaoPaulo.br@SD R:BANDSP R:BANDRJ
+BAND - SP=M:BandSaoPaulo.br@SD R:BANDSP R:BANDRJ
+BAND CAMPINAS - SP=M:br#band-campinas M:br#band-campinas-hd M:BandSaoPaulo.br@SD R:BANDRJ
+BAND VALE - SP=M:br#band-vale M:BandSaoPaulo.br@SD R:BANDRJ
+BAND RIO - RJ=M:br#band-rio R:BANDRJ
+BAND MINAS - MG=M:br#band-minas R:BANDRJ
+BAND BAHIA - BA=M:BandBahia.br@SD R:BANDRJ
+BAND CEARÁ - CE=M:br#nordestv-hd R:BANDRJ
+RBA TV - PA=M:RBATV.br@SD R:BANDRJ
+BAND BRASÍLIA - DF=M:br#band-brasilia R:BANDRJ
+BAND PARANÁ - PR=M:BandCuritiba.br@SD R:BANDRJ
+BAND - RS=M:br#band-porto-alegre R:BANDRJ
+BAND NATAL - RN=M:br#band-natal-hd R:BANDRJ
+BAND AMAZONAS - AM=M:BandAmazonas.br@SD
+TV PAMPA - RS=M:br#rede-tv-pampa M:TVPampa.br@SD
+REDE MINAS=M:RedeMinas.br@SD
+TV DIÁRIO=M:TVDiario.br@SD
+NGT=M:br#rede-ngt-nova-geracao-de-televisao
+TVE BAHIA=M:TVEBahia.br@SD M:br#tv-educativa-da-bahia-hd
+TV ARAPUAN - PB=M:br#tv-arapuan
+TV A CRITICA - AM=M:TVACritica.br@SD
+AMAZON SAT - AM=M:AmazonSat.br@SD
+TV GUARÁ - MA=M:TVGuara.br@SD
+TV ALDEIA - AC=M:br#tv-aldeia
+TV CIDADE VERDE CUIABA - MT=M:TVCidadeVerdeCuiaba.br@SD
+CHEF TV - RJ=V:lch2064 M:ChefTV.br@SD
+TERRA VIVA=V:lch5553 M:TerraViva.br@SD
+CANAL GOV=C:Canal GOV HD V:lch86
+RIT TV - SP=V:lch204
+CANAL EDUCAÇÃO=C:Canal Educacao V:lch48
+TV ESCOLA=M:TVEscola.br@SD
+PREMIERE 8=V:lch2439 M:br#premiere-8
+TRUTV=M:truTV.br@SD
+FOX NEWS=V:lch2045 M:FoxNewsChannel.us@SD
+TV CÂMARA=M:TVCamara.br@SD C:TV Camara P:TVCamara.br
+REDE SÉCULO 21=V:lch3401 M:br#rede-seculo-21-hd
+TV EVANGELIZAR=V:lch7185
+REDE GOSPEL=M:RedeGospel.br@SD C:REDE GOSPEL
+REDE SUPER=M:RedeSuper.br@SD
+REDE FAMÍLIA=M:br#rede-familia-hd
+FONTE TV=C:FONTE TV
+CANÇÃO NOVA | PORTUGAL=P:TVCancaoNova.pt
+KURIAKOS TV | PORTUGAL=P:KuriakosTV.pt
+MOVIESPHERE=P:MovieSphere.us
+MYTIME MOVIE NETWORK=P:MyTimeMovieNetwork.br
+TVI REALITY=P:TVIReality.pt
+TVI FICÇÃO=P:TVIFiccao.pt P:VPlusTVI.pt
+SPORT TV +=P:SportTVPlus.pt
+SPORT TV 1=P:SportTV1.pt
+SPORT TV 2=P:SportTV2.pt
+SPORT TV 3=P:SportTV3.pt
+SPORT TV 4=P:SportTV4.pt
+SPORT TV 5=P:SportTV5.pt
+SPORT TV 6=P:SportTV6.pt
+DAZN 1=P:DAZN1.pt
+DAZN 2=P:DAZN2.pt
+DAZN 3=P:DAZN3.pt
+DAZN 4=P:DAZN4.pt
+DAZN 5=P:DAZN5.pt
+"""
+BR = timezone(timedelta(hours=-3))
+AGORA = datetime.now(timezone.utc)
+
+
+def slug(s):
+    s = unicodedata.normalize("NFD", s.replace("+", " mais ").replace("&", " e "))
+    s = s.encode("ascii", "ignore").decode().lower()
+    return "h-" + re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+
+
+MINUSC = set("""de da do das dos e a o as os em no na nos nas com para por pelo pela ou ao aos à às um uma
+que se sem me te of the vs x""".split())
+MEIO = MINUSC | set("como entre sobre contra quando desde onde with from versus pelos pelas numa pra seu sua los las del for and não".split())
+SIGLAS = set("""ESPN HBO UFC NBA NFL NHL DAZN EUA UOL CSI NCIS RIT AMC AXN EPTV ISTV AWTV UTV AG TVE TVI TVCOM
+SIC RBA EUTV STZ RTP SESC SENAI IMPD VEJA+ II III IV VI VII VIII IX XX XXI USA MMA PFL WWE FIFA UEFA BATV IURD
+TVA UNISUL UFOP UESB HGTV KTO EWTN DPA BET ACM CNBC CBN EBC OAB STF INSS SUS GP DJ MC VIP FM AM
+GE FX SBN KKTV RS TG AÇ EWTN UFOP CNB SDP INT DVD ID TVC TVE XXX DAC NGT""".split())
+ESPECIAIS = {"icarly": "iCarly", "macgyver": "MacGyver", "masterchef": "MasterChef", "wandavision": "WandaVision",
+             "disneyplus": "DisneyPlus", "pontv": "PonTV", "conectv": "ConecTV", "brazitv": "BraziTV", "tv+pet": "TV+Pet",
+             "webtv": "WebTV", "ararutv": "AraruTV", "kidsmais": "KidsMais", "zoomoo": "ZooMoo", "bandnews": "BandNews",
+             "petlovers": "PetLovers", "urbandocs": "UrbanDocs", "ondemand": "OnDemand", "caze": "Cazé",
+             "ducktales": "DuckTales", "thundercats": "ThunderCats", "cor-de-rosa": "Cor-de-Rosa", "redetv": "RedeTV",
+             "videonews": "VideoNews", "videobrasil": "VideoBrasil", "luis": "Luís",
+             "dogtv": "DogTV", "trutv": "truTV", "portatv": "PortaTV", "intertv": "InterTV", "brasil:": "Brasil",
+             "inuyasha": "InuYasha", "adorocinema": "AdoroCinema", "failarmy": "FailArmy", "tiktok": "TikTok",
+             "sportv": "SporTV", "nsports": "NSports", "sportynet": "SportyNet", "moviesphere": "MovieSphere",
+             "netmovies": "NetMovies", "mytime": "MyTime", "naturetime": "NatureTime", "rupaul's": "RuPaul's",
+             "wtj": "WTJ", "brasileirinhas": "Brasileirinhas", "onlyfans": "OnlyFans", "petropolis": "Petrópolis",
+             "politica": "Política", "euronews": "Euronews", "h&h": "H&H", "a&e": "A&E", "fbi": "FBI", "bis": "BIS", "catve2": "Catve2", "j3news": "J3News", "kfood": "KFood",
+             "eteimoso": "ETeimoso", "jojo’s": "JoJo’s", "bojack": "BoJack", "familia": "Família", "reconcavo": "Recôncavo",
+             "cicero": "Cícero", "parana": "Paraná", "cuiaba": "Cuiabá", "curuça": "Curuçá", "paroquia": "Paróquia",
+             "paranavai": "Paranavaí", "maceio": "Maceió"}
+
+
+def capitalizar(s):
+    """Primeira letra maiuscula e o resto minusculo, preservando siglas."""
+    if "_" in s and " " not in s:
+        s = s.replace("_", " ")
+    letras = [c for c in s if c.isalpha()]
+    gritado = len(letras) > 2 and sum(c.isupper() for c in letras) / len(letras) > 0.8
+    saida, inicio = [], True
+    for w in s.split():
+        nucleo = re.sub(r"^\W+|\W+$", "", w)
+        baixo = nucleo.lower()
+        novo = nucleo
+        if nucleo and gritado:
+            sigla = nucleo in SIGLAS or (len(nucleo) > 1 and not re.search(r"[AEIOUYÀ-Ý]", nucleo)
+                                         and nucleo not in ("MR", "DR", "SR", "JR", "ST", "MS", "VS"))
+            if baixo in ESPECIAIS:
+                novo = ESPECIAIS[baixo]
+            elif baixo in MINUSC and not inicio:
+                novo = baixo
+            elif not sigla and not re.search(r"\d|\.\w", nucleo):
+                novo = re.sub(r"(^|[-/])(\w)", lambda m: m[1] + m[2].upper(), baixo)
+        elif nucleo and nucleo.islower() and (not saida or (len(nucleo) > 2 and baixo not in MEIO)):
+            novo = nucleo[0].upper() + nucleo[1:]
+        saida.append(w.replace(nucleo, novo, 1) if nucleo else w)
+        inicio = w[-1] in ":-–|!?/"
+    return " ".join(saida)
+
+
+def nome_bonito(nome):
+    s = capitalizar(re.sub(r",(?=[^\W\d])", ", ", nome).upper())
+    s = s.replace("TV a Folha", "TV A Folha").replace("TV Tem ", "TV TEM ").replace("XXX a ", "XXX A ").replace("TV a Critica", "TV A Crítica")
+    # sigla do estado no fim: "TV Brusque - SC"
+    return re.sub(r"( - (?:Gazeta )?)([A-Za-z]{2})$", lambda m: m[1] + m[2].upper(), s)
+
+
+def hora(t):
+    t = t.strip()
+    f = "%Y%m%d%H%M%S %z" if " " in t else "%Y%m%d%H%M%S"
+    d = datetime.strptime(t, f)
+    return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+
+
+def baixar(url):
+    r = urllib.request.Request(url, headers={"User-Agent": "epg-h"})
+    b = urllib.request.urlopen(r, timeout=120).read()
+    if url.endswith(".gz"):
+        b = gzip.decompress(b)
+    elif url.endswith(".xz"):
+        b = lzma.decompress(b)
+    progs = {}
+    for _, p in ET.iterparse(io.BytesIO(b)):
+        if p.tag != "programme":
+            continue
+        try:
+            a, z = hora(p.get("start")), hora(p.get("stop"))
+        except (AttributeError, ValueError):
+            a = z = None
+        if a and z > a and z > AGORA - timedelta(hours=6) and a < AGORA + timedelta(days=4):
+            campos = [(t, e.text) for t in ("title", "sub-title", "desc", "category")
+                      for e in p.findall(t)[:1] if e.text]
+            if campos and campos[0][0] == "title":
+                progs.setdefault(p.get("channel"), {})[a] = (z, campos)
+        p.clear()
+    return progs
+
+
+def main(saida):
+    dados = {}
+    for k, url in FONTES.items():
+        try:
+            dados[k] = baixar(url)
+            print("fonte", k, len(dados[k]), "canais")
+        except Exception as e:
+            print("fonte", k, "FALHOU:", e)
+            dados[k] = {}
+    if len(dados["R"]) < 100:
+        sys.exit("Fonte principal indisponivel: mantendo o guia anterior.")
+
+    mapa = {}
+    for l in MAPA.strip().splitlines():
+        nome, alvos = l.rsplit("=", 1)
+        mapa[slug(nome)] = [x for x in re.split(r" (?=[RMPVC]:)", alvos)]
+
+    canais, real, aviso = {}, 0, 0
+    linhas = open("canais.m3u8", encoding="utf-8").read().splitlines()
+    for l in linhas:
+        if not l.startswith("#EXTINF") or 'group-title="EVENTOS"' in l:
+            continue
+        grupo = (re.search(r'group-title="([^"]*)"', l) or [0, ""])[1]
+        tid = (re.search(r'tvg-id="([^"]*)"', l) or [0, ""])[1]
+        nome = re.split(r'",', l)[-1].strip()
+        pluto = re.fullmatch(r"[0-9a-f]{24}", tid)
+        if slug(nome) in mapa and not pluto:
+            cid, progs = slug(nome), {}
+            for alvo in mapa[slug(nome)]:
+                novos = dados[alvo[0]].get(alvo[2:], {})
+                if sum(z > AGORA for z, _ in novos.values()) > 3:
+                    # a primeira fonte tem prioridade; as outras so preenchem buracos
+                    usados = [(a, v[0]) for a, v in progs.items()]
+                    for a, v in novos.items():
+                        if all(v[0] <= i or a >= f for i, f in usados):
+                            progs[a] = v
+        else:
+            cid, progs = tid, dados["R"].get(tid, {}) if tid else {}
+        if progs:
+            if cid not in canais:
+                real += 1
+            canais[cid] = (nome, progs)
+            continue
+        cid = tid if pluto else slug(nome)
+        if cid in canais:
+            continue
+        bonito = nome_bonito(nome)
+        if grupo in ("DESENHOS 24H", "SÉRIES", "ANIME & TOKUSATSU"):
+            titulo = bonito + " - 24 Horas"
+        elif grupo == "ADULTO":
+            titulo = "Programação Adulta"
+        else:
+            titulo = "Programação " + bonito
+        ini = AGORA.astimezone(BR).replace(hour=0, minute=0, second=0, microsecond=0)
+        canais[cid] = (nome, {ini + timedelta(hours=6 * i): (ini + timedelta(hours=6 * i + 6), [
+            ("title", titulo), ("desc", "Grade de programação não disponível para este canal.")])
+            for i in range(16)})
+        aviso += 1
+
+    tv = ET.Element("tv", {"generator-info-name": "hermens16/guia"})
+    for cid, (nome, _) in canais.items():
+        ET.SubElement(ET.SubElement(tv, "channel", id=cid), "display-name").text = nome_bonito(nome)
+    for cid, (_, progs) in canais.items():
+        fim = None
+        for a in sorted(progs):
+            z, campos = progs[a]
+            if fim and a < fim:
+                continue
+            fim = z
+            p = ET.SubElement(tv, "programme", start=a.astimezone(BR).strftime("%Y%m%d%H%M%S %z"),
+                              stop=z.astimezone(BR).strftime("%Y%m%d%H%M%S %z"), channel=cid)
+            for t, v in campos:
+                ET.SubElement(p, t, lang="pt").text = v if t == "desc" else capitalizar(v)
+    with gzip.open(saida, "wb") as f:
+        ET.ElementTree(tv).write(f, encoding="utf-8", xml_declaration=True)
+    print("programacao real:", real, "| avisos fixos:", aviso)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])
