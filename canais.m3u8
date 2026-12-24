@@ -215,8 +215,6 @@ https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
 -
 #EXTINF:-1 tvg-id="h-sbt-interior-sp" tvg-name="SBT Interior - SP" tvg-logo="https://i.imgur.com/IkZfa4j.png" group-title="TV ABERTA",SBT Interior - SP
 -
-#EXTINF:-1 tvg-id="h-tv-ponta-verde-al" tvg-name="TV Ponta Verde - AL" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/f/f3/Logotipo_da_TV_Ponta_Verde.png?20160702205949" group-title="TV ABERTA",TV Ponta Verde - AL
--
 #EXTINF:-1 tvg-id="h-sbt-rio-rj" tvg-name="SBT Rio - RJ" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/d/d9/Logotipo_do_SBT_Rio.png?20150418193057" group-title="TV ABERTA",SBT Rio - RJ
 -
 #EXTINF:-1 tvg-id="h-tv-difusora-sao-luis-2-ma" tvg-name="TV Difusora São Luís 2 - MA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/16/Logotipo_da_TV_Difusora_%282026%29.webp" group-title="TV ABERTA",TV Difusora São Luís 2 - MA
@@ -726,7 +724,7 @@ https://stream.moranettv.hu/live/index.m3u8
 #EXTINF:-1 tvg-id="h-elektrika-tv-republica-tcheca" tvg-name="Elektrika TV - República Tcheca" tvg-logo="https://i.imgur.com/OLd5od5.png" group-title="TV ABERTA",Elektrika TV - República Tcheca
 https://rtmp.elektrika.cz/live/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="h-polar-tv-republica-tcheca" tvg-name="Polar TV - República Tcheca" tvg-logo="https://i.imgur.com/pTJHIX1.png" group-title="TV ABERTA",Polar TV - República Tcheca
-https://stream.polar.cz/polar/polarlive-1/playlist.m3u8
+https://dash4.antik.sk/live/test_polar_tv_atktv/playlist.m3u8
 #EXTINF:-1 tvg-id="h-praha-tv-republica-tcheca" tvg-name="Praha TV - República Tcheca" tvg-logo="https://i.imgur.com/L5ju77d.png" group-title="TV ABERTA",Praha TV - República Tcheca
 https://1977134029.rsc.cdn77.org/1977134029/index.m3u8
 #EXTINF:-1 tvg-id="h-utv-republica-tcheca" tvg-name="UTV - República Tcheca" tvg-logo="https://i.imgur.com/ulfeIwM.png" group-title="TV ABERTA",UTV - República Tcheca
@@ -5375,8 +5373,6 @@ https://jmp2.uk/plu-61c097ec8bb1830008e3f962.m3u8
 https://jmp2.uk/plu-61813fbfa19d830007b456c2.m3u8
 #EXTINF:-1 tvg-id="677d397b60fbeb00084b0bff" tvg-logo="https://images.pluto.tv/channels/677d397b60fbeb00084b0bff/colorLogoPNG.png" group-title="DOCUMENTÁRIOS",Verdenskrigene - Dinamarca
 https://jmp2.uk/plu-677d397b60fbeb00084b0bff.m3u8
-#EXTINF:-1 tvg-id="h-onnitv-finlandia" tvg-name="OnniTV - Finlândia" tvg-logo="https://i.imgur.com/zkXpvJ8.png" group-title="DOCUMENTÁRIOS",OnniTV - Finlândia
-https://onnitv.digitacdn.net/live/ott/onnitv/playlist.m3u8?organizationId=83459409&suiteItemId=83459780
 #EXTINF:-1 tvg-id="h-al-arabiya-programs-emirados-arabes" tvg-name="Al Arabiya Programs - Emirados Árabes" tvg-logo="https://i.imgur.com/Hoc3cfO.png" group-title="DOCUMENTÁRIOS",Al Arabiya Programs - Emirados Árabes
 https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="h-ishtar-tv-iraque" tvg-name="Ishtar TV - Iraque" tvg-logo="https://i.imgur.com/qzApokm.png" group-title="DOCUMENTÁRIOS",Ishtar TV - Iraque
@@ -7913,8 +7909,6 @@ https://w2.manasat.com/tvmana-ar/smil:tvmana-ar.smil/chunklist_w598934698_b41300
 https://w1.manasat.com/tvmana-brasil/smil:tvmana-brasil.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="h-mana-english" tvg-logo="https://i.imgur.com/I66IkCw.png" group-title="RELIGIOSO",Maná English
 https://w1.manasat.com/tvmana-english/smil:tvmana-english.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="h-mana-hindi" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/141423cdc22d.png" group-title="RELIGIOSO",Maná Hindi
-https://w1.manasat.com/tvmana-english/smil:tvmana-english.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="h-mana-mocambique" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/ceb4f0668705.png" group-title="RELIGIOSO",Maná Moçambique
 https://w2.manasat.com/tvmana-mz/smil:tvmana-mz.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="h-mana-russia" tvg-logo="https://i.imgur.com/fACHqmY.png" group-title="RELIGIOSO",Maná Rússia
@@ -8239,8 +8233,6 @@ https://stmv5.samcast.com.br/cesarvieira8491/cesarvieira8491/playlist.m3u8
 https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8
 #EXTINF:-1 tvg-id="h-istv-sp" tvg-logo="https://i.imgur.com/ZcHrNoa.png" group-title="VARIEDADES",ISTV - SP
 https://video10.logicahost.com.br/redeistv/redeistv/playlist.m3u8
-#EXTINF:-1 tvg-id="h-polidoro-tv-sp" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/4606084834f1.png" group-title="VARIEDADES",Polidoro TV - SP
-https://srv5.zcast.com.br/yeeaah/yeeaah/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tv-videonews-sp" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/0f72ba24a5ba.png" group-title="VARIEDADES",TV VideoNews - SP
 https://video01.logicahost.com.br/tvideonews/tvideonews/chunklist.m3u8
 #EXTINF:-1 tvg-id="h-canal-25-jundiai-sp" tvg-name="Canal 25 Jundiaí - SP" tvg-logo="https://i.imgur.com/7igGMwH.png" group-title="VARIEDADES",Canal 25 Jundiaí - SP
@@ -8391,8 +8383,6 @@ https://canallibras-stream.ebc.com.br/index.m3u8
 https://eitv2.cdn.broadpeak.io/account351-i1495/event/canalsaude/auto.m3u8
 #EXTINF:-1 tvg-id="h-caravana-play" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/3bede634091b.png" group-title="VARIEDADES",Caravana Play
 https://stmv2.voxtvhd.com.br/keynni6990/keynni6990/playlist.m3u8
-#EXTINF:-1 tvg-id="h-cbtv-now" tvg-logo="https://i.imgur.com/Cj6kg2X.png" group-title="VARIEDADES",CBTV Now
-https://cbtvnow.com:5866/hls/livest2024.m3u8
 #EXTINF:-1 tvg-id="h-cbtv-play" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/e71cc91240c7.png" group-title="VARIEDADES",CBTV Play
 https://stmv2.samcast.com.br/carla7379/carla7379/playlist.m3u8
 #EXTINF:-1 tvg-id="h-coletiva-tv" tvg-logo="https://placehold.co/512x512/0b3d91/white/png?text=Coletiva+TV" group-title="VARIEDADES",Coletiva TV
