@@ -12,6 +12,7 @@ FONTES = {
     "V": G + "LITUATUI/M3UPT/main/EPG/epg-vivoplay-br.xml.xz",
     "C": G + "limaalef/BrazilTVEPG/main/claro.xml",
     "L": G + "BuddyChewChew/lg-playlist-generator/main/LG_Channels_EPG_output/LG_Channels_BR.xml",
+    "T": G + "matthuisman/i.mjh.nz/master/PlutoTV/all.xml.gz",
     "K": G + "BuddyChewChew/lg-playlist-generator/main/LG_Channels_EPG_output/LG_Channels_KR.xml",
     "I": G + "BuddyChewChew/lg-playlist-generator/main/LG_Channels_EPG_output/LG_Channels_IN.xml",
     "J": G + "BuddyChewChew/lg-playlist-generator/main/LG_Channels_EPG_output/LG_Channels_JP.xml",
@@ -463,6 +464,10 @@ def main(saida):
                             progs[a] = v
         else:
             cid, progs = tid, dados["R"].get(tid, {}) if tid else {}
+            if pluto and not progs:
+                # Pluto TV: guia oficial; sem descricao nos canais estrangeiros, para o arquivo ficar leve
+                progs = {a: (z, [c for c in campos if c[0] != "desc" or " | " not in nome])
+                         for a, (z, campos) in dados["T"].get(tid, {}).items()}
         if progs:
             if cid not in canais:
                 real += 1
