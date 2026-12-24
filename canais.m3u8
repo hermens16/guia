@@ -7831,6 +7831,60 @@ https://600f07e114306.streamlock.net/PadrePioTV/livestream/playlist.m3u8
 https://cdn.streamhispanatv.net:3076/live/visiontvlive.m3u8
 #EXTINF:-1 tvg-id="h-tv-familia-col" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f64f.png" group-title="RELIGIOSO",TV Família - COL
 https://59d39900ebfb8.streamlock.net/tvfamilia_480p/tvfamilia_480p/playlist.m3u8
+#EXTINF:-1 tvg-id="h-puc-tv-go" tvg-name="PUC TV - GO" tvg-logo="https://i.imgur.com/LDBlemM.png" group-title="RELIGIOSO",PUC TV - GO
+https://stmv5.samcast.com.br/puctvgoias/puctvgoias/playlist.m3u8
+#EXTINF:-1 tvg-id="h-ewtn-espana-esp" tvg-name="EWTN España - ESP" tvg-logo="https://i.imgur.com/KvpMbkd.png" group-title="RELIGIOSO",EWTN España - ESP
+https://1211313014.rsc.cdn77.org/1211313014/index.m3u8
+#EXTINF:-1 tvg-id="h-maria-vision-mex" tvg-name="María Visión - MEX" tvg-logo="https://i.imgur.com/GylOPxE.png" group-title="RELIGIOSO",María Visión - MEX
+https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Mariavision/master.m3u8
+#EXTINF:-1 tvg-id="h-cristovision-col" tvg-name="Cristovisión - COL" tvg-logo="https://i.imgur.com/XIhCUY9.png" group-title="RELIGIOSO",Cristovisión - COL
+https://5fc584f3f19c9.streamlock.net/cristovision/videocristovision/playlist.m3u8
+#EXTINF:-1 tvg-id="h-canal-santa-maria-arg" tvg-name="Canal Santa María - ARG" tvg-logo="https://www.canalsantamaria.com.ar/images/santamaria_logo.jpg" group-title="RELIGIOSO",Canal Santa María - ARG
+https://streaming.telered.com.ar/santa-maria/streaming/mystream.m3u8
+#EXTINF:-1 tvg-id="h-la-voz-de-maria-dom" tvg-name="La Voz de Maria - DOM" tvg-logo="https://i.imgur.com/Zv8CxZX.png" group-title="RELIGIOSO",La Voz de Maria - DOM
+https://live.lavozdemaria.com:3436/live/lavozdemarialive.m3u8
+#EXTINF:-1 tvg-id="h-maria-vision-usa-eua" tvg-name="María Visión USA - EUA" tvg-logo="https://i.imgur.com/eaVt8R1.png" group-title="RELIGIOSO",María Visión USA - EUA
+https://1601580044.rsc.cdn77.org/live/_jcn_/amls:PALMIAMI/playlist.m3u8
+#EXTINF:-1 tvg-id="h-shalom-world-prayer-eua" tvg-name="Shalom World Prayer - EUA" tvg-logo="https://i.imgur.com/uUrTto3.png" group-title="RELIGIOSO",Shalom World Prayer - EUA
+https://broadcaster-1.cclouds.in/srt-4/channel4_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="h-shalom-world-eua" tvg-name="Shalom World - EUA" tvg-logo="https://i.imgur.com/wnNd3b8.png" group-title="RELIGIOSO",Shalom World - EUA
+https://broadcaster-1.cclouds.in/srt-2/channel2_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="h-shalom-world-europe-gbr" tvg-name="Shalom World Europe - GBR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/59/EWTN_Logo_Deutschland.png" group-title="RELIGIOSO",Shalom World Europe - GBR
+https://broadcaster-1.cclouds.in/srt/channel1_abr/playlist.m3u8
+#EXTINF:-1 tvg-id="h-divine-tv-usa-eua" tvg-name="Divine TV USA - EUA" tvg-logo="https://i.imgur.com/Yx0AnLW.png" group-title="RELIGIOSO",Divine TV USA - EUA
+https://playout7multirtmp.tulix.tv/live21/Stream1/playlist.m3u8
+#EXTINF:-1 tvg-id="h-ewtn-europe-gbr" tvg-name="EWTN Europe - GBR" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/c8/EWTN_Logo_and_Wordmark_%282016%29.svg/960px-EWTN_Logo_and_Wordmark_%282016%29.svg.png" group-title="RELIGIOSO",EWTN Europe - GBR
+https://cdn3.wowza.com/1/T2NXeHF6UGlGbHY3/WFluRldQ/hls/live/playlist.m3u8
+#EXTINF:-1 tvg-id="h-ewtn-canada-can" tvg-name="EWTN Canada - CAN" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/c8/EWTN_Logo_and_Wordmark_%282016%29.svg/960px-EWTN_Logo_and_Wordmark_%282016%29.svg.png" group-title="RELIGIOSO",EWTN Canada - CAN
+https://cdn3.wowza.com/1/YW5wSWZiRGd2eFlU/bGV0aVBq/hls/live/playlist.m3u8
+#EXTINF:-1 tvg-id="h-guadalupe-media-blz" tvg-name="Guadalupe Media - BLZ" tvg-logo="https://i.imgur.com/EfaOwRE.png" group-title="RELIGIOSO",Guadalupe Media - BLZ
+https://guadalupemedia.com/nextgen/GUADALUPE_MEDIA/index.m3u8
+#EXTINF:-1 tvg-id="h-noursat-english-lib" tvg-name="Noursat English - LIB" tvg-logo="https://i.imgur.com/RC5Kw82.png" group-title="RELIGIOSO",Noursat English - LIB
+https://svs.itworkscdn.net/noursatenglive/noursateng.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="h-maria-vision-ita" tvg-name="Maria Vision - ITA" tvg-logo="https://i.imgur.com/fdx5YXi.png" group-title="RELIGIOSO",Maria Vision - ITA
+https://1601580044.rsc.cdn77.org/live/_jcn_/amls:CHANNEL_2/playlist.m3u8
+#EXTINF:-1 tvg-id="h-medjugorje-italia-tv-ita" tvg-name="Medjugorje Italia TV - ITA" tvg-logo="https://i.imgur.com/hkZScXf.png" group-title="RELIGIOSO",Medjugorje Italia TV - ITA
+https://5f22d76e220e1.streamlock.net/medjugorjeitaliatv/medjugorjeitaliatv/playlist.m3u8
+#EXTINF:-1 tvg-id="h-tele-pace-trento-ita" tvg-name="Tele Pace Trento - ITA" tvg-logo="https://tvtvtv.ru/icons/telepace_trento.png" group-title="RELIGIOSO",Tele Pace Trento - ITA
+https://5a1178b42cc03.streamlock.net/telepacetrento/telepacetrento/playlist.m3u8
+#EXTINF:-1 tvg-id="h-tv-2000-ita" tvg-name="TV 2000 - ITA" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/0/0d/Logo_tv2000_2015.svg/960px-Logo_tv2000_2015.svg.png" group-title="RELIGIOSO",TV 2000 - ITA
+https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8
+#EXTINF:-1 tvg-id="h-ewtn-deutschland-ale" tvg-name="EWTN Deutschland - ALE" tvg-logo="https://i.imgur.com/NXeygNk.png" group-title="RELIGIOSO",EWTN Deutschland - ALE
+https://cdn3.wowza.com/1/ZUkxSDBrZHlMbjVn/ZkhNRFNZ/hls/live/playlist.m3u8
+#EXTINF:-1 tvg-id="h-ewtn-poland-pol" tvg-name="EWTN Poland - POL" tvg-logo="https://i.imgur.com/VtKYELf.png" group-title="RELIGIOSO",EWTN Poland - POL
+https://cdn3.wowza.com/1/ZHdrMWt1NjlDSzFu/bzdDVG10/hls/live/playlist.m3u8
+#EXTINF:-1 tvg-id="h-nour-al-koddas-lib" tvg-name="Nour Al Koddas - LIB" tvg-logo="https://i.imgur.com/dF4Mvts.png" group-title="RELIGIOSO",Nour Al Koddas - LIB
+https://svs.itworkscdn.net/nour1satlive/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-nour-al-sharq-lib" tvg-name="Nour Al Sharq - LIB" tvg-logo="https://i.imgur.com/EEy2dUr.png" group-title="RELIGIOSO",Nour Al Sharq - LIB
+https://svs.itworkscdn.net/nour8satlive/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-noursat-lib" tvg-name="NourSAT - LIB" tvg-logo="https://i.imgur.com/6Zs5rx4.png" group-title="RELIGIOSO",NourSAT - LIB
+https://svs.itworkscdn.net/nour4satlive/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-angelus-tv-rom" tvg-name="Angelus TV - ROM" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/12/Angelus_TV.svg/revision/latest/scale-to-width-down/512" group-title="RELIGIOSO",Angelus TV - ROM
+https://video.angelustv.ro/hls/angelustv.m3u8
+#EXTINF:-1 tvg-id="h-apostol-tv-hun" tvg-name="Apostol TV - HUN" tvg-logo="https://i.imgur.com/C43Cc9N.png" group-title="RELIGIOSO",Apostol TV - HUN
+https://live.apostoltv.hu/live/playlist.m3u8
+#EXTINF:-1 tvg-id="h-shalom-tv-ind" tvg-name="Shalom TV - IND" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHALOM_TV/images/LOGO_HD/image.png" group-title="RELIGIOSO",Shalom TV - IND
+https://d2c4zqo2rb5uf1.cloudfront.net/master.m3u8
 #EXTINF:-1 tvg-id="h-kuriakos-cine-por" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/4a038d0bc5a5.png" group-title="RELIGIOSO",Kuriakos Cine - POR
 https://w2.manasat.com/kcine/smil:kcine.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="h-kuriakos-kids-por" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/8f14511a7a2e.png" group-title="RELIGIOSO",Kuriakos Kids - POR
@@ -7907,8 +7961,6 @@ https://video09.logicahost.com.br/redefamilia/redefamilia/playlist.m3u8
 https://644398c.ha.azioncdn.net/primary/tvtemplo_480p.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="h-plenitude-tv" tvg-name="Plenitude TV" tvg-logo="https://i.imgur.com/DRx8rFq.png" group-title="RELIGIOSO",Plenitude TV
 https://strv.painelvox.top/plenitude/plenitude/playlist.m3u8
-#EXTINF:-1 tvg-id="h-puc-tv-go" tvg-name="PUC TV - GO" tvg-logo="https://i.imgur.com/LDBlemM.png" group-title="RELIGIOSO",PUC TV - GO
-https://stmv5.samcast.com.br/puctvgoias/puctvgoias/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tv-kairos-pa" tvg-name="TV Kairós - PA" tvg-logo="https://i.imgur.com/eTGwY1g.png" group-title="RELIGIOSO",TV Kairós - PA
 https://stmv2.voxtvhd.com.br/kairosfm893/kairosfm893/playlist.m3u8
 #EXTINF:-1 tvg-id="h-gospel-cartoon" tvg-name="Gospel Cartoon" tvg-logo="https://i.imgur.com/yxjPno5.png" group-title="RELIGIOSO",Gospel Cartoon
@@ -7953,8 +8005,6 @@ https://tv.frecuenciaf.com/live/envivo_1080p4000kbs/index.m3u8
 https://alfa.betheltv.tv/srt/3_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="h-conexion-positiva-television-crc" tvg-name="Conexión Positiva Televisión - CRC" tvg-logo="https://i.ibb.co/HSSyRDs/conexion-positiva.png" group-title="RELIGIOSO",Conexión Positiva Televisión - CRC
 https://tvstream.conexionpositivaradio.com/memfs/69239c4d-4116-4f4f-b065-bf17e81b1411.m3u8
-#EXTINF:-1 tvg-id="h-la-voz-de-maria-dom" tvg-name="La Voz de Maria - DOM" tvg-logo="https://i.imgur.com/Zv8CxZX.png" group-title="RELIGIOSO",La Voz de Maria - DOM
-https://live.lavozdemaria.com:3436/live/lavozdemarialive.m3u8
 #EXTINF:-1 tvg-id="h-tv-cret-slv" tvg-name="TV CRET - SLV" tvg-logo="https://i.imgur.com/ChonoKb.png" group-title="RELIGIOSO",TV CRET - SLV
 https://radiocret.net:8082/hls/tvcret.m3u8
 #EXTINF:-1 tvg-id="h-canal-mas-uru" tvg-name="Canal Mas - URU" tvg-logo="https://i.imgur.com/gs1L1mW.png" group-title="RELIGIOSO",Canal Mas - URU
@@ -7989,12 +8039,8 @@ https://panjabtv.akamaized.net/panjabtv/panjabtvhlsout/playlist.m3u8
 https://mdn.dg.church/673ac57a073a4-1/index.m3u8
 #EXTINF:-1 tvg-id="h-huda-tv-egi" tvg-name="Huda TV - EGI" tvg-logo="https://i.imgur.com/1UUjU26.png" group-title="RELIGIOSO",Huda TV - EGI
 https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
-#EXTINF:-1 tvg-id="h-guadalupe-media-blz" tvg-name="Guadalupe Media - BLZ" tvg-logo="https://i.imgur.com/EfaOwRE.png" group-title="RELIGIOSO",Guadalupe Media - BLZ
-https://guadalupemedia.com/nextgen/GUADALUPE_MEDIA/index.m3u8
 #EXTINF:-1 tvg-id="h-marjaeyat-tv-english-irq" tvg-name="Marjaeyat TV English - IRQ" tvg-logo="https://i.imgur.com/Dvf61Jp.png" group-title="RELIGIOSO",Marjaeyat TV English - IRQ
 https://livefa.marjaeyattv.com/mtv_en/playlist.m3u8
-#EXTINF:-1 tvg-id="h-noursat-english-lib" tvg-name="Noursat English - LIB" tvg-logo="https://i.imgur.com/RC5Kw82.png" group-title="RELIGIOSO",Noursat English - LIB
-https://svs.itworkscdn.net/noursatenglive/noursateng.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="h-meie-tv-mali-mli" tvg-name="Meie TV Mali - MLI" tvg-logo="https://www.eglisemeiemali.org/wp-content/uploads/2024/01/logo-MEIE2023.png" group-title="RELIGIOSO",Meie TV Mali - MLI
 https://meietv.eglisemeiemali.org/hls/meie.m3u8
 #EXTINF:-1 tvg-id="h-madani-channel-english-paq" tvg-name="Madani Channel English - PAQ" tvg-logo="https://i.imgur.com/Abi9j0A.png" group-title="RELIGIOSO",Madani Channel English - PAQ
@@ -8009,20 +8055,10 @@ https://streamfi-dreamtv1.zettawiseroutes.com:8181/hls/stream.m3u8
 https://api.albayane.ci/streams/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="h-ahlou-sunnah-tv-sen" tvg-name="Ahlou Sunnah TV - SEN" tvg-logo="https://sunnahmediagroupe.com/logo.webp" group-title="RELIGIOSO",Ahlou Sunnah TV - SEN
 https://tv.sunnahmediagroupe.com/index.m3u8
-#EXTINF:-1 tvg-id="h-maria-vision-ita" tvg-name="Maria Vision - ITA" tvg-logo="https://i.imgur.com/fdx5YXi.png" group-title="RELIGIOSO",Maria Vision - ITA
-https://1601580044.rsc.cdn77.org/live/_jcn_/amls:CHANNEL_2/playlist.m3u8
-#EXTINF:-1 tvg-id="h-medjugorje-italia-tv-ita" tvg-name="Medjugorje Italia TV - ITA" tvg-logo="https://i.imgur.com/hkZScXf.png" group-title="RELIGIOSO",Medjugorje Italia TV - ITA
-https://5f22d76e220e1.streamlock.net/medjugorjeitaliatv/medjugorjeitaliatv/playlist.m3u8
 #EXTINF:-1 tvg-id="h-parole-di-vita-ita" tvg-name="Parole di Vita - ITA" tvg-logo="https://i.imgur.com/vkFlXbR.png" group-title="RELIGIOSO",Parole di Vita - ITA
 https://stream.paroledivita.org/paroledivita.m3u8
-#EXTINF:-1 tvg-id="h-tele-pace-trento-ita" tvg-name="Tele Pace Trento - ITA" tvg-logo="https://tvtvtv.ru/icons/telepace_trento.png" group-title="RELIGIOSO",Tele Pace Trento - ITA
-https://5a1178b42cc03.streamlock.net/telepacetrento/telepacetrento/playlist.m3u8
-#EXTINF:-1 tvg-id="h-tv-2000-ita" tvg-name="TV 2000 - ITA" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/0/0d/Logo_tv2000_2015.svg/960px-Logo_tv2000_2015.svg.png" group-title="RELIGIOSO",TV 2000 - ITA
-https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8
 #EXTINF:-1 tvg-id="h-fgtv-cor" tvg-name="FGTV - COR" tvg-logo="https://i.ibb.co/crxz0fd/yfgc-hearder-logo.png" group-title="RELIGIOSO",FGTV - COR
 https://fgtvlive.fgtv.com/smil:fgtv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="h-ewtn-poland-pol" tvg-name="EWTN Poland - POL" tvg-logo="https://i.imgur.com/VtKYELf.png" group-title="RELIGIOSO",EWTN Poland - POL
-https://cdn3.wowza.com/1/ZHdrMWt1NjlDSzFu/bzdDVG10/hls/live/playlist.m3u8
 #EXTINF:-1 tvg-id="h-himlen-tv7-fin" tvg-name="Himlen TV7 - FIN" tvg-logo="https://i.imgur.com/k8a7KNn.png" group-title="RELIGIOSO",Himlen TV7 - FIN
 https://vod.tv7.fi/tv7-se/_definst_/smil:tv7-se.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="h-kanal-10-sverige-sue" tvg-name="Kanal 10 Sverige - SUE" tvg-logo="https://i.imgur.com/FGGPANK.png" group-title="RELIGIOSO",Kanal 10 Sverige - SUE
@@ -8049,12 +8085,6 @@ https://live.mahdawioun.tv/stream/mahdawioun/playlist.m3u8
 https://livefa.marjaeyattv.com/mtv_ar/playlist.m3u8
 #EXTINF:-1 tvg-id="h-aliman-tv-lib" tvg-name="Aliman TV - LIB" tvg-logo="https://i.imgur.com/4WKQppG.png" group-title="RELIGIOSO",Aliman TV - LIB
 https://svs.itworkscdn.net/alimanlive/imantv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="h-nour-al-koddas-lib" tvg-name="Nour Al Koddas - LIB" tvg-logo="https://i.imgur.com/dF4Mvts.png" group-title="RELIGIOSO",Nour Al Koddas - LIB
-https://svs.itworkscdn.net/nour1satlive/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="h-nour-al-sharq-lib" tvg-name="Nour Al Sharq - LIB" tvg-logo="https://i.imgur.com/EEy2dUr.png" group-title="RELIGIOSO",Nour Al Sharq - LIB
-https://svs.itworkscdn.net/nour8satlive/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="h-noursat-lib" tvg-name="NourSAT - LIB" tvg-logo="https://i.imgur.com/6Zs5rx4.png" group-title="RELIGIOSO",NourSAT - LIB
-https://svs.itworkscdn.net/nour4satlive/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="h-3abn-russia-rus" tvg-name="3ABN Russia - RUS" tvg-logo="https://i.imgur.com/4fhBbam.png" group-title="RELIGIOSO",3ABN Russia - RUS
 https://hls.tv.3angels.ru/stream.m3u8
 #EXTINF:-1 tvg-id="h-soyuz-rus" tvg-name="Soyuz - RUS" tvg-logo="https://i.imgur.com/w3OewHc.png" group-title="RELIGIOSO",Soyuz - RUS
@@ -8065,12 +8095,8 @@ https://lifetv.bitflip.ee/live/stream1_1/index.m3u8
 https://lifetv.bitflip.ee/live/stream2.m3u8
 #EXTINF:-1 tvg-id="h-sercem-tv-tur" tvg-name="Sercem TV - TUR" tvg-logo="https://sercemtv.com.tr/sercemlogo.jpg" group-title="RELIGIOSO",Sercem TV - TUR
 https://canli.sercemtv.com.tr/hls/0/stream.m3u8
-#EXTINF:-1 tvg-id="h-angelus-tv-rom" tvg-name="Angelus TV - ROM" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/12/Angelus_TV.svg/revision/latest/scale-to-width-down/512" group-title="RELIGIOSO",Angelus TV - ROM
-https://video.angelustv.ro/hls/angelustv.m3u8
 #EXTINF:-1 tvg-id="h-misa-tv-rom" tvg-name="MISA TV - ROM" tvg-logo="https://i.imgur.com/2RxQNm6.png" group-title="RELIGIOSO",MISA TV - ROM
 https://vidl.misatv.ro:5050/MSTV/romanian_720p_baseline/playlist.m3u8
-#EXTINF:-1 tvg-id="h-apostol-tv-hun" tvg-name="Apostol TV - HUN" tvg-logo="https://i.imgur.com/C43Cc9N.png" group-title="RELIGIOSO",Apostol TV - HUN
-https://live.apostoltv.hu/live/playlist.m3u8
 #EXTINF:-1 tvg-id="h-lifetv-esl" tvg-name="LifeTv - ESL" tvg-logo="https://i.imgur.com/jO8kAY2.png" group-title="RELIGIOSO",LifeTv - ESL
 https://lifetv.mpks.sk/s.m3u8
 #EXTINF:-1 tvg-id="h-rtv-pendimi-sui" tvg-name="RTV Pendimi - SUI" tvg-logo="https://i.ibb.co/tD48GMD/RTV-Pendimi.png" group-title="RELIGIOSO",RTV Pendimi - SUI
@@ -9685,6 +9711,288 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_SPAAC.a
 https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SPAAC.aac?dist=radios.com.br&1735919872327
 #EXTINF:-1 tvg-id="h-cultura-do-para" tvg-logo="https://i.imgur.com/vfYMS0k.png" group-title="RÁDIO",Cultura do Pará
 https://www.portalcultura.com.br/playerhtml/funtelpa/radio_funtelpa/playlist.m3u8
+#EXTINF:-1 tvg-id="h-foz-do-iguacu-ponte-da-amizade-pr" tvg-name="Foz do Iguaçu: Ponte da Amizade - PR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d9.png" group-title="CÂMERAS AO VIVO",Foz do Iguaçu: Ponte da Amizade - PR
+https://5b33b873179a2.streamlock.net:1443/camerapontefoz/camerapontefoz.stream/chunklist.m3u8
+#EXTINF:-1 tvg-id="h-catve-avenida-ao-vivo-pr" tvg-name="Catve: Avenida ao Vivo - PR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d9.png" group-title="CÂMERAS AO VIVO",Catve: Avenida ao Vivo - PR
+https://5b33b873179a2.streamlock.net:1443/cameradiscolandia/cameradiscolandia.stream/chunklist.m3u8
+#EXTINF:-1 tvg-id="h-via-dutra-km-230-sao-paulo-sp" tvg-name="Via Dutra KM 230: São Paulo - SP" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f6e3.png" group-title="CÂMERAS AO VIVO",Via Dutra KM 230: São Paulo - SP
+https://dlziwpy8wmigq.cloudfront.net/out/v1/e664a9b9ae1d4de38ac33c70857a1371/CMAF_HLS/index.m3u8
+#EXTINF:-1 tvg-id="h-via-dutra-km-202-aruja-sp" tvg-name="Via Dutra KM 202: Arujá - SP" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f6e3.png" group-title="CÂMERAS AO VIVO",Via Dutra KM 202: Arujá - SP
+https://d3b8201cy0qzzb.cloudfront.net/out/v1/f7d3e1cb49d04cd9a8f4d18c17cb4d1f/CMAF_HLS/index.m3u8
+#EXTINF:-1 tvg-id="h-via-dutra-km-100-taubate-sp" tvg-name="Via Dutra KM 100: Taubaté - SP" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f6e3.png" group-title="CÂMERAS AO VIVO",Via Dutra KM 100: Taubaté - SP
+https://dlziwpy8wmigq.cloudfront.net/out/v1/e324b6a41320417c9e63b06835fd3a5f/CMAF_HLS/index.m3u8
+#EXTINF:-1 tvg-id="h-via-dutra-km-78-roseira-sp" tvg-name="Via Dutra KM 78: Roseira - SP" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f6e3.png" group-title="CÂMERAS AO VIVO",Via Dutra KM 78: Roseira - SP
+https://d3b8201cy0qzzb.cloudfront.net/out/v1/db7ff89ac2dc4a2fa37f763f27429d86/CMAF_HLS/index.m3u8
+#EXTINF:-1 tvg-id="h-via-dutra-km-315-itatiaia-rj" tvg-name="Via Dutra KM 315: Itatiaia - RJ" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f6e3.png" group-title="CÂMERAS AO VIVO",Via Dutra KM 315: Itatiaia - RJ
+https://d3b8201cy0qzzb.cloudfront.net/out/v1/12d7e2e551894165a5e2d08fc2b58b20/CMAF_HLS/index.m3u8
+#EXTINF:-1 tvg-id="h-via-dutra-km-224-paracambi-rj" tvg-name="Via Dutra KM 224: Paracambi - RJ" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f6e3.png" group-title="CÂMERAS AO VIVO",Via Dutra KM 224: Paracambi - RJ
+https://dlziwpy8wmigq.cloudfront.net/out/v1/4e01de7aff184385a6a4cff8524c742f/CMAF_HLS/index.m3u8
+#EXTINF:-1 tvg-id="h-praia-cascais-por" tvg-name="Praia: Cascais - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Cascais - POR
+https://video-auth1.iol.pt/beachcam/praiadospescadores/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-carcavelos-por" tvg-name="Praia: Carcavelos - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Carcavelos - POR
+https://video-auth1.iol.pt/beachcam/carcavelos2/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-carcavelos-norte-por" tvg-name="Praia: Carcavelos Norte - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Carcavelos Norte - POR
+https://video-auth1.iol.pt/beachcam/bccarcavelosnortefixa/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-carcavelos-calhau-por" tvg-name="Praia: Carcavelos Calhau - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Carcavelos Calhau - POR
+https://video-auth1.iol.pt/beachcam/bccarcaveloscalhaufixa/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-costa-da-caparica-por" tvg-name="Praia: Costa da Caparica - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Costa da Caparica - POR
+https://video-auth1.iol.pt/beachcam/costacaparicacds/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-costa-da-caparica-norte-por" tvg-name="Praia: Costa da Caparica Norte - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Costa da Caparica Norte - POR
+https://video-auth1.iol.pt/beachcam/bccaparicanortefixa/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-costa-da-caparica-tarquinio-por" tvg-name="Praia: Costa da Caparica Tarquínio - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Costa da Caparica Tarquínio - POR
+https://video-auth1.iol.pt/beachcam/bctarquinho/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-costa-da-caparica-riviera-por" tvg-name="Praia: Costa da Caparica Riviera - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Costa da Caparica Riviera - POR
+https://video-auth1.iol.pt/beachcam/riviera/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-fonte-da-telha-por" tvg-name="Praia: Fonte da Telha - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Fonte da Telha - POR
+https://video-auth1.iol.pt/beachcam/bcbambu/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-lagoa-de-albufeira-por" tvg-name="Praia: Lagoa de Albufeira - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Lagoa de Albufeira - POR
+https://video-auth1.iol.pt/beachcam/bclagoaalbufeira/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-peniche-baleal-por" tvg-name="Praia: Peniche Baleal - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Peniche Baleal - POR
+https://video-auth1.iol.pt/beachcam/bcbalealgeral/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-peniche-lagide-por" tvg-name="Praia: Peniche Lagide - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Peniche Lagide - POR
+https://video-auth1.iol.pt/beachcam/bclagidefixa/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-peniche-molhe-leste-por" tvg-name="Praia: Peniche Molhe Leste - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Peniche Molhe Leste - POR
+https://video-auth1.iol.pt/beachcam/bcmolheleste/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-peniche-consolacao-por" tvg-name="Praia: Peniche Consolação - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Peniche Consolação - POR
+https://video-auth1.iol.pt/beachcam/bcconsolacao/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-areia-branca-por" tvg-name="Praia: Areia Branca - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Areia Branca - POR
+https://video-auth1.iol.pt/beachcam/bcareiabranca/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-foz-do-arelho-por" tvg-name="Praia: Foz do Arelho - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Foz do Arelho - POR
+https://video-auth1.iol.pt/beachcam/bcfozdoarelho/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-figueira-da-foz-por" tvg-name="Praia: Figueira da Foz - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Figueira da Foz - POR
+https://video-auth1.iol.pt/beachcam/bcfigueiracabeledo/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-murtinheira-por" tvg-name="Praia: Murtinheira - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Murtinheira - POR
+https://video-auth1.iol.pt/beachcam/bcmurtinheira/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-costa-nova-por" tvg-name="Praia: Costa Nova - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Costa Nova - POR
+https://video-auth1.iol.pt/beachcam/costanova/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-leca-da-palmeira-por" tvg-name="Praia: Leça da Palmeira - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Leça da Palmeira - POR
+https://video-auth1.iol.pt/beachcam/lecadapalmeira/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-leca-da-palmeira-farol-por" tvg-name="Praia: Leça da Palmeira Farol - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Leça da Palmeira Farol - POR
+https://video-auth1.iol.pt/beachcam/bcfarolleca/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-apulia-por" tvg-name="Praia: Apúlia - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Apúlia - POR
+https://video-auth1.iol.pt/beachcam/bcapulia/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-esposende-por" tvg-name="Praia: Esposende - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Esposende - POR
+https://video-auth1.iol.pt/beachcam/bcfarolesposende/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-dornes-rio-zezere-por" tvg-name="Praia: Dornes Rio Zêzere - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Dornes Rio Zêzere - POR
+https://video-auth1.iol.pt/beachcam/bcdornes/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-almograve-por" tvg-name="Praia: Almograve - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Almograve - POR
+https://video-auth1.iol.pt/beachcam/bcalmograve/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-carvalhal-por" tvg-name="Praia: Carvalhal - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Carvalhal - POR
+https://video-auth1.iol.pt/beachcam/bccarvalhalodemira/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-odeceixe-por" tvg-name="Praia: Odeceixe - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Odeceixe - POR
+https://video-auth1.iol.pt/beachcam/bcodeceixe/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-monte-clerigo-por" tvg-name="Praia: Monte Clérigo - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Monte Clérigo - POR
+https://video-auth1.iol.pt/beachcam/bcmonteclerigo/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-arrifana-por" tvg-name="Praia: Arrifana - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Arrifana - POR
+https://video-auth1.iol.pt/beachcam/arrifana/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-meia-praia-lagos-por" tvg-name="Praia: Meia Praia Lagos - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Meia Praia Lagos - POR
+https://video-auth1.iol.pt/beachcam/meiapraia/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-alvor-por" tvg-name="Praia: Alvor - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Alvor - POR
+https://video-auth1.iol.pt/beachcam/alvor/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-alvor-nascente-por" tvg-name="Praia: Alvor Nascente - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Alvor Nascente - POR
+https://video-auth1.iol.pt/beachcam/bcalvornascente/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-ferragudo-por" tvg-name="Praia: Ferragudo - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Ferragudo - POR
+https://video-auth1.iol.pt/beachcam/ferragudo/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-carvoeiro-por" tvg-name="Praia: Carvoeiro - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Carvoeiro - POR
+https://video-auth1.iol.pt/beachcam/carvoeiro/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-armacao-de-pera-por" tvg-name="Praia: Armação de Pêra - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Armação de Pêra - POR
+https://video-auth1.iol.pt/beachcam/armacaodepera/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-praia-de-faro-por" tvg-name="Praia: Praia de Faro - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Praia de Faro - POR
+https://video-auth1.iol.pt/beachcam/bcfaropraia/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-faro-por" tvg-name="Praia: Faro - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Faro - POR
+https://video-auth1.iol.pt/beachcam/bcfaro/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-faro-ilha-da-culatra-por" tvg-name="Praia: Faro Ilha da Culatra - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Faro Ilha da Culatra - POR
+https://video-auth1.iol.pt/beachcam/bcfarolfaro/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-madeira-paul-do-mar-por" tvg-name="Praia: Madeira Paul do Mar - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Madeira Paul do Mar - POR
+https://video-auth1.iol.pt/beachcam/madeirajardimdomar/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-madeira-seixal-por" tvg-name="Praia: Madeira Seixal - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Madeira Seixal - POR
+https://video-auth1.iol.pt/beachcam/bcmadeiraseixal/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-porto-santo-por" tvg-name="Praia: Porto Santo - POR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Porto Santo - POR
+https://video-auth1.iol.pt/beachcam/bcportosanto/playlist.m3u8
+#EXTINF:-1 tvg-id="h-porto-de-la-duquesa-esp" tvg-name="Porto de La Duquesa - ESP" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Porto de La Duquesa - ESP
+https://cdn-003.whatsupcams.com/hls/es_duquesa01.m3u8
+#EXTINF:-1 tvg-id="h-zoo-san-diego-elefantes-eua" tvg-name="Zoo San Diego: Elefantes - EUA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f418.png" group-title="CÂMERAS AO VIVO",Zoo San Diego: Elefantes - EUA
+https://elephants.hls.camzonecdn.com/CamzoneStreams/elephants/Playlist.m3u8
+#EXTINF:-1 tvg-id="h-zoo-san-diego-urso-polar-eua" tvg-name="Zoo San Diego: Urso Polar - EUA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f43b.png" group-title="CÂMERAS AO VIVO",Zoo San Diego: Urso Polar - EUA
+https://polarplunge.hls.camzonecdn.com/CamzoneStreams/polarplunge/Playlist.m3u8
+#EXTINF:-1 tvg-id="h-zoo-san-diego-pinguins-eua" tvg-name="Zoo San Diego: Pinguins - EUA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f427.png" group-title="CÂMERAS AO VIVO",Zoo San Diego: Pinguins - EUA
+https://zssd-penguin.hls.camzonecdn.com/CamzoneStreams/zssd-penguin/Playlist.m3u8
+#EXTINF:-1 tvg-id="h-zoo-san-diego-coalas-eua" tvg-name="Zoo San Diego: Coalas - EUA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f428.png" group-title="CÂMERAS AO VIVO",Zoo San Diego: Coalas - EUA
+https://zssd-koala.hls.camzonecdn.com/CamzoneStreams/zssd-koala/Playlist.m3u8
+#EXTINF:-1 tvg-id="h-zoo-san-diego-tigres-eua" tvg-name="Zoo San Diego: Tigres - EUA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f405.png" group-title="CÂMERAS AO VIVO",Zoo San Diego: Tigres - EUA
+https://zssd-tiger.hls.camzonecdn.com/CamzoneStreams/zssd-tiger/Playlist.m3u8
+#EXTINF:-1 tvg-id="h-zoo-san-diego-macacos-eua" tvg-name="Zoo San Diego: Macacos - EUA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f412.png" group-title="CÂMERAS AO VIVO",Zoo San Diego: Macacos - EUA
+https://ape.hls.camzonecdn.com/CamzoneStreams/ape/Playlist.m3u8
+#EXTINF:-1 tvg-id="h-zoo-san-diego-babuinos-eua" tvg-name="Zoo San Diego: Babuínos - EUA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f412.png" group-title="CÂMERAS AO VIVO",Zoo San Diego: Babuínos - EUA
+https://zssd-baboon.hls.camzonecdn.com/CamzoneStreams/zssd-baboon/Playlist.m3u8
+#EXTINF:-1 tvg-id="h-zoo-san-diego-savana-eua" tvg-name="Zoo San Diego: Savana - EUA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f43e.png" group-title="CÂMERAS AO VIVO",Zoo San Diego: Savana - EUA
+https://zssd-kijami.hls.camzonecdn.com/CamzoneStreams/zssd-kijami/Playlist.m3u8
+#EXTINF:-1 tvg-id="h-zoo-san-diego-ornitorrinco-eua" tvg-name="Zoo San Diego: Ornitorrinco - EUA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f43e.png" group-title="CÂMERAS AO VIVO",Zoo San Diego: Ornitorrinco - EUA
+https://zssd-platypus.hls.camzonecdn.com/CamzoneStreams/zssd-platypus/Playlist.m3u8
+#EXTINF:-1 tvg-id="h-zoo-san-diego-condor-eua" tvg-name="Zoo San Diego: Condor - EUA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f426.png" group-title="CÂMERAS AO VIVO",Zoo San Diego: Condor - EUA
+https://zssd-condorhd.hls.camzonecdn.com/CamzoneStreams/zssd-condorhd/Playlist.m3u8
+#EXTINF:-1 tvg-id="h-zoo-san-diego-toca-da-coruja-eua" tvg-name="Zoo San Diego: Toca da Coruja - EUA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f989.png" group-title="CÂMERAS AO VIVO",Zoo San Diego: Toca da Coruja - EUA
+https://zssd-owlburrow.hls.camzonecdn.com/CamzoneStreams/zssd-owlburrow/Playlist.m3u8
+#EXTINF:-1 tvg-id="h-aquario-recife-eua" tvg-name="Aquário: Recife - EUA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f41f.png" group-title="CÂMERAS AO VIVO",Aquário: Recife - EUA
+https://5ad79df289937.streamlock.net/Aquarium-WebCams/Secret-Reef.stream/chunklist.m3u8
+#EXTINF:-1 tvg-id="h-aquario-pinguins-eua" tvg-name="Aquário: Pinguins - EUA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f427.png" group-title="CÂMERAS AO VIVO",Aquário: Pinguins - EUA
+https://5ad79df289937.streamlock.net/Aquarium-WebCams/Penguins.stream/chunklist.m3u8
+#EXTINF:-1 tvg-id="h-myrtle-beach-praia-eua" tvg-name="Myrtle Beach: Praia - EUA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Myrtle Beach: Praia - EUA
+https://5ab0d1d85f91f.streamlock.net/Riptydz/cam-rt-beach.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-myrtle-beach-avenida-eua" tvg-name="Myrtle Beach: Avenida - EUA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Myrtle Beach: Avenida - EUA
+https://5ab0d1d85f91f.streamlock.net/Riptydz/cam-rt-blvd.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-myrtle-beach-volei-eua" tvg-name="Myrtle Beach: Vôlei - EUA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Myrtle Beach: Vôlei - EUA
+https://5ab0d1d85f91f.streamlock.net/Riptydz/cam-rt-volleyball.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-transito-lake-tahoe-hwy-50-e-89-eua" tvg-name="Trânsito: Lake Tahoe Hwy 50 e 89 - EUA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f6e3.png" group-title="CÂMERAS AO VIVO",Trânsito: Lake Tahoe Hwy 50 e 89 - EUA
+https://wzmedia.dot.ca.gov/D3/50_JCT89N_ED50_EB.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-transito-lake-tahoe-ski-run-eua" tvg-name="Trânsito: Lake Tahoe Ski Run - EUA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f6e3.png" group-title="CÂMERAS AO VIVO",Trânsito: Lake Tahoe Ski Run - EUA
+https://wzmedia.dot.ca.gov/D3/50_Ski_Run_Blvd_ED50_EB.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-transito-kings-beach-eua" tvg-name="Trânsito: Kings Beach - EUA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f6e3.png" group-title="CÂMERAS AO VIVO",Trânsito: Kings Beach - EUA
+https://wzmedia.dot.ca.gov/D3/28_JCT267_JWO_KINGS_BEACH_PLA28_EB.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-transito-donner-summit-eua" tvg-name="Trânsito: Donner Summit - EUA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f6e3.png" group-title="CÂMERAS AO VIVO",Trânsito: Donner Summit - EUA
+https://wzmedia.dot.ca.gov/D3/80_Donner_Summit_JWO_NEV80_EB.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-transito-echo-summit-eua" tvg-name="Trânsito: Echo Summit - EUA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f6e3.png" group-title="CÂMERAS AO VIVO",Trânsito: Echo Summit - EUA
+https://wzmedia.dot.ca.gov/D3/50_Echo_Summit_ED50_EB.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-transito-twin-bridges-eua" tvg-name="Trânsito: Twin Bridges - EUA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f6e3.png" group-title="CÂMERAS AO VIVO",Trânsito: Twin Bridges - EUA
+https://wzmedia.dot.ca.gov/D3/50_Twin_bridges_ED50_WB.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-transito-santa-monica-i-10-eua" tvg-name="Trânsito: Santa Monica I-10 - EUA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f6e3.png" group-title="CÂMERAS AO VIVO",Trânsito: Santa Monica I-10 - EUA
+https://wzmedia.dot.ca.gov/D7/CCTV-101.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-transito-long-beach-i-710-eua" tvg-name="Trânsito: Long Beach I-710 - EUA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f6e3.png" group-title="CÂMERAS AO VIVO",Trânsito: Long Beach I-710 - EUA
+https://wzmedia.dot.ca.gov/D7/CCTV-269.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-transito-coronado-san-diego-eua" tvg-name="Trânsito: Coronado San Diego - EUA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f6e3.png" group-title="CÂMERAS AO VIVO",Trânsito: Coronado San Diego - EUA
+https://wzmedia.dot.ca.gov/D11/C304_SB_282_at_4th_and_Alameda_Coronado.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-transito-avila-beach-us-101-eua" tvg-name="Trânsito: Avila Beach US-101 - EUA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f6e3.png" group-title="CÂMERAS AO VIVO",Trânsito: Avila Beach US-101 - EUA
+https://wzmedia.dot.ca.gov/D5/101atAvilaBeachDr.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-dawlish-gbr" tvg-name="Praia: Dawlish - GBR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Dawlish - GBR
+https://camsecure.co/HLS/dawlish.m3u8
+#EXTINF:-1 tvg-id="h-praia-westward-ho-gbr" tvg-name="Praia: Westward Ho! - GBR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Westward Ho! - GBR
+https://camsecure.co/HLS/westho.m3u8
+#EXTINF:-1 tvg-id="h-praia-worthing-gbr" tvg-name="Praia: Worthing - GBR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Worthing - GBR
+https://camsecure.uk/HLS/worthingsailing.m3u8
+#EXTINF:-1 tvg-id="h-porto-torquay-gbr" tvg-name="Porto: Torquay - GBR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Porto: Torquay - GBR
+https://camsecure.co/HLS/boatq1.m3u8
+#EXTINF:-1 tvg-id="h-trens-crewe-gbr" tvg-name="Trens: Crewe - GBR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f686.png" group-title="CÂMERAS AO VIVO",Trens: Crewe - GBR
+https://maybach.railcam.co.uk/Crewe2_16754/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="h-trens-shrewsbury-gbr" tvg-name="Trens: Shrewsbury - GBR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f686.png" group-title="CÂMERAS AO VIVO",Trens: Shrewsbury - GBR
+https://paxman.railcam.co.uk/Shrewsbury_10933/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="h-trens-viaduto-ribblehead-gbr" tvg-name="Trens: Viaduto Ribblehead - GBR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f686.png" group-title="CÂMERAS AO VIVO",Trens: Viaduto Ribblehead - GBR
+https://paxman.railcam.co.uk/Ribblehead_Viaduct/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="h-trens-bedford-gbr" tvg-name="Trens: Bedford - GBR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f686.png" group-title="CÂMERAS AO VIVO",Trens: Bedford - GBR
+https://paxman.railcam.co.uk/Bedford1_25194/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="h-trens-princes-risborough-gbr" tvg-name="Trens: Princes Risborough - GBR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f686.png" group-title="CÂMERAS AO VIVO",Trens: Princes Risborough - GBR
+https://paxman.railcam.co.uk/Princes-Risborough_95234/tracks-v1/mono.m3u8
+#EXTINF:-1 tvg-id="h-trens-flitwick-gbr" tvg-name="Trens: Flitwick - GBR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f686.png" group-title="CÂMERAS AO VIVO",Trens: Flitwick - GBR
+https://maybach.railcam.co.uk/Flitwick_99123/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="h-trens-hebden-bridge-gbr" tvg-name="Trens: Hebden Bridge - GBR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f686.png" group-title="CÂMERAS AO VIVO",Trens: Hebden Bridge - GBR
+https://maybach.railcam.co.uk/Hebden_41043/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="h-trens-todmorden-gbr" tvg-name="Trens: Todmorden - GBR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f686.png" group-title="CÂMERAS AO VIVO",Trens: Todmorden - GBR
+https://maybach.railcam.co.uk/Todmorden_19065/tracks-v1/mono.m3u8
+#EXTINF:-1 tvg-id="h-trens-apperley-bridge-gbr" tvg-name="Trens: Apperley Bridge - GBR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f686.png" group-title="CÂMERAS AO VIVO",Trens: Apperley Bridge - GBR
+https://maybach.railcam.co.uk/ApperleyBridge_20194/tracks-v1/mono.m3u8
+#EXTINF:-1 tvg-id="h-trens-cramlington-gbr" tvg-name="Trens: Cramlington - GBR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f686.png" group-title="CÂMERAS AO VIVO",Trens: Cramlington - GBR
+https://maybach.railcam.co.uk/Cramlington_54382/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="h-trens-uphall-gbr" tvg-name="Trens: Uphall - GBR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f686.png" group-title="CÂMERAS AO VIVO",Trens: Uphall - GBR
+https://maybach.railcam.co.uk/Uphall_96341/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="h-trens-groombridge-gbr" tvg-name="Trens: Groombridge - GBR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f686.png" group-title="CÂMERAS AO VIVO",Trens: Groombridge - GBR
+https://maybach.railcam.co.uk/Groombridge_20182/tracks-v1/mono.m3u8
+#EXTINF:-1 tvg-id="h-trens-abergynolwyn-gbr" tvg-name="Trens: Abergynolwyn - GBR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f686.png" group-title="CÂMERAS AO VIVO",Trens: Abergynolwyn - GBR
+https://maybach.railcam.co.uk/Abergynolwyn_68473/tracks-v1/mono.m3u8
+#EXTINF:-1 tvg-id="h-porto-tralee-irl" tvg-name="Porto: Tralee - IRL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Porto: Tralee - IRL
+https://cdn-004.whatsupcams.com/hls/ie_tralee01.m3u8
+#EXTINF:-1 tvg-id="h-praia-biarritz-fra" tvg-name="Praia: Biarritz - FRA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Biarritz - FRA
+https://live.viewsurf.com/liveedge/biarritzgrandeplage_1_1.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-anglet-fra" tvg-name="Praia: Anglet - FRA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Anglet - FRA
+https://live.viewsurf.com/liveedge/anglet01_1_1.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-anglet-2-fra" tvg-name="Praia: Anglet 2 - FRA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Anglet 2 - FRA
+https://live.viewsurf.com/liveedge/anglet02_1_1.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-anglet-3-fra" tvg-name="Praia: Anglet 3 - FRA" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Anglet 3 - FRA
+https://live.viewsurf.com/liveedge/anglet07_1_1.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-porto-vlissingen-hol" tvg-name="Porto: Vlissingen - HOL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f6a2.png" group-title="CÂMERAS AO VIVO",Porto: Vlissingen - HOL
+https://5b8d2cbe62ad6.streamlock.net/live/vlissingen4.stream/chunklist.m3u8
+#EXTINF:-1 tvg-id="h-porto-nes-ameland-hol" tvg-name="Porto: Nes Ameland - HOL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f6a2.png" group-title="CÂMERAS AO VIVO",Porto: Nes Ameland - HOL
+https://5b8d2cbe62ad6.streamlock.net/live/nes-waddenhaven.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-barco-bontekoe-hol" tvg-name="Barco Bontekoe - HOL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f6a2.png" group-title="CÂMERAS AO VIVO",Barco Bontekoe - HOL
+https://5b8d2cbe62ad6.streamlock.net/live/bontekoe.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-canal-de-blokzijl-hol" tvg-name="Canal de Blokzijl - HOL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f6a2.png" group-title="CÂMERAS AO VIVO",Canal de Blokzijl - HOL
+https://584b389d712f9.streamlock.net/live2/blokzijl2.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-ninho-coruja-das-torres-hol" tvg-name="Ninho: Coruja-das-torres - HOL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f989.png" group-title="CÂMERAS AO VIVO",Ninho: Coruja-das-torres - HOL
+https://5d881567b7568.streamlock.net/live/Kerkuil1Binnen.stream/chunklist.m3u8
+#EXTINF:-1 tvg-id="h-ninho-coruja-das-torres-externa-hol" tvg-name="Ninho: Coruja-das-torres Externa - HOL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f989.png" group-title="CÂMERAS AO VIVO",Ninho: Coruja-das-torres Externa - HOL
+https://5d881567b7568.streamlock.net/live/Kerkuil1Buiten.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-ninho-mocho-galego-hol" tvg-name="Ninho: Mocho-galego - HOL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f989.png" group-title="CÂMERAS AO VIVO",Ninho: Mocho-galego - HOL
+https://5d881567b7568.streamlock.net/live/Steenuil2Binnen.stream/chunklist.m3u8
+#EXTINF:-1 tvg-id="h-ninho-falcao-peregrino-hol" tvg-name="Ninho: Falcão-peregrino - HOL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f426.png" group-title="CÂMERAS AO VIVO",Ninho: Falcão-peregrino - HOL
+https://5d881567b7568.streamlock.net/live/Slechtvalk1Buiten.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-ninho-peneireiro-hol" tvg-name="Ninho: Peneireiro - HOL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f426.png" group-title="CÂMERAS AO VIVO",Ninho: Peneireiro - HOL
+https://5d881567b7568.streamlock.net/live/Torenvalk2.stream/chunklist.m3u8
+#EXTINF:-1 tvg-id="h-ninho-peneireiro-2-hol" tvg-name="Ninho: Peneireiro 2 - HOL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f426.png" group-title="CÂMERAS AO VIVO",Ninho: Peneireiro 2 - HOL
+https://5d881567b7568.streamlock.net/live/Torenvalk3.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-cracovia-praca-principal-pol" tvg-name="Cracóvia: Praça Principal - POL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d9.png" group-title="CÂMERAS AO VIVO",Cracóvia: Praça Principal - POL
+https://hoktastream1.webcamera.pl/wentzl_cam_be5c6c/wentzl_cam_be5c6c.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-cracovia-castelo-wawel-pol" tvg-name="Cracóvia: Castelo Wawel - POL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d9.png" group-title="CÂMERAS AO VIVO",Cracóvia: Castelo Wawel - POL
+https://hoktastream2.webcamera.pl/krakow_cam_4c3e37/krakow_cam_4c3e37.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-cracovia-centro-pol" tvg-name="Cracóvia: Centro - POL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d9.png" group-title="CÂMERAS AO VIVO",Cracóvia: Centro - POL
+https://hoktastream4.webcamera.pl/krakow_cam_c4feaa/krakow_cam_c4feaa.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-breslavia-praca-do-mercado-pol" tvg-name="Breslávia: Praça do Mercado - POL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d9.png" group-title="CÂMERAS AO VIVO",Breslávia: Praça do Mercado - POL
+https://hoktastream1.webcamera.pl/wroclaw_przed_cam_16c68e/wroclaw_przed_cam_16c68e.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-gdansk-pol" tvg-name="Gdansk - POL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d9.png" group-title="CÂMERAS AO VIVO",Gdansk - POL
+https://hls11.webcamera.pl/umgdansk_cam_11161c/umgdansk_cam_11161c.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-katowice-spodek-pol" tvg-name="Katowice: Spodek - POL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d9.png" group-title="CÂMERAS AO VIVO",Katowice: Spodek - POL
+https://hls12.webcamera.pl/katowice_cam_2bcad5/katowice_cam_2bcad5.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-olsztyn-pol" tvg-name="Olsztyn - POL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d9.png" group-title="CÂMERAS AO VIVO",Olsztyn - POL
+https://hls13.webcamera.pl/olsztyn_cam_43a997/olsztyn_cam_43a997.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-kazimierz-dolny-pol" tvg-name="Kazimierz Dolny - POL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d9.png" group-title="CÂMERAS AO VIVO",Kazimierz Dolny - POL
+https://hls7.webcamera.pl/nocowanie_cam_0c89d6/nocowanie_cam_0c89d6.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-karpacz-pol" tvg-name="Karpacz - POL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d9.png" group-title="CÂMERAS AO VIVO",Karpacz - POL
+https://hoktastream2.webcamera.pl/karpacz_cam_ab594f/karpacz_cam_ab594f.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-zakopane-kasprowy-pol" tvg-name="Zakopane: Kasprowy - POL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u26f7.png" group-title="CÂMERAS AO VIVO",Zakopane: Kasprowy - POL
+https://hls8.webcamera.pl/pkl_cam_c9ee88/pkl_cam_c9ee88.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-zakopane-krupowki-pol" tvg-name="Zakopane: Krupówki - POL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d9.png" group-title="CÂMERAS AO VIVO",Zakopane: Krupówki - POL
+https://hoktastream4.webcamera.pl/skywind_cam_4b0f1c/skywind_cam_4b0f1c.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-czarna-gora-esqui-pol" tvg-name="Czarna Góra: Esqui - POL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u26f7.png" group-title="CÂMERAS AO VIVO",Czarna Góra: Esqui - POL
+https://hls12.webcamera.pl/czarnagora_cam_a068a7/czarnagora_cam_a068a7.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-hotel-stok-esqui-pol" tvg-name="Hotel Stok: Esqui - POL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u26f7.png" group-title="CÂMERAS AO VIVO",Hotel Stok: Esqui - POL
+https://hoktastream4.webcamera.pl/hotelstok_cam_77f104/hotelstok_cam_77f104.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-bukowina-tatrzanska-pol" tvg-name="Bukowina Tatrzanska - POL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u26f7.png" group-title="CÂMERAS AO VIVO",Bukowina Tatrzanska - POL
+https://hls7.webcamera.pl/skywind_cam_1f9295/skywind_cam_1f9295.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-pszow-pista-de-gelo-pol" tvg-name="Pszów: Pista de Gelo - POL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u26f7.png" group-title="CÂMERAS AO VIVO",Pszów: Pista de Gelo - POL
+https://hls1.webcamera.pl/pszow2_cam_4b93fa/pszow2_cam_4b93fa.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-carvalho-bartek-pol" tvg-name="Carvalho Bartek - POL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3de.png" group-title="CÂMERAS AO VIVO",Carvalho Bartek - POL
+https://hls8.webcamera.pl/dab-bartek_cam_187c42/dab-bartek_cam_187c42.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-lago-swinna-poreba-pol" tvg-name="Lago Swinna Poreba - POL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3de.png" group-title="CÂMERAS AO VIVO",Lago Swinna Poreba - POL
+https://hstream2.webcamera.pl/poreba_cam_e71a81/poreba_cam_e71a81.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-sopot-pol" tvg-name="Praia: Sopot - POL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Sopot - POL
+https://hls8.webcamera.pl/sopot_cam_e1c28f/sopot_cam_e1c28f.stream/chunks.m3u8
+#EXTINF:-1 tvg-id="h-praia-gdynia-pol" tvg-name="Praia: Gdynia - POL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Gdynia - POL
+https://hls8.webcamera.pl/gdynia_cam_b80d1e/gdynia_cam_b80d1e.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-gdynia-skwer-kosciuszki-pol" tvg-name="Gdynia: Skwer Kosciuszki - POL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Gdynia: Skwer Kosciuszki - POL
+https://hls8.webcamera.pl/gdynia_cam_b3ccea/gdynia_cam_b3ccea.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-ustronie-morskie-pol" tvg-name="Praia: Ustronie Morskie - POL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Ustronie Morskie - POL
+https://hls1.webcamera.pl/umustronie_cam_8305a4/umustronie_cam_8305a4.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-sarbinowo-pol" tvg-name="Praia: Sarbinowo - POL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Sarbinowo - POL
+https://hoktastream1.webcamera.pl/sarbinowo_cam_bd6ec8/sarbinowo_cam_bd6ec8.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-praia-darlowo-pol" tvg-name="Praia: Darlowo - POL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Darlowo - POL
+https://hoktastream1.webcamera.pl/darlowo_cam_dc4e72/darlowo_cam_dc4e72.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-porto-mrzezyno-pol" tvg-name="Porto: Mrzezyno - POL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Porto: Mrzezyno - POL
+https://hls15.webcamera.pl/mrzezyno_cam_905068/mrzezyno_cam_905068.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="h-aeroporto-de-praga-tch" tvg-name="Aeroporto de Praga - TCH" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u2708.png" group-title="CÂMERAS AO VIVO",Aeroporto de Praga - TCH
+https://live.idnes.cz/slow/planespotting_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="h-trens-praga-vrsovice-tch" tvg-name="Trens: Praga Vrsovice - TCH" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f686.png" group-title="CÂMERAS AO VIVO",Trens: Praga Vrsovice - TCH
+https://live.idnes.cz/slow/vrsovice_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="h-trens-praga-smichov-tch" tvg-name="Trens: Praga Smichov - TCH" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f686.png" group-title="CÂMERAS AO VIVO",Trens: Praga Smichov - TCH
+https://live.idnes.cz/slow/vytopna_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="h-hipopotamos-tch" tvg-name="Hipopótamos - TCH" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f43e.png" group-title="CÂMERAS AO VIVO",Hipopótamos - TCH
+https://live.idnes.cz/slow/hrosi/playlist.m3u8
+#EXTINF:-1 tvg-id="h-animais-na-floresta-tch" tvg-name="Animais na Floresta - TCH" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f43e.png" group-title="CÂMERAS AO VIVO",Animais na Floresta - TCH
+https://live.idnes.cz/slow/krmitkousa_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="h-ninho-mocho-esl" tvg-name="Ninho: Mocho - ESL" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f989.png" group-title="CÂMERAS AO VIVO",Ninho: Mocho - ESL
+https://kukaj.profi-net.sk/livetrans/KUVIK1.stream_aac/chunklist.m3u8
+#EXTINF:-1 tvg-id="h-praia-brsec-cro" tvg-name="Praia: Brsec - CRO" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Brsec - CRO
+https://cdn-002.whatsupcams.com/hls/hr_brsec01.m3u8
+#EXTINF:-1 tvg-id="h-praia-promajna-cro" tvg-name="Praia: Promajna - CRO" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d6.png" group-title="CÂMERAS AO VIVO",Praia: Promajna - CRO
+https://cdn-002.whatsupcams.com/hls/hr_promajna01.m3u8
+#EXTINF:-1 tvg-id="h-svetvincenat-cro" tvg-name="Svetvincenat - CRO" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d9.png" group-title="CÂMERAS AO VIVO",Svetvincenat - CRO
+https://cdn-006.whatsupcams.com/hls/hr_svetvincenat01.m3u8
 #EXTINF:-1 tvg-id="h-playboy" tvg-name="Playboy" tvg-logo="http://stolm.live/lives/ADULTO/PLAYBOY.png" group-title="ADULTO",Playboy
 -
 #EXTINF:-1 tvg-id="h-sex-prive" tvg-name="Sex Prive" tvg-logo="http://stolm.live/lives/ADULTO/SEXPRIVE%CC%81.png" group-title="ADULTO",Sex Prive
