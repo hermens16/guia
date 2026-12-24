@@ -12,9 +12,87 @@ FONTES = {
     "V": G + "LITUATUI/M3UPT/main/EPG/epg-vivoplay-br.xml.xz",
     "C": G + "limaalef/BrazilTVEPG/main/claro.xml",
     "L": G + "BuddyChewChew/lg-playlist-generator/main/LG_Channels_EPG_output/LG_Channels_BR.xml",
+    "K": G + "BuddyChewChew/lg-playlist-generator/main/LG_Channels_EPG_output/LG_Channels_KR.xml",
+    "I": G + "BuddyChewChew/lg-playlist-generator/main/LG_Channels_EPG_output/LG_Channels_IN.xml",
+    "J": G + "BuddyChewChew/lg-playlist-generator/main/LG_Channels_EPG_output/LG_Channels_JP.xml",
+    "S": G + "BuddyChewChew/lg-playlist-generator/main/LG_Channels_EPG_output/LG_Channels_SG.xml",
 }
 # nome na lista = fonte:codigo da fonte (o primeiro com programacao vale)
 MAPA = """
+Arirang | Inglês=J:arirang_arirng_JP
+YTN | Coreano=J:ytn_amg01614c1_jp
+Yonhap News TV | Coreano=K:kr_yhnew_live_260904
+Yonhap Economy TV | Coreano=K:kr_yheconomy_live_260825
+Maeil Business TV | Coreano=K:kr_mbnmoney_live_260904
+Korea Economic TV | Coreano=K:kr_wowtv_live_260904
+MTN | Coreano=K:kr_moneytoday_live_260904
+CGTN Global Biz | Inglês=S:cgtnglobalbiz_cgtnglb_SG
+NDTV | Inglês=I:ndtv24x7_ndtv24x7_IN
+Republic TV | Inglês=I:republictv_republictv_IN
+India Today | Inglês=I:indiatoday_indiatodayin_IN
+NDTV India | Hindi=I:ndtvinda_ndtvindia_IN
+India TV News | Hindi=I:indiatvlive_inliv_IN
+Republic Bharat | Hindi=I:republicbharat_republicbharat_IN
+News24 | Hindi=I:news24
+Times Now Navbharat | Hindi=I:timesnownavbharatlg_amg00790c1_in
+Sakshi TV | Télugo=I:sakshi-tv
+News Tamil 24x7 | Tâmil=I:news-tamil-24x7
+News Malayalam | Malaiala=I:news-malayalam
+Republic Bangla | Bengali=I:rbangla_rpbngl_IN
+Kolkata TV | Bengali=I:kolkata-tv
+Republic Kannada | Canarês=I:republickannada_repkan_IN
+Odisha TV | Oriá=I:odishatv_odishatv_IN
+Zee Telugu News | Télugo=I:zeetelugu_amg02481c9_in
+Black Combat | Coreano=K:kr-k20_corp_blackcombat_1
+K-Star Golf | Coreano=L:newid_172
+Pickleball Now | Inglês=I:pickleballnowlg_amg00790c3_in
+New KMovies | Coreano=L:newid_012
+Kung Fu Action | Inglês=I:kung fu action
+Tolly TV | Télugo=I:tolly-tv
+Thalaa TV | Tâmil=I:thalaa-tv
+Pitaara | Punjabi=I:Pitaara
+tvN Reply | Coreano=K:kr-cj_enm_kr_channel_6
+tvN Hospital Playlist | Coreano=K:kr-cj_enm_kr_channel_7
+tvN Three Meals a Day | Coreano=K:kr-cj_enm_kr_channel_1
+tvN House on Wheels | Coreano=K:kr-cj_enm_kr_channel_2
+tvN Genius Paik | Coreano=K:kr-cj_enm_kr_channel_3
+tvN Fresh Off the Sea | Coreano=K:kr-cj_enm_kr_channel_10
+My ID is Gangnam Beauty | Coreano=L:newid_208
+Friendly Rivalry | Coreano=L:newid_209
+I Am Solo | Coreano=S:newid_103
+Weekly Idol | Coreano=L:newid_038
+Epic TV | Hindi=I:Epic-tv
+Zee Kannada | Canarês=I:zeekannada_amg02481c10_in
+Tarang TV | Oriá=I:Tarang TV
+Pitaara Comedy | Punjabi=I:Pitaaracomedy
+China Travel | Inglês=S:cgtnchinatravel_cgtnct_SG
+Discovering China | Inglês=S:cgtndiscoverychina_cgtndc_SG
+tvN World History | Coreano=K:kr-cj_enm_kr_channel_4
+TravelON | Coreano=J:jp-k20_corp_travelon_1
+DocuBay | Inglês=I:Docubay
+History TV18 | Hindi=I:historytvhdhindi_amg30820c3_in
+Epic Kids | Hindi=I:Epic-kids
+KidDo+ | Hindi=I:kiddo-eng
+@K-Music | Coreano=J:newid_194
+YG TV | Coreano=L:newid_005
+Mubeat | Coreano=L:newid_004
+Essential | Coreano=J:newid_246
+K-Vibe | Coreano=L:kvibe_amg30822c1_br
+9X Jhakaas | Marata=I:9xjhakkas_9xjhakkas_IN
+9X Tashan | Punjabi=I:9xtashan_9xtashan_IN
+Epic Music | Hindi=I:Epic-music
+Saga Music | Punjabi=I:sagamusic_samhar_IN
+Divya | Hindi=I:Divya
+Divya Bhajan | Hindi=I:DivyaBhajan
+We Play | Coreano=L:newid_041
+TrendON | Coreano=J:jp-k20_corp_trendon_1
+FoodON | Coreano=J:jp-k20_corp_foodon_1
+GameON | Coreano=K:kr-k20_corp_gameonenglish_1
+A-Play | Coreano=K:kr-k20_corp_aplay_1
+Channel Fullmoon | Coreano=K:kr-cj_enm_kr_channel_5
+New KFood | Coreano=L:newid_002
+K-ASMR | Coreano=J:newid_263
+Punjabi Shorts | Punjabi=I:Punjabi Shorts
 Veja+ TV=L:gpavj6000000012
 Canal GOAT=L:cnggo6000000012_BR
 Desimpedidos=L:br-offgrid_creative_plus_content_llc_desimpedidos_1
@@ -362,7 +440,7 @@ def main(saida):
     mapa = {}
     for l in MAPA.strip().splitlines():
         nome, alvos = l.rsplit("=", 1)
-        mapa[slug(nome)] = [x for x in re.split(r" (?=[RMPVCL]:)", alvos)]
+        mapa[slug(nome)] = [x for x in re.split(r" (?=[RMPVCLKIJS]:)", alvos)]
 
     canais, real, aviso = {}, 0, 0
     linhas = open("canais.m3u8", encoding="utf-8").read().splitlines()
@@ -377,7 +455,7 @@ def main(saida):
             cid, progs = slug(nome), {}
             for alvo in mapa[slug(nome)]:
                 novos = dados[alvo[0]].get(alvo[2:], {})
-                if sum(z > AGORA for z, _ in novos.values()) > (0 if alvo[0] == "L" else 3):
+                if sum(z > AGORA for z, _ in novos.values()) > (0 if alvo[0] in "LKIJS" else 3):
                     # a primeira fonte tem prioridade; as outras so preenchem buracos
                     usados = [(a, v[0]) for a, v in progs.items()]
                     for a, v in novos.items():
