@@ -611,6 +611,13 @@ def main(saida):
                 a = ini + timedelta(hours=6 * i)
                 progs[a] = (a + timedelta(hours=6), [("title", "Programação " + nome_bonito(nome))])
 
+    # grupo EVENTOS: as posicoes sao fixas (h-evento-01...) e so o nome do jogo muda na lista
+    ini = AGORA.astimezone(BR).replace(hour=0, minute=0, second=0, microsecond=0)
+    for n in range(1, 61):
+        canais["h-evento-%02d" % n] = ("Evento %02d" % n, {ini + timedelta(hours=6 * i): (ini + timedelta(hours=6 * i + 6), [
+            ("title", "Jogos do Dia" if n == 1 else "Evento ao Vivo"),
+            ("desc", "O jogo e o horário estão no nome do canal.")]) for i in range(16)})
+
     tv = ET.Element("tv", {"generator-info-name": "hermens16/guia"})
     for cid, (nome, _) in canais.items():
         ET.SubElement(ET.SubElement(tv, "channel", id=cid), "display-name").text = nome_bonito(nome)
