@@ -65,6 +65,8 @@ https://sistemavrt2023.vrtchannel.tv.br:3626/hybrid/play.m3u8
 https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8
 #EXTINF:-1 tvg-id="h-primer-tv-sc" tvg-logo="https://i.imgur.com/VZaj5Oc.png" group-title="TV ABERTA",Primer TV - SC
 http://177.74.174.57:8080/hls/primertv.m3u8
+#EXTINF:-1 tvg-id="h-adesso-tv-rs" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/bbe51b0661a0.png" group-title="TV ABERTA",Adesso TV - RS
+https://cdn.live.br1.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/chunklist.m3u8
 #EXTINF:-1 tvg-id="h-com-brasil" tvg-name="Com Brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/5232a4928928.png" group-title="TV ABERTA",Com Brasil
 https://br5093.streamingdevideo.com.br/abc/abc/master.m3u8
 #EXTINF:-1 tvg-id="h-tv-bahia-ba" tvg-name="TV Bahia - BA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fd/TV_Bahia_Logo_%282025%29.png" group-title="TV ABERTA",TV Bahia - BA
@@ -315,6 +317,8 @@ https://player-tvcultura.stream.uol.com.br/live/tvcultura_lsd.m3u8
 http://wowza4.catve.com.br:1935/live/livestream/media.m3u8
 #EXTINF:-1 tvg-id="h-tvc-panorama-sc" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/2d0ba7d23c6b.png" group-title="TV ABERTA",TVC Panorama - SC
 https://tv02.zas.media:1936/panorama/panorama/playlist.m3u8
+#EXTINF:-1 tvg-id="h-tv-nova-nordeste-pe" tvg-logo="https://i.imgur.com/lSuo08k.png" group-title="TV ABERTA",TV Nova Nordeste - PE
+https://stream.ecast.com.br/nova-tv/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="h-tv-brasil-central-go" tvg-logo="https://i.imgur.com/V9jVgsc.png" group-title="TV ABERTA",TV Brasil Central - GO
 https://tbc.zoeweb.tv/tbc/tbc/master.m3u8
 #EXTINF:-1 tvg-id="h-tv-futuro-rn" tvg-logo="https://i.imgur.com/zmheeSl.png" group-title="TV ABERTA",TV Futuro - RN
@@ -8909,8 +8913,6 @@ https://sitetv.brasilstream.com.br/hls/sitetv/index.m3u8?token=
 https://video01.logicahost.com.br/tvbrusque/tvbrusque/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tv-portal-fala-litoral-sc" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/e8d10d277528.png" group-title="REGIONAIS",TV Portal Fala Litoral - SC
 https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8
-#EXTINF:-1 tvg-id="h-adesso-tv-rs" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/bbe51b0661a0.png" group-title="REGIONAIS",Adesso TV - RS
-https://cdn.live.br1.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/chunklist.m3u8
 #EXTINF:-1 tvg-id="h-rs-tv-rs" tvg-logo="https://i.imgur.com/m25TK0O.png" group-title="REGIONAIS",RS TV - RS
 https://video07.logicahost.com.br/rstv1/rstv1/playlist.m3u8
 #EXTINF:-1 tvg-id="h-conecta-mais-tv-rs" tvg-name="Conecta Mais TV - RS" tvg-logo="https://i.imgur.com/qHwTWlz.png" group-title="REGIONAIS",Conecta Mais TV - RS
@@ -8933,8 +8935,6 @@ https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8
 https://cdn.jmvstream.com/w/LVW-8410/LVW8410_uiZOVm6vz1/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tv-j-sid-ba" tvg-logo="https://i.imgur.com/yy8uBPW.png" group-title="REGIONAIS",TV J.SID - BA
 https://video05.logicahost.com.br/tvjsid/tvjsid/playlist.m3u8
-#EXTINF:-1 tvg-id="h-tv-nova-nordeste-pe" tvg-logo="https://i.imgur.com/lSuo08k.png" group-title="REGIONAIS",TV Nova Nordeste - PE
-https://stream.ecast.com.br/nova-tv/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="h-tv-pajeu-pe" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/b37714c4b610.png" group-title="REGIONAIS",TV Pajeú - PE
 https://video05.logicahost.com.br/tvpajeu/tvpajeu/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tv-metropole-ce" tvg-logo="https://i.imgur.com/bJyjLpg.png" group-title="REGIONAIS",TV Metrópole - CE
