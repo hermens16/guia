@@ -21,6 +21,8 @@ https://gpa-vja.otteravision.com/gpa/vja/vja.m3u8
 -
 #EXTINF:-1 tvg-id="TVBRASIL" tvg-name="TV Brasil 2" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/9b898a1805b2.png" group-title="TV ABERTA",TV Brasil 2
 https://tvbrasil-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="h-sesc-tv" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/sesc-tv.png" group-title="TV ABERTA",Sesc TV
+http://186.219.52.187/sesc_tv/index.m3u8
 #EXTINF:-1 tvg-id="MULTISHOW" tvg-name="Multishow" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/ac95f41f9ea6.png" group-title="TV ABERTA",Multishow
 -
 #EXTINF:-1 tvg-id="GNT" tvg-name="GNT" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/8c43766dece6.png" group-title="TV ABERTA",GNT
