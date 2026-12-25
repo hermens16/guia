@@ -648,6 +648,22 @@ def main(saida):
                     g[i] = (f, [("title", "Programação " + nome_bonito(nome))])
                     i = f
 
+    # canais internacionais coletados por epg/mundo.py (ramo "mundo")
+    try:
+        mundo = json.loads(gzip.decompress(urllib.request.urlopen(G + "hermens16/guia/mundo/grade.json.gz", timeout=60).read()))
+        n = 0
+        for cid, g in mundo.items():
+            if cid in semgrade:
+                nome = canais[cid][0] if cid in canais else semgrade[cid]
+                h = {datetime.fromtimestamp(a, timezone.utc): (datetime.fromtimestamp(z, timezone.utc), [("title", sites_epg.bonito(t))] + ([("sub-title", e)] if e else [])) for a, z, t, e in g}
+                if any(z > AGORA for z, _ in h.values()):
+                    canais[cid] = (nome, h)
+                    semgrade.pop(cid)
+                    real, aviso, n = real + 1, aviso - 1, n + 1
+        print("mundo:", n, "canais com grade")
+    except Exception as e:
+        print("mundo FALHOU:", type(e).__name__, e)
+
     # segunda chance: fontes extras por nome e pais
     faltam = {}
     for cid, nome in semgrade.items():

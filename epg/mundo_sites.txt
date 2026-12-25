@@ -1,0 +1,62 @@
+# canal | endereco ({Y} {m} {d} {y} {dia} {dow} = data de hoje) | modo | fuso
+Canal 6 Multimedios - México|https://www.multimediostv.com/programacion|auto|America/Monterrey
+El Seis 6 - República Dominicana|https://elseis.do/programacion|auto|America/Santo_Domingo
+Kameme TV - Quênia|https://kamemetv.co.ke/schedule/?week_offset=0|auto|Africa/Nairobi
+TV Den - Turquia|https://tvden.com.tr/yayin-akisi|auto|Europe/Istanbul
+Intermedia TV - Romênia|https://intermediatv.ro/program/|auto|Europe/Bucharest
+TV Niksic - Montenegro|https://rtnk.me/programska-sema/|auto|Europe/Podgorica
+Diadora TV - Croácia|https://diadora.tv/tv-raspored/|auto|Europe/Zagreb
+Rika TV - Cazaquistão|https://rikatv.kz/programma-tv.php|auto|Asia/Aqtobe
+Istoki - Rússia|https://istoki.tv/teleprogramma/|auto|Europe/Moscow
+Kriti TV - Grécia|https://www.cretetv.gr/tv-program/|auto|Europe/Athens
+Radio Bruno TV - Itália|https://www.radiobruno.it/palinsesto-programmi/|auto|Europe/Rome
+Beattv - Holanda|https://beatfm.nl/radio/gids|auto|Europe/Amsterdam
+Radio 350 - Holanda|https://www.radio350.nl/programmering|auto|Europe/Amsterdam
+City TV - Bulgária|https://www.city.bg/schedule|auto|Europe/Sofia
+TalkTV - Reino Unido|https://talk.tv/play/talkradio|auto|Europe/London
+News Central - Nigéria|https://newscentraltv.com/tv-schedule/|auto|Africa/Lagos
+Maeil Business TV - Coreia do Sul|https://mbnmoney.mbn.co.kr/tv/schedule|auto|Asia/Seoul
+Russia-K - Rússia|https://smotrim.ru/channel/4/programm|auto|Europe/Moscow
+Govorit Moskva - Rússia|https://govoritmoskva.ru/broadcasts/schedule/{dow}/|auto|Europe/Moscow
+i24NEWS Hebrew - Israel|https://www.i24news.co.il/schedules/{dia}|auto|Asia/Jerusalem
+EWTN España - Espanha|https://www.ewtn.es/programacion|auto|Europe/Madrid
+NourSAT - Líbano|https://www.noursat.tv/watch?tab=guide|auto|Asia/Beirut
+Igreja Online - Portugal|https://igreja-online.tv/programacao/|auto|Europe/Lisbon
+KKTV - Angola|https://kktv.co.ao/|auto|Africa/Luanda
+MISA TV - Romênia|https://misa.tv/program-saptamanal/|auto|Europe/Bucharest
+LifeTv - Eslováquia|https://www.lifetv.sk/program/|auto|Europe/Bratislava
+La Tremenda TV - Peru|https://latremenda.pe/programacion|auto|America/Lima
+12 TV Parma - Itália|https://www.12tvparma.it/palinsesto/|auto|Europe/Rome
+Antenna Sud - Itália|https://www.antennasud.com/palinsesto/|auto|Europe/Rome
+Lab TV - Itália|https://www.labtv.net/palinsesto/|auto|Europe/Rome
+Lombardia TV - Itália|https://www.lombardiatv.com/palinsesto/|auto|Europe/Rome
+HLKJ-DTV - Coreia do Sul|https://www.jibs.co.kr/timetable/timetableMain|auto|Asia/Seoul
+Nika TV - Rússia|https://nikatv.ru/radio/programma-efira|auto|Europe/Moscow
+Acheloos - Grécia|https://www.acheloostv.gr/news/programma/|auto|Europe/Athens
+Bajai TV - Hungria|http://www.bajaitelevizio.hu/?page_id=15210|auto|Europe/Budapest
+Kapos TV - Hungria|https://kapos.hu/kapostv/tv-musor.html|auto|Europe/Budapest
+Kanizsa TV - Hungria|https://kanizsamediahaz.hu/tv-musor/{y}-{m}-{d}|auto|Europe/Budapest
+Pannon RTV - Hungria|https://pannonrtv.com/pannon-tv-heti-musorfuzete|auto|Europe/Budapest
+Plava Vinkovačka - Croácia|https://vktv.tv/tv-program/?kanal=vinkovacka-tv|hoje|Europe/Zagreb
+Jogja TV - Indonésia|http://jogjatv.tv/jadwal/|auto|Asia/Jakarta
+KBC TV - Coreia do Sul|https://www.ikbc.co.kr/schedule/tv|semana:6|Asia/Seoul
+RTV 21 Sat - Sérvia|https://rtv21.tv/epg|desde|Europe/Belgrade
+TV Spravedliva Bulgariya - Bulgária|https://tvsb.bg/schedule|desde|Europe/Sofia
+Hype Radio TV - Curaçao|https://www.hyperadio.nl/lineup/|semana:0|America/Curacao
+Catholic TV - EUA|https://www.catholictv.org/schedule|datas|America/New_York
+Alcarria TV - Espanha|https://www.alcarria.tv/programacion-alcarriatv/|blocos:01234|Europe/Madrid
+Noroc TV - Moldávia|https://www.radionoroc.md/tv-noroc/|semana:0|Europe/Chisinau
+TV Canal Sur - República Dominicana|https://tvcanalsur.com.do/programacion/|blocos:01234,5,6|America/Santo_Domingo
+Pixel TV - Ucrânia|https://pixelua.tv/program-schedule/{d}.{m}.{Y}|hoje|Europe/Kyiv
+EBS 1TV - Coreia do Sul|https://www.ebs.co.kr/schedule?channelCd=tv&onor=tv|hoje|Asia/Seoul
+EBS Plus 1 - Coreia do Sul|https://www.ebs.co.kr/schedule?channelCd=PLUS1&onor=PLUS1|hoje|Asia/Seoul
+EBS Plus 2 - Coreia do Sul|https://www.ebs.co.kr/schedule?channelCd=PLUS2&onor=PLUS2|hoje|Asia/Seoul
+HLAJ-DTV - Coreia do Sul|https://jejumbc.com/TVProgrammingTable|hoje|Asia/Seoul
+HLCQ-DTV - Coreia do Sul|https://tjmbc.co.kr/ProgramScheduleTV|hoje|Asia/Seoul
+Tvrs TV - Itália|https://tvrs.it/palinsesto/|semana:0|Europe/Rome
+Tele Mistretta - Itália|https://www.telemistretta.it/palinsesto/|semana:0|Europe/Rome
+TeleMajg - Itália|https://www.telemajg.com/php/palinsesto.php|hoje|Europe/Rome
+Teleromagna - Itália|https://www.teleromagna.it/it/palinsesto/teleromagna/{Y}/{m}/{d}|hoje|Europe/Rome
+Shanson TV - Rússia|https://shanson.tv/schedule/|primeiro|Europe/Moscow
+S1 - Rússia|https://sitv.ru/efir/c1/|hoje|Asia/Yekaterinburg
+Galaxy TV - Nigéria|galaxy.txt|copia|Africa/Lagos

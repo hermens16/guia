@@ -1,0 +1,33 @@
+0123456 11:00 Yoruba Movie
+0123456 12:00 Nollywood
+01234 06:00 Afrobeat Super Hit Multi-Cast
+01234 10:00 Nigeria Today Live
+01234 13:00 Whatz Up
+01234 13:30 My Family Doctor
+01234 14:00 Women Corner
+01234 15:00 Voices of Gen Z's
+01234 16:00 Holla Holla
+01234 17:00 Sports Edge
+01234 17:30 Hitz
+0123456 18:00 Galaxy News
+0123456 19:00 Nollywood
+0123456 20:00 Yoruba Movie
+0123456 21:00 Telenovela
+0123456 22:00 Afrobeat Super Hit Multi-Cast
+123456 00:00-01:00 Galaxy News
+5 06:00 Afrobeat Super Hit Multi-Cast
+5 10:00 Naija Quiz & Debate
+5 13:00 Yoruba Movie
+5 14:00 Eni Awi Fun
+5 15:00 Hit Afrobeat
+5 17:00 Democracy
+6 06:00 Gospel
+6 07:00 Inspirational
+6 08:00 Soft Music
+6 09:00 Music
+6 13:00 Yoruba Movie
+6 14:00 Comedy
+6 15:00 Hit Afrobeat
+6 16:30 Wave Plus
+6 17:00 Cartoon
+6 17:30 Gala Gossip

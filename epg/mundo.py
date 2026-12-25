@@ -1,9 +1,10 @@
 # Guia dos canais internacionais que as fontes comuns nao cobrem (lista em epg/mundo.json).
-# Uso: python3 epg/mundo.py guias|xml|sites pasta_de_saida
-#  guias: coletor aberto iptv-org/epg (pasta ./iptvepg); xml: guias prontos por pais; sites: pagina oficial de cada canal
+# Uso: python3 epg/mundo.py guias|xml|sites|junta pasta_de_saida
+#  guias: coletor aberto iptv-org/epg (pasta ./iptvepg); xml: guias prontos por pais; sites: paginas oficiais de epg/mundo_sites.txt
 import gzip, html, json, os, re, socket, subprocess, sys, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
@@ -13,16 +14,25 @@ ALVOS = json.load(open(AQUI + "/mundo.json", encoding="utf-8"))
 SAIDA = os.path.abspath(sys.argv[2])
 
 
+porid = {x["id"]: x["nome"] for x in ALVOS}
+# casamentos conferidos a mao que estavam errados
+ERRADOS = {("France 24 English - França", "tv.sfr.fr"), ("France 24 Arabic - França", "tv.sfr.fr"), ("Telesur English - Venezuela", "reportv.com.ar"),
+           ("EWTN Canada - Canadá", "tv2go.t-2.net"), ("N1 Hrvatska - Croácia", "epg.telemach.ba"), ("Canale 10 - Itália", "mediasetinfinity.mediaset.it"),
+           ("Kanal D Drama - Turquia", "ipko.tv"), ("NatureTime - Nova Zelândia", "plex.tv"), ("Rodja TV - Indonésia", "maxstream.tv"),
+           ("AfroLandTV - EUA", "plex.tv"), ("ABC Me - Austrália", "xml"), ("CGTN - França", "startimestv.com")}
+
+
 def simples(g):
     """{inicio: (fim, campos)} -> [[inicio, fim, titulo, episodio]]"""
     r = []
     for a, (z, c) in sorted(g.items()):
         d = dict(c)
-        r.append([int(a.timestamp()), int(z.timestamp()), d["title"], d.get("sub-title", "")])
+        r.append([int(a.timestamp()), int(z.timestamp()), html.unescape(d["title"]), html.unescape(d.get("sub-title", ""))])
     return r
 
 
 def presta(g):
+    g = {a: v for a, v in g.items() if v[0] - a <= timedelta(hours=10)}
     return any(a <= AGORA + timedelta(hours=8) and z > AGORA for a, (z, _) in g.items()) and len({(dict(c)["title"], dict(c).get("sub-title")) for _, c in g.values()}) >= 3
 
 
@@ -64,9 +74,25 @@ def guias():
             print("guia", s, len(porsite[s]), "pedidos,", len(ok), "com grade", fim, flush=True)
             for i in ok:
                 k = ordem.get((i, s), 99)
-                if i not in achados or k < achados[i][0]:
-                    achados[i] = (k, s, simples(progs[i]))
-    grava("guias", {i: v[1:] for i, v in achados.items()})
+                if (porid[i], s) not in ERRADOS:
+                    achados.setdefault(i, []).append((k, s, simples(progs[i])))
+    # a mesma grade em varios canais de nomes diferentes e engano da fonte
+    grupos = {}
+    for i, v in achados.items():
+        for _, s, g in v:
+            grupos.setdefault((s, json.dumps([x[0::2] for x in g[-8:]])), set()).add(i)
+    for i in list(achados):
+        bons = []
+        for k, s, g in sorted(achados[i], key=lambda x: x[0]):
+            q = grupos[s, json.dumps([x[0::2] for x in g[-8:]])]
+            comum = set.intersection(*(set(re.findall(r"\w{3,}", porid[x].rsplit(" - ", 1)[0].lower())) for x in q))
+            if len(q) < 3 or comum:
+                bons.append((s, g))
+        if bons:
+            achados[i] = bons[0]
+        else:
+            del achados[i]
+    grava("guias", achados)
     print("TOTAL guias", len(achados))
 
 
@@ -105,7 +131,7 @@ def xml():
                 g = progs.get(fid, {})
                 if presta(g):
                     for i in ids[1]:
-                        if i not in r:
+                        if i not in r and (porid[i], "xml") not in ERRADOS:
                             r[i] = (u, simples(g))
                             n += 1
             log.append("xml %s %s: %d casados, +%d" % (iso, u, len(nm), n))
@@ -118,12 +144,6 @@ def xml():
                 achados.setdefault(i, v)
     grava("xml", achados)
     print("TOTAL xml", len(achados))
-
-
-HORA = re.compile(r"(?<![\d:.])(?:[01]?\d|2[0-4])\s?[:hH.]\s?[0-5]\d(?![\d.])")
-LINK = re.compile(r"progr|grade|sched|sheduler|guia|guide|epg|palinsest|parrilla|horari|grille|sendeplan|ramowk|musor|műsor|yayin|yayın|akis|akış|jadwal|rooster|gids|ohjelma|tabla|tv-?plan|"
-                  r"emisi|antena|spored|raspored|сетк|програм|передач|эфир|розклад|πρόγραμμα|προγραμμα|الجدول|برامج|شبكة|לוח|节目|節目|편성|番組|รายการ|ผัง|პროგრამ|хөтөлбөр", re.I)
-RUIM = re.compile(r"\.(jpe?g|png|gif|webp|mp4|mp3|zip|css|js|pdf|docx?|xlsx?)(\?|$)|mailto:|whatsapp|facebook|instagram|twitter|youtube|tiktok|/privacy|/tag/", re.I)
 
 
 def pega(url):
@@ -146,52 +166,86 @@ def linhas(h):
     return [x for x in (re.sub(r"\s+", " ", l).strip() for l in t.split("\n")) if x]
 
 
-def visita(x):
-    notas, achados, vistas, fila = [], [], set(), [(x["site"], 0)]
-    while fila and len(vistas) < 9:
-        fila.sort(key=lambda t: t[1])
-        u, _ = fila.pop(0)
-        if u.rstrip("/") in vistas:
-            continue
-        vistas.add(u.rstrip("/"))
-        try:
-            fim, h = pega(u)
-        except Exception as e:
-            notas.append("X %s %s %s" % (u, type(e).__name__, getattr(e, "code", "") or str(getattr(e, "reason", ""))[:60]))
-            continue
-        L = linhas(h)
-        n = sum(len(HORA.findall(l)) for l in L)
-        notas.append("ok %s %d" % (fim, n))
-        if n >= 8:
-            achados.append((n, fim, L))
-        base = ".".join(urllib.parse.urlparse(fim).netloc.split(".")[-2:])
-        for m in re.finditer(r'(?is)<a\b[^>]*href=["\']([^"\'#]+)["\'][^>]*>(.*?)</a>', h):
-            try:
-                alvo = urllib.parse.urljoin(fim, html.unescape(m[1].strip()))
-                p = urllib.parse.unquote(urllib.parse.urlparse(alvo).path)
-            except ValueError:
-                continue
-            rot = re.sub(r"<[^>]+>", " ", m[2])[:50]
-            if alvo.startswith("http") and base in alvo and not RUIM.search(alvo):
-                nota = bool(LINK.search(rot)) * 2 + bool(LINK.search(p)) - p.count("/") * .3 - (len(p) > 60)
-                if LINK.search(rot) or LINK.search(p):
-                    fila.append((alvo, 2 - nota))
-    return x, notas, achados
+DIAS = "monday tuesday wednesday thursday friday saturday sunday".split()
 
 
 def sites():
-    al = [x for x in ALVOS if x["site"].startswith("http")]
-    with open(SAIDA + "/sites.txt", "w", encoding="utf-8") as f, ThreadPoolExecutor(40) as ex:
-        n = 0
-        for x, notas, ach in ex.map(visita, al):
-            f.write("\n@@@ %s|%s|%s\n%s\n" % (x["id"], x["nome"], x["iso"], "\n".join("  - " + t for t in notas)))
-            for q, u, L in sorted(ach, key=lambda t: -t[0])[:3]:
-                f.write("=== %s (%d)\n%s\n" % (u, q, "\n".join(L)[:16000]))
-            n += bool(ach)
-    print("TOTAL sites", len(al), "com horarios", n)
+    from leitor import grade_modo
+    from sites_epg import fixa
+    ids = {x["nome"]: x["id"] for x in ALVOS}
+    L = [l.strip().split("|") for l in open(AQUI + "/mundo_sites.txt", encoding="utf-8") if "|" in l and l[0] != "#"]
+
+    def um(c):
+        nome, url, modo, fuso = c
+        tz = ZoneInfo(fuso)
+        hoje = AGORA.astimezone(tz).replace(hour=0, minute=0, second=0, microsecond=0, tzinfo=None)
+        try:
+            if modo == "copia":
+                g = fixa(open(AQUI + "/" + url, encoding="utf-8").read())(None)
+            else:
+                dow = DIAS[hoje.weekday()]
+                g = grade_modo(linhas(pega(url.format(Y=hoje.year, m="%02d" % hoje.month, d="%02d" % hoje.day, y="%02d" % (hoje.year % 100), dia=dow, dow=dow[:3]))[1]),
+                               modo.replace(",", "|"), hoje.weekday())
+        except Exception as e:
+            return nome, [], "%s %s" % (type(e).__name__, str(e)[:60])
+        P = []
+        for n in range(-1, 4):
+            d = hoje + timedelta(days=n)
+            for a, z, t in (g.get("hoje") if n == 0 else None) or g.get(d.weekday()) or []:
+                t = html.unescape(t).strip(" ·–—-|•*\t")
+                # tira horarios e classificacao grudados no titulo
+                t = re.sub(r"\s*(\(?\d{1,2}\+\)?|[–-]\s*\d{1,2}[:.]\d\d(:\d\d)?)$", "", t).strip()
+                t = re.sub(r"^WIB\s+", "", t)
+                if len(t) > 1 and re.search(r"[^\W\d_]", t):
+                    P.append((d + timedelta(minutes=a), None if z is None else d + timedelta(minutes=z), t))
+        P.sort(key=lambda x: x[0])
+        r = []
+        for i, (a, z, t) in enumerate(P):
+            prox = next((x[0] for x in P[i + 1:] if x[0] > a), None)
+            if z is not None and z <= a:
+                z += timedelta(days=1)
+            if z is None or z - a > timedelta(hours=9) or (prox and prox - z <= timedelta(minutes=5)):
+                z = min(x for x in (prox, a + timedelta(hours=4)) if x)
+            if z > a and (not r or r[-1][0] != int(a.replace(tzinfo=tz).timestamp())):
+                r.append([int(a.replace(tzinfo=tz).timestamp()), int(z.replace(tzinfo=tz).timestamp()), t, ""])
+        return nome, r, "%s dias" % len(g)
+
+    achados = {}
+    with ThreadPoolExecutor(10) as ex:
+        for nome, r, nota in ex.map(um, L):
+            ok = nome in ids and len({x[2] for x in r}) >= 3 and any(x[1] > AGORA.timestamp() for x in r)
+            print("site", nome, len(r), nota, "" if ok else "SEM GRADE", flush=True)
+            if ok:
+                achados[ids[nome]] = ("site", r)
+    grava("sites", achados)
+    print("TOTAL sites", len(achados), "de", len(L))
+
+
+def junta():
+    """Une tudo em grade.json.gz; quem falhou agora continua com o que ainda vale da ultima vez."""
+    try:
+        velha = json.loads(gzip.decompress(urllib.request.urlopen("https://raw.githubusercontent.com/hermens16/guia/mundo/grade.json.gz", timeout=30).read()))
+    except Exception:
+        velha = {}
+    fim = {}
+    for n in ("sites", "guias", "xml"):
+        try:
+            for i, (_, g) in json.load(open(SAIDA + "/" + n + ".json", encoding="utf-8")).items():
+                fim.setdefault(i, [x for x in g if x[1] - x[0] <= 36000 and x[1] > AGORA.timestamp() - 21600])
+        except OSError:
+            print("faltou", n)
+    novas = len(fim)
+    vale = {x["id"] for x in ALVOS}
+    for i, g in velha.items():
+        g = [x for x in g if x[1] > AGORA.timestamp()]
+        if i not in fim and i in vale and len(g) >= 3:
+            fim[i] = g
+    with gzip.open(SAIDA + "/grade.json.gz", "wt", encoding="utf-8") as f:
+        json.dump(fim, f, ensure_ascii=False)
+    print("TOTAL", len(fim), "canais;", novas, "lidos agora")
 
 
 if __name__ == "__main__":
     os.makedirs(SAIDA, exist_ok=True)
     socket.setdefaulttimeout(20)
-    {"guias": guias, "xml": xml, "sites": sites}[sys.argv[1]]()
+    {"guias": guias, "xml": xml, "sites": sites, "junta": junta}[sys.argv[1]]()
