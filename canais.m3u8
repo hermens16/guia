@@ -5319,6 +5319,12 @@ https://jmp2.uk/plu-5f12136385bccc00070142ed.m3u8
 https://jmp2.uk/plu-604b79c558393100078faeef.m3u8
 #EXTINF:-1 tvg-id="h-anime-tv" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/69854f61f9bf.png" group-title="ANIME & TOKUSATSU",Anime TV
 -
+#EXTINF:-1 tvg-id="h-beyblade" tvg-name="Beyblade" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nIJC8EUydKMXf0Xy8qd4nCqrQGa.jpg" group-title="ANIME & TOKUSATSU",Beyblade
+-
+#EXTINF:-1 tvg-id="633dc392e0282400071b0d39" tvg-name="Beyblade 2" tvg-logo="https://images.pluto.tv/channels/633dc392e0282400071b0d39/colorLogoPNG.png" group-title="ANIME & TOKUSATSU",Beyblade 2
+https://jmp2.uk/plu-633dc392e0282400071b0d39.m3u8
+#EXTINF:-1 tvg-id="h-beyblade-metal-fusion" tvg-name="Beyblade: Metal Fusion" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8WWTb5sVADcxar0RXUJRE4XBB5L.jpg" group-title="ANIME & TOKUSATSU",Beyblade: Metal Fusion
+-
 #EXTINF:-1 tvg-id="h-boruto-naruto-next-generations" tvg-name="Boruto: Naruto Next Generations" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n4OLeeHqP4tpdvDxiloV65N6M5h.jpg" group-title="ANIME & TOKUSATSU",Boruto: Naruto Next Generations
 -
 #EXTINF:-1 tvg-id="h-boruto-naruto-next-generations-2" tvg-name="Boruto: Naruto Next Generations 2" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/n4OLeeHqP4tpdvDxiloV65N6M5h.jpg" group-title="ANIME & TOKUSATSU",Boruto: Naruto Next Generations 2
@@ -5327,6 +5333,8 @@ https://jmp2.uk/plu-604b79c558393100078faeef.m3u8
 https://jmp2.uk/plu-656f389c3944b60008e5bdab.m3u8
 #EXTINF:-1 tvg-id="625464a945b6a200079257d1" tvg-name="Death Note" tvg-logo="https://images.pluto.tv/channels/625464a945b6a200079257d1/colorLogoPNG.png" group-title="ANIME & TOKUSATSU",Death Note
 https://jmp2.uk/plu-625464a945b6a200079257d1.m3u8
+#EXTINF:-1 tvg-id="h-digimon" tvg-name="Digimon" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AlPYAJYkSfvVYAXK1a3gZqpWwda.jpg" group-title="ANIME & TOKUSATSU",Digimon
+-
 #EXTINF:-1 tvg-id="h-dragon-ball" tvg-name="Dragon Ball" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/0b7af9b4e6ef.png" group-title="ANIME & TOKUSATSU",Dragon Ball
 -
 #EXTINF:-1 tvg-id="h-dragon-ball-gt" tvg-name="Dragon Ball GT" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/f8ebe8322c6e.png" group-title="ANIME & TOKUSATSU",Dragon Ball GT
@@ -5341,6 +5349,8 @@ https://jmp2.uk/plu-65d9167818036500080e8780.m3u8
 https://jmp2.uk/plu-66b26681d2d50d00083abe8b.m3u8
 #EXTINF:-1 tvg-id="66c7982f6838ee00085f0d24" tvg-name="JoJo’s Bizarre Adventure" tvg-logo="https://images.pluto.tv/channels/66c7982f6838ee00085f0d24/colorLogoPNG.png" group-title="ANIME & TOKUSATSU",JoJo’s Bizarre Adventure
 https://jmp2.uk/plu-66c7982f6838ee00085f0d24.m3u8
+#EXTINF:-1 tvg-id="h-medabots" tvg-name="Medabots" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/x4bQto8Jsphbd0VxLKcvqDQS0Mj.jpg" group-title="ANIME & TOKUSATSU",Medabots
+-
 #EXTINF:-1 tvg-id="5f6df5a173d7340007c559f7" tvg-name="Naruto" tvg-logo="https://images.pluto.tv/channels/5f6df5a173d7340007c559f7/colorLogoPNG.png" group-title="ANIME & TOKUSATSU",Naruto
 https://jmp2.uk/plu-5f6df5a173d7340007c559f7.m3u8
 #EXTINF:-1 tvg-id="h-naruto-shippuden" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/e62f6c6504cf.png" group-title="ANIME & TOKUSATSU",Naruto Shippuden
@@ -5359,6 +5369,10 @@ https://jmp2.uk/plu-624b1c8d4321e200073ee421.m3u8
 -
 #EXTINF:-1 tvg-id="h-otaku-sign-tv" tvg-logo="https://i.imgur.com/aq2lMmL.png" group-title="ANIME & TOKUSATSU",Otaku Sign TV
 -
+#EXTINF:-1 tvg-id="h-pokemon" tvg-name="Pokémon" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rMSci41QfyJ1oUxP5a2IAMr4QUf.jpg" group-title="ANIME & TOKUSATSU",Pokémon
+-
+#EXTINF:-1 tvg-id="687007a8ee4155e89a8f6d67" tvg-name="Pokémon 2" tvg-logo="https://images.pluto.tv/channels/687007a8ee4155e89a8f6d67/colorLogoPNG_1752174174089.png" group-title="ANIME & TOKUSATSU",Pokémon 2
+https://jmp2.uk/plu-687007a8ee4155e89a8f6d67.m3u8
 #EXTINF:-1 tvg-id="h-samurai-warriors-sengoku-musou-l" tvg-name="Samurai Warriors - Sengoku Musou [L]" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ny2Lg6afSKMEXbZSZ6Ghj1I84Bb.jpg" group-title="ANIME & TOKUSATSU",Samurai Warriors - Sengoku Musou [L]
 -
 #EXTINF:-1 tvg-id="h-sato-mais" tvg-logo="https://lge-static.ottera.tv/prod/sto/linear_channel/anamorphic-logo/400x200/400x200_satoplus_lg_br_0.png" group-title="ANIME & TOKUSATSU",Sato+
@@ -5565,10 +5579,6 @@ https://jmp2.uk/plu-642d4493aa2d690008f0a03f.m3u8
 -
 #EXTINF:-1 tvg-id="h-ben-10-supremacia-alienigena" tvg-name="Ben 10: Supremacia Alienígena" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kP5ymRF6kFvox4CFJCEBK0NnSLq.jpg" group-title="DESENHOS 24H",Ben 10: Supremacia Alienígena
 -
-#EXTINF:-1 tvg-id="h-beyblade" tvg-name="Beyblade" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nIJC8EUydKMXf0Xy8qd4nCqrQGa.jpg" group-title="DESENHOS 24H",Beyblade
--
-#EXTINF:-1 tvg-id="h-beyblade-metal-fusion" tvg-name="Beyblade: Metal Fusion" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8WWTb5sVADcxar0RXUJRE4XBB5L.jpg" group-title="DESENHOS 24H",Beyblade: Metal Fusion
--
 #EXTINF:-1 tvg-id="h-big-mouth" tvg-name="Big Mouth" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wK4wmV6ruhShWcbFzp59JETAjaz.jpg" group-title="DESENHOS 24H",Big Mouth
 -
 #EXTINF:-1 tvg-id="h-bluey" tvg-name="Bluey" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9p4pNoGcuyCfHcGWKNrTopqMWtq.jpg" group-title="DESENHOS 24H",Bluey
@@ -5600,8 +5610,6 @@ https://jmp2.uk/plu-642d4493aa2d690008f0a03f.m3u8
 #EXTINF:-1 tvg-id="h-dennis-o-pimentinha" tvg-name="Dennis, o Pimentinha" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Z5NPNEnLeCiDGF5jiBUqRTDxxX.jpg" group-title="DESENHOS 24H",Dennis, o Pimentinha
 -
 #EXTINF:-1 tvg-id="h-desenhos-biblicos" tvg-name="Desenhos Bíblicos" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2HXJPrBLRlfTImDRVRdNsbB8m1a.jpg" group-title="DESENHOS 24H",Desenhos Bíblicos
--
-#EXTINF:-1 tvg-id="h-digimon" tvg-name="Digimon" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/AlPYAJYkSfvVYAXK1a3gZqpWwda.jpg" group-title="DESENHOS 24H",Digimon
 -
 #EXTINF:-1 tvg-id="h-dom-pixote" tvg-name="Dom Pixote" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/evOoEGwt2iZhHyqRvNh1U6kAYAb.jpg" group-title="DESENHOS 24H",Dom Pixote
 -
@@ -5673,8 +5681,6 @@ https://jmp2.uk/plu-642d4493aa2d690008f0a03f.m3u8
 -
 #EXTINF:-1 tvg-id="h-masha-e-o-urso" tvg-name="Masha e o Urso" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ze2ocNwb3d2R3DLmzdL7kNFrx50.jpg" group-title="DESENHOS 24H",Masha e o Urso
 -
-#EXTINF:-1 tvg-id="h-medabots" tvg-name="Medabots" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/x4bQto8Jsphbd0VxLKcvqDQS0Mj.jpg" group-title="DESENHOS 24H",Medabots
--
 #EXTINF:-1 tvg-id="h-miraculous-as-aventuras-de-ladybug" tvg-name="Miraculous: As Aventuras de Ladybug" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/24wf3O8SJeUSJJvDowQR5FDgHGO.jpg" group-title="DESENHOS 24H",Miraculous: As Aventuras de Ladybug
 -
 #EXTINF:-1 tvg-id="h-mr-bean" tvg-name="Mr. Bean" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pUNQV35kDaKuejnXGNiUeEBurNE.jpg" group-title="DESENHOS 24H",Mr. Bean
@@ -5729,8 +5735,6 @@ https://jmp2.uk/plu-642d4493aa2d690008f0a03f.m3u8
 -
 #EXTINF:-1 tvg-id="h-pocoyo" tvg-name="Pocoyo" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1fmaC3t96Napg7TR9SsfOX8q11X.jpg" group-title="DESENHOS 24H",Pocoyo
 -
-#EXTINF:-1 tvg-id="h-pokemon" tvg-name="Pokémon" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rMSci41QfyJ1oUxP5a2IAMr4QUf.jpg" group-title="DESENHOS 24H",Pokémon
--
 #EXTINF:-1 tvg-id="h-rick-e-morty" tvg-name="Rick e Morty" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5qfd0e2uMbVInX3YdeFbDsfxi1t.jpg" group-title="DESENHOS 24H",Rick e Morty
 -
 #EXTINF:-1 tvg-id="h-rocket-power" tvg-name="Rocket Power" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2As5aMc84mtTurD2DfDLytNLhkh.jpg" group-title="DESENHOS 24H",Rocket Power
@@ -5783,8 +5787,6 @@ https://jmp2.uk/plu-642d4493aa2d690008f0a03f.m3u8
 -
 #EXTINF:-1 tvg-id="6759eeb1bd523200083b4f29" tvg-name="Avatar: A Lenda de Aang 2" tvg-logo="https://images.pluto.tv/channels/6759eeb1bd523200083b4f29/colorLogoPNG.png" group-title="DESENHOS 24H",Avatar: A Lenda de Aang 2
 https://jmp2.uk/plu-6759eeb1bd523200083b4f29.m3u8
-#EXTINF:-1 tvg-id="633dc392e0282400071b0d39" tvg-name="Beyblade 2" tvg-logo="https://images.pluto.tv/channels/633dc392e0282400071b0d39/colorLogoPNG.png" group-title="DESENHOS 24H",Beyblade 2
-https://jmp2.uk/plu-633dc392e0282400071b0d39.m3u8
 #EXTINF:-1 tvg-id="62545c0b002f4b0007688b61" tvg-name="Bob Esponja Calça Quadrada 2" tvg-logo="https://images.pluto.tv/channels/62545c0b002f4b0007688b61/colorLogoPNG_1797373259073.png" group-title="DESENHOS 24H",Bob Esponja Calça Quadrada 2
 https://jmp2.uk/plu-62545c0b002f4b0007688b61.m3u8
 #EXTINF:-1 tvg-id="69162648d03565d6c8c8df97" tvg-name="Inspetor Bugiganga" tvg-logo="https://images.pluto.tv/channels/69162648d03565d6c8c8df97/colorLogoPNG_1769479138027.png" group-title="DESENHOS 24H",Inspetor Bugiganga
@@ -5799,8 +5801,6 @@ https://jmp2.uk/plu-63221e41af69b500076f84e7.m3u8
 https://jmp2.uk/plu-68b88ae1943f6fb1fb2ad749.m3u8
 #EXTINF:-1 tvg-id="655e5c4d2c46f3000877a54b" tvg-name="Desenhos Clássicos" tvg-logo="https://images.pluto.tv/channels/655e5c4d2c46f3000877a54b/colorLogoPNG.png" group-title="DESENHOS 24H",Desenhos Clássicos
 https://jmp2.uk/plu-655e5c4d2c46f3000877a54b.m3u8
-#EXTINF:-1 tvg-id="687007a8ee4155e89a8f6d67" tvg-name="Pokémon 2" tvg-logo="https://images.pluto.tv/channels/687007a8ee4155e89a8f6d67/colorLogoPNG_1752174174089.png" group-title="DESENHOS 24H",Pokémon 2
-https://jmp2.uk/plu-687007a8ee4155e89a8f6d67.m3u8
 #EXTINF:-1 tvg-id="677d93f37bffa600080795e7" tvg-name="Popeye" tvg-logo="https://images.pluto.tv/channels/677d93f37bffa600080795e7/colorLogoPNG.png" group-title="DESENHOS 24H",Popeye
 https://jmp2.uk/plu-677d93f37bffa600080795e7.m3u8
 #EXTINF:-1 tvg-id="5f997e44949bc70007a6941e" tvg-name="Turma da Mônica" tvg-logo="https://images.pluto.tv/channels/5f997e44949bc70007a6941e/colorLogoPNG_1786485992908.png" group-title="DESENHOS 24H",Turma da Mônica
