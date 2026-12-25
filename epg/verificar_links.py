@@ -92,14 +92,18 @@ def painel():
     script = abrir(base + "script.py", 10 ** 6)[2].decode()
     lista = abrir(base + "h.m3u8", 10 ** 8)[2].decode("utf-8").splitlines()
     endereco = re.search(r'URL_ORIGINAL = "([^"]+)"', script)[1]
-    la, nome = {}, ""
+    la, nome, grupo, rel = {}, "", "", []
     for x in abrir(endereco, 10 ** 9)[2].decode("utf-8", "ignore").splitlines():
         if x.startswith("#EXTINF"):
-            nome = x.rsplit(",", 1)[-1].strip()
+            nome = x.rsplit('",', 1)[-1].strip()
+            grupo = (re.findall(r'group-title="([^"]*)"', x) or [""])[0]
         else:
             m = re.search(r"/(\d+)(?:\.\w+)?$", x.strip())
             if m and "/movie/" not in x and "/series/" not in x:
                 la[m[1]] = nome
+                rel.append("%s|%s|%s" % (m[1], grupo, nome))
+    # relacao para comparar com a lista: codigo, grupo e nome (sem endereco nem senha)
+    open(os.path.join(pasta, "canais_painel.txt"), "w", encoding="utf-8").write("\n".join(rel) + "\n")
     itens = []
     for a, b in zip(lista, lista[1:]):
         m = PAINEL.search(b)
