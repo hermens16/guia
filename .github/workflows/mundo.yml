@@ -1,0 +1,45 @@
+name: Guia do mundo
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "epg/mundo.py"
+      - "epg/mundo.json"
+      - ".github/workflows/mundo.yml"
+permissions:
+  contents: write
+concurrency:
+  group: mundo
+jobs:
+  mundo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: |
+          git clone -q --depth 1 https://github.com/iptv-org/epg iptvepg
+          cd iptvepg && npm ci --no-audit --no-fund 2>&1 | tail -5
+      - run: |
+          mkdir -p saida
+          python3 epg/mundo.py xml saida > saida/xml.log 2>&1 &
+          python3 epg/mundo.py sites saida > saida/sites.log 2>&1 &
+          python3 epg/mundo.py guias saida > saida/guias.log 2>&1 &
+          wait
+          tail -n 3 saida/*.log
+      - env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd saida
+          gzip -9 *.json sites.txt || true
+          git init -q -b mundo
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add .
+          git commit -q -m "Guia do mundo"
+          git push --force "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" mundo
