@@ -284,9 +284,10 @@ def catve(_):
 def bonito(t):
     """TITULO EM MAIUSCULAS vira Titulo com iniciais maiusculas."""
     t = re.sub(r"\s+", " ", re.sub(r"-?\d{3,4}×\d{3,4}$", "", t).replace("CARLOS-MAGNO", "CARLOS MAGNO")).strip()
-    if re.search(r"[a-zà-ÿ]{2}", t) or len(re.findall(r"[^\W\d_]", t)) < 5:
+    if re.search(r"[a-zà-ÿ]{2}", re.sub(r"\(.*?\)", "", t)) or len(re.findall(r"[^\W\d_]", t)) < 5:
         return t
     x = " ".join(w if w in SIGLAS or re.search(r"\d", w) else w[:1] + w[1:].lower() if w[:1].isalpha() else w[:2] + w[2:].lower() for w in t.split(" "))
+    x = x.replace("Conectv", "ConecTV")
     x = re.sub(r"(?<=[^:.!?–-] )(Da|De|Do|Das|Dos|E|Em|No|Na|Nos|Nas|Com|Para|Pra|Por|Pelo|Pela|Ao|A|O|Que)(?= )", lambda m: m[1].lower(), x)
     return re.sub(r"(?<=\w-)([a-zà-ÿ])(?=\w{3})", lambda m: m[1].upper(), x)
 
