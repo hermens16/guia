@@ -31,6 +31,7 @@ jobs:
           cd iptvepg && npm ci --no-audit --no-fund 2>&1 | tail -5
       - run: |
           mkdir -p saida
+          pip install -q playwright && playwright install --with-deps chromium > /dev/null
           python3 epg/mundo.py xml saida > saida/xml.log 2>&1 &
           python3 epg/mundo.py sites saida > saida/sites.log 2>&1 &
           python3 epg/mundo.py guias saida > saida/guias.log 2>&1 &

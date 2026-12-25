@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "epg/revisao.json"
+      - "epg/revisao2.json"
 permissions:
   contents: write
 jobs:
@@ -14,24 +14,41 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        parte: ["logos", "links", "sites 0 6", "sites 1 6", "sites 2 6", "sites 3 6", "sites 4 6", "sites 5 6"]
+        parte: ["fontes", "quadros"]
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
       - run: |
           pip install -q pillow playwright
-          case "${{ matrix.parte }}" in sites*) playwright install --with-deps chromium >/dev/null;; esac
+          if [ "${{ matrix.parte }}" = fontes ]; then playwright install --with-deps chromium > /dev/null; else sudo apt-get install -y -qq ffmpeg > /dev/null; fi
           mkdir saida
-          python3 epg/revisao.py ${{ matrix.parte }} saida
-      - id: n
-        if: always()
-        run: echo "n=$(echo '${{ matrix.parte }}' | tr ' ' '-')" >> "$GITHUB_OUTPUT"
+          python3 epg/revisao2.py ${{ matrix.parte }} saida
       - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: rev-${{ steps.n.outputs.n }}
+          name: rev-${{ matrix.parte }}
           path: saida
+  figuras:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - env:
+          TOKEN: ${{ github.token }}
+        run: |
+          pip install -q pillow cairosvg
+          REPO="https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git clone -q --depth 1 -b logos "$REPO" saida
+          python3 epg/revisao2.py figuras "$PWD/saida"
+          cd saida
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add .
+          git diff --cached --quiet || git commit -q -m "Logos corrigidas"
+          git push "$REPO" logos
   junta:
     needs: testes
     if: always()
