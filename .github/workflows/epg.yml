@@ -34,7 +34,7 @@ jobs:
           set -o pipefail
           python3 epg/gerar_epg.py saida/guia.xml.gz | tee saida/registro.txt
           python3 epg/eventos.py saida/guia.xml.gz sempre | tee -a saida/registro.txt || true
-          python3 epg/lista_gratis.py saida/gratis.m3u8
+          python3 epg/lista_gratis.py saida/gratis.m3u8 saida/brasil.m3u8
 
       # O guia fica no ramo "epg", sempre com um commit so, para nao pesar o repositorio.
       - env:
@@ -44,7 +44,7 @@ jobs:
           git init -q -b epg
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add guia.xml.gz gratis.m3u8 registro.txt
+          git add guia.xml.gz gratis.m3u8 brasil.m3u8 registro.txt
           [ -f grades.json ] && git add grades.json
           git commit -q -m "Guia EPG"
           git push --force "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" epg
