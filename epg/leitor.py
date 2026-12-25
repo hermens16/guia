@@ -12,7 +12,7 @@ for grupo in re.split(r"[|\n]", DIAS):
     for i, d in enumerate(grupo.split()):
         DIA.setdefault(d.replace("-", " "), i)
 T = r"([01]?\d|2[0-4])\s?[:hH.]\s?([0-5]\d)(?::[0-5]\d)?\s?(?:(a|p)\.?\s?m\b\.?)?"
-HORA = re.compile(r"^\W{0,3}" + T + r"\s*(?:uur|uhr|hs?|hrs?|ora)?\.?\s*(?:(?:-|–|—|to|a|às|al|bis|tot|~|до)\s*" + T + r"\s*(?:uur|uhr|hs?|hrs?)?)?\s*[|:–—-]*\s*(.*)$", re.I)
+HORA = re.compile(r"^\W{0,3}(?:dalle\s+|ore\s+)?" + T + r"\s*(?:uur|uhr|hs?|hrs?|ora)?\.?\s*(?:(?:-|–|—|to|a|às|al|alle|bis|tot|~|до)\s*" + T + r"\s*(?:uur|uhr|hs?|hrs?)?)?\s*[|:–—-]*\s*(.*)$", re.I)
 LIXO = re.compile(r"^(playlist_play|play_arrow|more_vert|chevron_\w+|live|now|now playing|on air( now)?|in onda( ora)?|en vivo|al aire|ao vivo|en direct|heute|today|ora in onda|agora|en cours|a seguir|jetzt|nu|(\d+ ?(min|m|'|h|hr|mins|minutes|minuti|perc|мин)\.?)|[-–|•·:.+▶►]+|\d+ ?(ч|h|std|u)\.? ?(\d+ ?(м|m|min|мин)\.?)?|dura(ta|ción|tion|cao).{0,12}|διάρκεια.{0,8}|завершено|live ?(tv)?|(nuovo|inédito|rediffusion|repetition|ismétlés|субтитры|vivo|directo|next|n/a|k|z)|\d{1,3}\+?|hd|repeat|replay|(dalle|ore|alle|von|bis|from|to|until|até|de|a))$", re.I)
 
 
@@ -183,11 +183,22 @@ def grade_modo(L, modo, hoje):
         N = []
         for l in L:
             m = HORA.match(l)
-            if m and m[4] and not m[7].strip(" |-–—:•") and N and not HORA.match(N[-1]) and dia(N[-1]) is None:
-                N[-1] = l + " " + N[-1]
+            t = m[7].strip(" |-–—:•·") if m else ""
+            if m and (not t or LIXO.match(t)) and N and not HORA.match(N[-1]) and dia(N[-1]) is None:
+                N[-1] = l[:m.start(7)].rstrip(" -–—|:") + " " + N[-1]
             else:
                 N.append(l)
         return grade_modo(N, modo[6:], hoje)
+    if modo == "tabela7":
+        # linha "hh:mm hh:mm" seguida de sete titulos, de segunda a domingo
+        r = {}
+        for i, l in enumerate(L):
+            m = re.match(r"^(\d\d):(\d\d) (\d\d):(\d\d)$", l)
+            if m and i + 7 < len(L):
+                a, z = int(m[1]) * 60 + int(m[2]), int(m[3]) * 60 + int(m[4])
+                for d in range(7):
+                    r.setdefault(d, []).append([a, z, L[i + 1 + d]])
+        return r
     if modo == "auto":
         return grade(L, hoje)[0]
     I = itens(L)

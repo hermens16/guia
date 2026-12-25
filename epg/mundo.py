@@ -12,6 +12,8 @@ from gerar_epg import baixar, chaves, AGORA
 
 ALVOS = json.load(open(AQUI + "/mundo.json", encoding="utf-8"))
 SAIDA = os.path.abspath(sys.argv[2])
+# canais brasileiros da lista: nome -> codigo no guia
+DALISTA = {m[2].strip(): m[1] for m in re.finditer(r'(?m)^#EXTINF[^\n]*?tvg-id="([^"]*)"[^\n]*",([^\n]*)$', open(AQUI + "/../canais.m3u8", encoding="utf-8").read())}
 
 
 porid = {x["id"]: x["nome"] for x in ALVOS}
@@ -169,14 +171,43 @@ def linhas(h):
 DIAS = "monday tuesday wednesday thursday friday saturday sunday".split()
 
 
+def navegador(L):
+    """abre num navegador as paginas que so montam a grade com javascript -> {canal: linhas}"""
+    r = {}
+    if not L:
+        return r
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        b = p.chromium.launch()
+        for nome, url, _, fuso in (c[:4] for c in L):
+            for vez in range(2):
+                c = b.new_context(locale="pt-BR", timezone_id=fuso, ignore_https_errors=True, viewport={"width": 1400, "height": 3000},
+                                  user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140 Safari/537.36")
+                try:
+                    pg = c.new_page()
+                    pg.goto(url, timeout=30000, wait_until="domcontentloaded")
+                    pg.wait_for_timeout(5000)
+                    t = pg.evaluate("document.body.innerText")
+                    r[nome] = [x for x in (re.sub(r"\s+", " ", l).strip() for l in t.split("\n")) if x]
+                    break
+                except Exception as e:
+                    print("navegador", nome, type(e).__name__, flush=True)
+                finally:
+                    c.close()
+        b.close()
+    return r
+
+
 def sites():
     from leitor import grade_modo
     from sites_epg import fixa
-    ids = {x["nome"]: x["id"] for x in ALVOS}
+    ids = dict(DALISTA, **{x["nome"]: x["id"] for x in ALVOS})
     L = [l.strip().split("|") for l in open(AQUI + "/mundo_sites.txt", encoding="utf-8") if "|" in l and l[0] != "#"]
 
+    telas = navegador([c for c in L if c[2].startswith("js+")])
+
     def um(c):
-        nome, url, modo, fuso = c
+        nome, url, modo, fuso = c[:4]
         tz = ZoneInfo(fuso)
         hoje = AGORA.astimezone(tz).replace(hour=0, minute=0, second=0, microsecond=0, tzinfo=None)
         try:
@@ -184,7 +215,18 @@ def sites():
                 g = fixa(open(AQUI + "/" + url, encoding="utf-8").read())(None)
             else:
                 dow = DIAS[hoje.weekday()]
-                L = linhas(pega(url.format(Y=hoje.year, m="%02d" % hoje.month, d="%02d" % hoje.day, y="%02d" % (hoje.year % 100), dia=dow, dow=dow[:3]))[1])
+                L = telas.get(nome) if modo.startswith("js+") else linhas(pega(url.format(Y=hoje.year, m="%02d" % hoje.month, d="%02d" % hoje.day, y="%02d" % (hoje.year % 100), dia=dow, dow=dow[:3]))[1])
+                if not L:
+                    raise ValueError("pagina nao abriu")
+                modo = modo.replace("js+", "")
+                if len(c) > 4:
+                    fora, so = c[4].replace("¦", "|"), []
+                    for l in L:
+                        if not re.search(fora.lstrip("&"), l):
+                            so.append(l)
+                        elif fora[0] == "&" and so and re.match(r"^\d\d:\d\d$", so[-1]):
+                            so.pop()  # o horario do item descartado sai junto
+                    L = so
                 g = grade_modo(L, modo.replace(",", "|"), hoje.weekday())
                 # paginas com muita coisa depois da grade: tenta so o comeco
                 for corte in (16000, 9000, 5000):
@@ -209,6 +251,9 @@ def sites():
                 z += timedelta(days=1)
             if z is None or z - a > timedelta(hours=9) or (prox and prox - z <= timedelta(minutes=5)):
                 z = min(x for x in (prox, a + timedelta(hours=4)) if x)
+            if r and r[-1][2] == t and 0 <= int(a.replace(tzinfo=tz).timestamp()) - r[-1][1] <= 600:
+                r[-1][1] = max(r[-1][1], int(z.replace(tzinfo=tz).timestamp()))
+                continue
             if z > a and (not r or r[-1][0] != int(a.replace(tzinfo=tz).timestamp())):
                 r.append([int(a.replace(tzinfo=tz).timestamp()), int(z.replace(tzinfo=tz).timestamp()), t, ""])
         return nome, r, "%s dias" % len(g)
@@ -238,7 +283,7 @@ def junta():
         except OSError:
             print("faltou", n)
     novas = len(fim)
-    vale = {x["id"] for x in ALVOS}
+    vale = {x["id"] for x in ALVOS} | set(DALISTA.values())
     for i, g in velha.items():
         g = [x for x in g if x[1] > AGORA.timestamp()]
         if i not in fim and i in vale and len(g) >= 3:

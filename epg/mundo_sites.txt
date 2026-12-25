@@ -83,3 +83,32 @@ Vera TV - Itália|https://www.veratv.it/palinsesto?secondmenu=schedule|semana:0|
 Videonovara - Itália|https://www.videonovara.it|semana:0|Europe/Rome
 NTI Canale 271 - Itália|https://www.ntimedia.it/palinsesto|datas|Europe/Rome
 Sangeorz TV - Romênia|https://sangeorztv.ro/program-sangeorz-tv/|auto|Europe/Bucharest
+TVT News|https://tvtnews.com.br/programacao-tvt/|js+auto|America/Sao_Paulo
+TV Caravelas - MG|https://tvcaravelas.com.br/programacao/|js+auto|America/Sao_Paulo
+Unique TV|https://uniquetv.com.br/grade.php|js+hoje|America/Sao_Paulo
+MI TV Ministério Infantil|https://mitv.com.br/|js+hoje|America/Sao_Paulo|(NO AR¦A SEGUIR¦•)
+TV Assembleia - MG|https://www.almg.gov.br/comunicacao/tv-assembleia/inicial/|js+antes+hoje|America/Sao_Paulo|(Início:¦^\d\d:\d\d$)
+AWTV - SP|https://awtv.com.br/|js+hoje|America/Sao_Paulo|&(LOGO¦EM-\d¦RAIO¦CHAMADA¦VINHETA¦LEITURINHA¦NUVEMPLAY¦FEDERAL¦ACESSE)
+Angelus TV - Romênia|https://angelustv.ro/program/|js+auto|Europe/Bucharest
+Radio Usach - Chile|https://www.diariousach.cl/programas-radiousach|js+auto|America/Santiago
+Radio m2o TV - Itália|https://www.m2o.it/palinsesto/|js+auto|Europe/Rome
+Radio Padova TV - Itália|https://www.radiopadova.com/palinsesto/|js+antes+auto|Europe/Rome|(.{45}¦^(Lun¦Mar¦Mer¦Gio¦Ven¦Sab¦Dom)$)
+Radio Taormina TV - Itália|https://radiotaormina.it/palinsesto/|js+antes+hoje|Europe/Rome
+Tele Pace Trento - Itália|https://www.telepacetrento.it/palinsesto/|js+primeiro|Europe/Rome
+Telewizja Biznesowa - Polônia|https://telewizjabiznesowa.pl/program-tv/|js+auto|Europe/Warsaw
+TBN Pacific - EUA|https://www.tbnpacific.org.au/|js+hoje|UTC|^(G¦PG¦M¦MA.*) · 
+Faith TV - EUA|https://myfaith.tv/tv_guide/?network=faith-usa|js+hoje|America/New_York|^(30m¦60m¦ON NOW¦[A-Z &]+)$
+Latina TV - Venezuela|https://latinamedios.com/programas-tv/|js+auto|America/Caracas
+DLTV 1 - Tailândia|https://dltv.ac.th/schedules|js+auto|Asia/Bangkok
+WOX TV - EUA|https://www.woxtv.net/|js+auto|America/New_York
+Radio 538 - Holanda|https://www.538.nl/|js+auto|Europe/Amsterdam
+MTNA TV - Chile|https://www.mtna.tv/|js+auto|America/Santiago
+Suyai TV - Chile|https://suyaitv.cl/|js+auto|America/Santiago
+Wapp - Chile|https://www.wapptv.cl/programacion.html|js+auto|America/Santiago
+Visión TV - Guatemala|https://www.visiontv.com.gt/programacion|js+auto|America/Guatemala
+Jingmen Comprehensive News Channel - China|http://www.jmtv.com.cn/folder48/folder50|js+hoje|Asia/Shanghai|&(公益广告¦公益宣传¦宣传片¦正在播出)
+Russia-1 - Rússia|https://smotrim.ru/channel/1|js+antes+hoje|Europe/Moscow
+BeitolAbbas TV Channel - Iraque|https://beitolabbas.tv/|js+hoje|Asia/Tehran|^\d\d:\d\d:\d\d$
+Canal 1 - Costa Rica|https://canal1cr.com/programacion/|js+tabela7|America/Costa_Rica
+Jaya TV - Sri Lanka|https://www.jayatv.lk/|js+hoje|Asia/Colombo|IST$
+Farra Play - Paraguai|https://farra.com.py/|js+primeiro|America/Asuncion

@@ -17,6 +17,11 @@ FONTES = {
     "I": G + "BuddyChewChew/lg-playlist-generator/main/LG_Channels_EPG_output/LG_Channels_IN.xml",
     "J": G + "BuddyChewChew/lg-playlist-generator/main/LG_Channels_EPG_output/LG_Channels_JP.xml",
     "S": G + "BuddyChewChew/lg-playlist-generator/main/LG_Channels_EPG_output/LG_Channels_SG.xml",
+    "G": G + "BuddyChewChew/lg-playlist-generator/main/LG_Channels_EPG_output/LG_Channels_GB.xml",
+    "U": G + "BuddyChewChew/lg-playlist-generator/main/LG_Channels_EPG_output/LG_Channels_US.xml",
+    "N": G + "BuddyChewChew/lg-playlist-generator/main/LG_Channels_EPG_output/LG_Channels_AU.xml",
+    "D": G + "BuddyChewChew/lg-playlist-generator/main/LG_Channels_EPG_output/LG_Channels_MX.xml",
+    "X": G + "BuddyChewChew/xumo-playlist-generator/main/playlists/xumo_epg.xml.gz",
     "A": G + "matthuisman/i.mjh.nz/master/au/Sydney/epg.xml.gz",
 }
 # Fontes extras, usadas so para quem ficou sem grade: casa pelo nome do canal dentro do mesmo pais.
@@ -36,6 +41,17 @@ BRA - - BR1 BR2"""
 # canais de um programa so (24 horas) que ficam em outros grupos
 VOD = re.compile(r"(Alienígenas do Passado|A Beleza Secreta dos Animais|60 Dias Infiltrados na Prisão|Aeroporto: .*|Operação Fronteira.*|Febre do Ouro|Teletubbies|Cocoricó)$")
 MAPA = """
+Tennis TV=G:tennistv_ttvc_GB
+Rally TV - EUA=G:FREQ1281-GB
+WildEarth=U:wildearthus_wildearthus_US X:99991628
+Love Nature=X:99991398 U:bamlovenatureenglish_bamloveeng_US
+NatureTime - Nova Zelândia=N:naturetimeapac_lnrau_AU
+Waterbear - Holanda=G:waterbear_watbr_GB
+Waterbear - Suécia=G:waterbear_watbr_GB
+Toon Goggles en Español - EUA=D:tgtg6000266201_LATAM
+Speedvision - EUA=X:99951268
+QwestTV - EUA=G:qwesttv_qwjazuk_GB
+Bark TV - EUA=X:99951409
 Nine - Austrália=A:mjh-channel-9-nsw
 ABC Me - Austrália=A:mjh-abc-me
 Arirang - Coreia do Sul=J:arirang_arirng_JP
