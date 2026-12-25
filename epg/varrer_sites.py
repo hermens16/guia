@@ -3,8 +3,8 @@
 import html, re, socket, ssl, sys, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
-HORA = re.compile(r"(?<![\d:])(?:[01]?\d|2[0-3])\s?(?:[:hH]\s?[0-5]\d|h\b)(?!\d)")
-LINK = re.compile(r"program|grade|schedule|guia|agenda", re.I)
+HORA = re.compile(r"(?<![\d:])(?:[01]?\d|2[0-3])\s?(?:[:hH.]\s?[0-5]\d|h\b)(?!\d)")
+LINK = re.compile(r"program|grade|schedule|guia|agenda|palinsest|horario|parrilla|guide|grille|ramow|musor|yayin|emis|raspored|gids|tabla|epg", re.I)
 RUIM = re.compile(r"\.(jpg|jpeg|png|gif|webp|mp4|mp3|zip|css|js)(\?|$)|mailto:|whatsapp|facebook|instagram|twitter|youtube", re.I)
 CTX = ssl.create_default_context()
 
@@ -40,11 +40,19 @@ def enderecos(s):
         if x.startswith("http"):
             r.append(x)
             continue
+        if "." in x:
+            for p in ("www.", ""):
+                if existe(p + x):
+                    r += ["https://" + p + x, "http://" + p + x]
+                    break
+            continue
         for f in (".com.br", ".tv.br", ".com", ".tv", ".net.br", ".net", ".org.br"):
             for p in ("www.", ""):
                 if existe(p + x + f):
                     r += ["https://" + p + x + f, "http://" + p + x + f]
                     break
+    for u in [x for x in r if x.startswith("https")][:3]:
+        r += [u + "/" + c for c in ("palinsesto", "programacion", "program", "programacao", "schedule", "guida-tv")]
     return r
 
 
@@ -53,7 +61,7 @@ def canal(l):
     urls = " ".join(enderecos(urls))
     vistas, achados, notas = set(), [], []
     fila = [(u, 0) for u in urls.split()]
-    while fila and len(vistas) < 24:
+    while fila and len(vistas) < 40:
         u, nivel = fila.pop(0)
         if u.rstrip("/") in vistas:
             continue
@@ -82,12 +90,12 @@ def canal(l):
     return nome, achados, notas
 
 
-linhas = [x for x in open("epg/sites2.txt", encoding="utf-8").read().splitlines() if "|" in x]
+linhas = [x for x in open("epg/sites3.txt", encoding="utf-8").read().splitlines() if "|" in x]
 with ThreadPoolExecutor(24) as ex:
     res = list(ex.map(canal, linhas))
 with open(sys.argv[1] + "/sites.txt", "w", encoding="utf-8") as f:
     for nome, ach, notas in res:
         f.write("\n@@@ %s\n" % nome + "".join("  - %s\n" % x for x in notas))
         for n, u, t in sorted(ach, reverse=True)[:4]:
-            f.write("=== %s (%d)\n%s\n" % (u, n, t[:14000]))
+            f.write("=== %s (%d)\n%s\n" % (u, n, t[:9000]))
 print(len(res), "canais;", sum(bool(a) for _, a, _ in res), "com horarios")
