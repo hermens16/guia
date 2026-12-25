@@ -1,0 +1,52 @@
+01234 00:00-01:00 Series Retro
+01234 01:00-06:00 Musicales del Uno
+01234 06:00-07:30 Santa Misa
+0 07:30-08:00 Noticiero de la Asamblea
+1234 07:30-08:00 Primero Noticias Matutino
+01234 08:00-08:30 RT Noticias en Español
+01234 08:30-09:30 Como Han Pasado los Años
+01234 09:30-10:00 Animados del Uno
+01234 10:00-11:00 Animados Retro del Uno
+01234 11:00-12:00 El Proyector del Uno
+01234 12:00-12:30 RT Noticias en Español
+01234 12:30-13:00 Primero Deportes
+01234 13:00-13:30 Series Retro
+01234 13:30-14:00 Primero Noticias Meridiano
+01234 14:00-15:00 Dramas
+01234 15:00-16:00 Series Retro
+01234 16:00-17:00 Animados Retro
+01234 17:00-18:00 Como Han Pasado los Años
+01234 18:00-19:00 Primero Noticias Estelar
+01234 19:00-20:00 Primero Noticias Vespertinas
+01234 20:00-20:30 Primero Deportes
+01234 20:30-21:00 Series Retro
+01234 21:00-22:00 Primero Noticias Vespertinas
+01234 22:00-23:00 Series Retro
+01234 23:00-00:00 CGTN Noticias en Español
+56 00:00-06:00 Musicales del Uno
+5 06:00-08:00 Conciertos
+5 08:00-10:00 Infantiles del 1
+5 10:00-11:00 Series Retro
+56 11:00-12:00 Más que Música
+5 12:00-12:30 Primero Deportes
+5 12:30-13:00 Series Retro
+56 13:00-14:00 Retro Hits
+5 14:00-17:00 Series Retro
+5 17:00-17:30 Cosas que Pasan
+5 17:30-18:00 Movilidad sin Mitos
+5 18:00-19:00 Como Han Pasado los Años
+5 19:00-20:00 Series Retro
+5 20:00-22:00 Cine del Uno
+5 22:00-23:30 Cine de Terror del Uno
+56 23:30-00:00 Retro Hits
+6 06:00-08:00 Infantiles del 1
+6 08:00-08:30 Cosas que Pasan
+6 08:30-09:00 Movilidad sin Mitos
+6 09:00-10:30 Santa Misa
+6 10:30-11:00 Series Retro
+6 12:00-13:00 Series Retro
+6 14:00-14:30 Retro Hits
+6 14:30-16:00 Cine Familiar del 1
+6 16:00-20:00 Series Retro
+6 20:00-20:30 Sorteo JPS
+6 20:30-23:30 Cine del Uno

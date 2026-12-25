@@ -109,6 +109,6 @@ Visión TV - Guatemala|https://www.visiontv.com.gt/programacion|js+auto|America/
 Jingmen Comprehensive News Channel - China|http://www.jmtv.com.cn/folder48/folder50|js+hoje|Asia/Shanghai|&(公益广告¦公益宣传¦宣传片¦正在播出)
 Russia-1 - Rússia|https://smotrim.ru/channel/1|js+antes+hoje|Europe/Moscow
 BeitolAbbas TV Channel - Iraque|https://beitolabbas.tv/|js+hoje|Asia/Tehran|^\d\d:\d\d:\d\d$
-Canal 1 - Costa Rica|https://canal1cr.com/programacion/|js+tabela7|America/Costa_Rica
+Canal 1 - Costa Rica|canal1.txt|copia|America/Costa_Rica
 Jaya TV - Sri Lanka|https://www.jayatv.lk/|js+hoje|Asia/Colombo|IST$
 Farra Play - Paraguai|https://farra.com.py/|js+primeiro|America/Asuncion
