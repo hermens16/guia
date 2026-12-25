@@ -1007,44 +1007,10 @@ https://ogc-nsprt.otteravision.com/ogc/nsprt/nsprt.m3u8
 -
 #EXTINF:-1 tvg-id="h-nosso-futebol-4" tvg-name="Nosso Futebol 4" tvg-logo="https://placehold.co/512x512/0b3d91/white/png?text=Nosso+Futebol+4" group-title="ESPORTES",Nosso Futebol 4
 -
-#EXTINF:-1 tvg-id="h-eleven-sports" tvg-name="Eleven Sports" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/portugal/eleven-sports-pt.png" group-title="ESPORTES",Eleven Sports
--
-#EXTINF:-1 tvg-id="h-eleven-sports-2" tvg-name="Eleven Sports 2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/portugal/eleven-sports-pt.png" group-title="ESPORTES",Eleven Sports 2
--
-#EXTINF:-1 tvg-id="h-eleven-sports-3" tvg-name="Eleven Sports 3" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/portugal/eleven-sports-pt.png" group-title="ESPORTES",Eleven Sports 3
--
-#EXTINF:-1 tvg-id="h-eleven-sports-4" tvg-name="Eleven Sports 4" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/portugal/eleven-sports-pt.png" group-title="ESPORTES",Eleven Sports 4
--
-#EXTINF:-1 tvg-id="h-eleven-sports-5" tvg-name="Eleven Sports 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/portugal/eleven-sports-pt.png" group-title="ESPORTES",Eleven Sports 5
--
-#EXTINF:-1 tvg-id="h-eleven-sports-6" tvg-name="Eleven Sports 6" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/portugal/eleven-sports-pt.png" group-title="ESPORTES",Eleven Sports 6
--
-#EXTINF:-1 tvg-id="h-sport-tv-portugal" tvg-name="Sport TV - Portugal" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Sport_TV_2023.svg/500px-Sport_TV_2023.svg.png" group-title="ESPORTES",Sport TV - Portugal
--
-#EXTINF:-1 tvg-id="h-sport-tv-mais-portugal" tvg-name="Sport TV + - Portugal" tvg-logo="https://i.imgur.com/R5FZEW6.png" group-title="ESPORTES",Sport TV + - Portugal
--
-#EXTINF:-1 tvg-id="h-sport-tv-1-portugal" tvg-name="Sport TV 1 - Portugal" tvg-logo="https://i.imgur.com/YWic36u.png" group-title="ESPORTES",Sport TV 1 - Portugal
--
-#EXTINF:-1 tvg-id="h-sport-tv-2-portugal" tvg-name="Sport TV 2 - Portugal" tvg-logo="https://i.imgur.com/0jSR6yG.png" group-title="ESPORTES",Sport TV 2 - Portugal
--
-#EXTINF:-1 tvg-id="h-sport-tv-3-portugal" tvg-name="Sport TV 3 - Portugal" tvg-logo="https://i.imgur.com/6Dw3GUx.png" group-title="ESPORTES",Sport TV 3 - Portugal
--
-#EXTINF:-1 tvg-id="h-sport-tv-4-portugal" tvg-name="Sport TV 4 - Portugal" tvg-logo="https://i.imgur.com/mJlbVfW.png" group-title="ESPORTES",Sport TV 4 - Portugal
--
-#EXTINF:-1 tvg-id="h-sport-tv-5-portugal" tvg-name="Sport TV 5 - Portugal" tvg-logo="https://i.imgur.com/4w4vuad.png" group-title="ESPORTES",Sport TV 5 - Portugal
--
-#EXTINF:-1 tvg-id="h-sport-tv-6-portugal" tvg-name="Sport TV 6 - Portugal" tvg-logo="https://i.imgur.com/qmlQkyI.png" group-title="ESPORTES",Sport TV 6 - Portugal
--
 #EXTINF:-1 tvg-id="h-atitude-new-sp" tvg-name="Atitude New - SP" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/1f9944bb95a94d7647e65a9db18322f0.webp" group-title="ESPORTES",Atitude New - SP
 https://stmv1.transmissaodigital.com/tvatitudenew/tvatitudenew/playlist.m3u8
 #EXTINF:-1 tvg-id="h-pontv" tvg-logo="https://i.imgur.com/kySWaiL.png" group-title="ESPORTES",PonTV
 https://video01.soultv.com.br/pontepreta/pontepreta/playlist.m3u8
-#EXTINF:-1 tvg-id="h-dubai-sports-1-emirados-arabes" tvg-name="Dubai Sports 1 - Emirados Árabes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e0/Dubai_Sports_logo_2023.png?20240503162027" group-title="ESPORTES",Dubai Sports 1 - Emirados Árabes
--
-#EXTINF:-1 tvg-id="h-dubai-sports-2-emirados-arabes" tvg-name="Dubai Sports 2 - Emirados Árabes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e0/Dubai_Sports_logo_2023.png?20240503162027" group-title="ESPORTES",Dubai Sports 2 - Emirados Árabes
--
-#EXTINF:-1 tvg-id="h-altitude-sports-eua" tvg-name="Altitude Sports - EUA" tvg-logo="https://i.imgur.com/TzWflKZ.png" group-title="ESPORTES",Altitude Sports - EUA
--
 #EXTINF:-1 tvg-id="h-rs-news" tvg-logo="https://i.imgur.com/m25TK0O.png" group-title="ESPORTES",RS News
 https://video07.logicahost.com.br/rsnews01/rsnews01/playlist.m3u8
 #EXTINF:-1 tvg-id="h-rs-sports" tvg-logo="https://i.imgur.com/m25TK0O.png" group-title="ESPORTES",RS Sports
@@ -2550,8 +2516,6 @@ https://hls.maahtv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="FOODNETWORK" tvg-name="Food Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/120px-Food_Network_New_Logo.png?20181129223131" group-title="SÉRIES",Food Network
 -
 #EXTINF:-1 tvg-id="PRIMEBOXBRAZIL" tvg-name="Prime Box Brazil" tvg-logo="https://www.boxbrazil.tv.br/assets/images/pages/prime/images/642abb4424a76.png" group-title="SÉRIES",Prime Box Brazil
--
-#EXTINF:-1 tvg-id="h-tvi-reality-portugal" tvg-logo="https://i.imgur.com/zLSRXLH.png" group-title="SÉRIES",TVI Reality - Portugal
 -
 #EXTINF:-1 tvg-id="67e59a6557487a8b7fe73e23" tvg-name="A Caçadora de Relíquias" tvg-logo="https://images.pluto.tv/channels/67e59a6557487a8b7fe73e23/colorLogoPNG_1745618050777.png" group-title="SÉRIES",A Caçadora de Relíquias
 https://jmp2.uk/plu-67e59a6557487a8b7fe73e23.m3u8
@@ -4511,8 +4475,6 @@ https://pop.uniquetv.com.br/reisenclubetv/video.m3u8
 https://service.webvideocore.net/CL1olYogIrDWvwqiIKK7eHbBxDyYany25g-L4QOVH5_l5daXY9tfEZPDJS0YHgpW/a_50acwl5q0f0g.m3u8
 #EXTINF:-1 tvg-id="h-assim-e-portugal" tvg-country="BR" tvg-language="Portuguese" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/363bc88eb648.png" group-title="DOCUMENTÁRIOS",Assim É Portugal
 https://video04.logicahost.com.br/assimeportugal/assimeportugal/playlist.m3u8
-#EXTINF:-1 tvg-id="h-tvi-ficcao-portugal" tvg-logo="https://i.imgur.com/crseFhh.png" group-title="DOCUMENTÁRIOS",TVI Ficção - Portugal
--
 #EXTINF:-1 tvg-id="h-tv-parana-turismo-pr" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/fe729fa78aaa.png" group-title="DOCUMENTÁRIOS",TV Paraná Turismo - PR
 http://200.189.113.201/hls/tve.m3u8
 #EXTINF:-1 tvg-id="656e2a4b4261ca00083aa99e" tvg-name="Acumuladores Obsessivos" tvg-logo="https://images.pluto.tv/channels/656e2a4b4261ca00083aa99e/colorLogoPNG.png" group-title="DOCUMENTÁRIOS",Acumuladores Obsessivos
@@ -5489,8 +5451,6 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=17016
 https://jmp2.uk/plu-63988c2750108d00072e2686.m3u8
 #EXTINF:-1 tvg-id="5ff609de50ab210008025c1b" tvg-name="Tokusato" tvg-logo="https://images.pluto.tv/channels/5ff609de50ab210008025c1b/colorLogoPNG.png" group-title="ANIME & TOKUSATSU",Tokusato
 https://jmp2.uk/plu-5ff609de50ab210008025c1b.m3u8
-#EXTINF:-1 tvg-id="h-trutv" tvg-name="truTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/01/TruTV.png" group-title="ANIME & TOKUSATSU",truTV
--
 #EXTINF:-1 tvg-id="h-xtreme-tv" tvg-logo="https://i.imgur.com/VvGaGpj.png" group-title="ANIME & TOKUSATSU",Xtreme TV
 -
 #EXTINF:-1 tvg-id="h-yu-gi-oh" tvg-name="Yu-Gi-Oh!" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dJas6Y7lXzgPHgr4ro0qCOTgNiM.jpg" group-title="ANIME & TOKUSATSU",Yu-Gi-Oh!
@@ -6220,8 +6180,6 @@ https://jmp2.uk/plu-61c09938e0d3a700072b68b1.m3u8
 #EXTINF:-1 tvg-id="61c0bbd95df1da0007bed5a0" tvg-logo="https://images.pluto.tv/channels/61c0bbd95df1da0007bed5a0/colorLogoPNG.png" group-title="DESENHOS 24H",Totally Turtles - Dinamarca
 https://jmp2.uk/plu-61c0bbd95df1da0007bed5a0.m3u8
 #EXTINF:-1 tvg-id="TVRTIMBUM" tvg-name="TV Ra-Tim-Bum" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/de/TV_R%C3%A1-Tim-Bum.png" group-title="INFANTIL",TV Ra-Tim-Bum
--
-#EXTINF:-1 tvg-id="h-boomerang" tvg-name="Boomerang" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6b/Boomerang_logo.jpg" group-title="INFANTIL",Boomerang
 -
 #EXTINF:-1 tvg-id="CARTOONNETWORK" tvg-name="Cartoon Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/500px-Cartoon_Network_2010_logo.svg.png" group-title="INFANTIL",Cartoon Network
 -
@@ -7044,10 +7002,6 @@ https://amg01391-sbtinfast-amg01391c4-lg-br-4597.playouts.now.amagi.tv/playlist/
 #EXTINF:-1 tvg-id="RECORDNEWS" tvg-name="Record News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Record_News_logo_2022.svg/120px-Record_News_logo_2022.svg.png" group-title="NOTÍCIAS",Record News
 -
 #EXTINF:-1 tvg-id="BANDNEWS" tvg-name="Band News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Band_News_TV_2021_Logo.png/500px-Band_News_TV_2021_Logo.png" group-title="NOTÍCIAS",Band News
--
-#EXTINF:-1 tvg-id="BLOOMBERGTV" tvg-name="Bloomberg" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/93f961b9798d.png" group-title="NOTÍCIAS",Bloomberg
--
-#EXTINF:-1 tvg-id="h-fox-news-eua" tvg-name="Fox News - EUA" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/1878d974a2fb.png" group-title="NOTÍCIAS",Fox News - EUA
 -
 #EXTINF:-1 tvg-id="AGROMAIS" tvg-name="Agro Mais" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Agromais-band-logo.png/500px-Agromais-band-logo.png" group-title="NOTÍCIAS",Agro Mais
 -
