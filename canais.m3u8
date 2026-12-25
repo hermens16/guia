@@ -6501,12 +6501,8 @@ https://stmv1.transmissaodigital.com/blitstv/blitstv/playlist.m3u8
 -
 #EXTINF:-1 tvg-id="h-kpop-tv-play" tvg-name="Kpop TV Play" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/c59932b871bf.png" group-title="MÚSICA",Kpop TV Play
 https://live.kpoptv.top/cdn/index.m3u8
-#EXTINF:-1 tvg-id="h-mtv-00" tvg-name="MTV '00" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f8/MTV_00s_remaster.png" group-title="MÚSICA",MTV '00
--
 #EXTINF:-1 tvg-id="5f1212fb81e85c00077ae9ef" tvg-name="MTV" tvg-logo="https://images.pluto.tv/channels/5f1212fb81e85c00077ae9ef/colorLogoPNG_1759263027326.png" group-title="MÚSICA",MTV
 https://jmp2.uk/plu-5f1212fb81e85c00077ae9ef.m3u8
-#EXTINF:-1 tvg-id="h-mtv-live" tvg-name="MTV Live" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/MTV_Live_2021_logo.svg/500px-MTV_Live_2021_logo.svg.png" group-title="MÚSICA",MTV Live
--
 #EXTINF:-1 tvg-id="MUSICBOXBRAZIL" tvg-name="Music Box Brazil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b4/LogoMusicRoxo.png" group-title="MÚSICA",Music Box Brazil
 -
 #EXTINF:-1 tvg-id="PLAYTV" tvg-name="Play TV" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/0273e8dcb269.png" group-title="MÚSICA",Play TV
@@ -7959,8 +7955,6 @@ https://video04.logicahost.com.br/tvreconcavo/tvreconcavo/playlist.m3u8
 https://streamer1.streamhost.org/salive/GMI3anjoh/livestream.m3u8
 #EXTINF:-1 tvg-id="h-tv-verdade" tvg-logo="https://i.imgur.com/6UoUybZ.png" group-title="RELIGIOSO",TV Verdade
 https://acesso.ecast.site:3104/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="h-loading" tvg-name="Loading" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Canal_Loading.png/500px-Canal_Loading.png" group-title="RELIGIOSO",Loading
--
 #EXTINF:-1 tvg-id="h-boas-novas" tvg-name="Boas Novas" tvg-logo="https://i.imgur.com/0TyxH91.png" group-title="RELIGIOSO",Boas Novas
 https://cdn.live.br1.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 #EXTINF:-1 tvg-id="h-rede-mais-familia" tvg-name="Rede Mais Família" tvg-logo="https://i.imgur.com/tHbZKnY.png" group-title="RELIGIOSO",Rede Mais Família
