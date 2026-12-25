@@ -566,7 +566,7 @@ def main(saida):
     mapa = {}
     for l in MAPA.strip().splitlines():
         nome, alvos = l.rsplit("=", 1)
-        mapa[slug(nome)] = [x for x in re.split(r" (?=[RMPVCLKIJS]:)", alvos)]
+        mapa[slug(nome)] = [x for x in re.split(r" (?=[A-Z]:)", alvos)]
 
     canais, semgrade, real, aviso = {}, {}, 0, 0
     linhas = open("canais.m3u8", encoding="utf-8").read().splitlines()
@@ -581,7 +581,7 @@ def main(saida):
             cid, progs = slug(nome), {}
             for alvo in mapa[slug(nome)]:
                 novos = dados[alvo[0]].get(alvo[2:], {})
-                if sum(z > AGORA for z, _ in novos.values()) > (0 if alvo[0] in "LKIJS" else 3):
+                if sum(z > AGORA for z, _ in novos.values()) > (0 if alvo[0] in "LKIJSGU" else 3):
                     # a primeira fonte tem prioridade; as outras so preenchem buracos
                     usados = [(a, v[0]) for a, v in progs.items()]
                     for a, v in novos.items():
