@@ -186,8 +186,13 @@ def navegador(L):
                 try:
                     pg = c.new_page()
                     pg.goto(url, timeout=30000, wait_until="domcontentloaded")
-                    pg.wait_for_timeout(5000)
-                    t = pg.evaluate("document.body.innerText")
+                    t = ""
+                    for espera in range(8):
+                        pg.wait_for_timeout(2500)
+                        t = pg.evaluate("document.body.innerText")
+                        if espera and len(re.findall(r"\b\d?\d[:.h]\d\d\b", t)) >= 8:
+                            break
+                    print("tela", nome, len(t), len(re.findall(r"\b\d?\d[:.h]\d\d\b", t)), flush=True)
                     r[nome] = [x for x in (re.sub(r"\s+", " ", l).strip() for l in t.split("\n")) if x]
                     break
                 except Exception as e:
@@ -229,7 +234,7 @@ def sites():
                     L = so
                 g = grade_modo(L, modo.replace(",", "|"), hoje.weekday())
                 # paginas com muita coisa depois da grade: tenta so o comeco
-                for corte in (16000, 9000, 5000):
+                for corte in (16000, 12000, 9000, 5000):
                     g = g or grade_modo("\n".join(L)[:corte].split("\n"), modo.replace(",", "|"), hoje.weekday())
         except Exception as e:
             return nome, [], "%s %s" % (type(e).__name__, str(e)[:60])
