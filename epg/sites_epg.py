@@ -6,6 +6,7 @@ from datetime import datetime, timedelta, timezone
 BR = timezone(timedelta(hours=-3))
 DIAS = ["segunda", "terca", "quarta", "quinta", "sexta", "sabado", "domingo"]
 HORA = re.compile(r"^(\d{1,2})\s?[:hH]\s?(\d{2})?\s?h?$")
+AGORA = re.compile(r"^(agora )?no ar( agora)?$", re.I)
 FAIXA = re.compile(r"^(\d{1,2})[:hH](\d{2})?\s*(?:-|–|às|as)\s*(\d{1,2})[:hH](\d{2})?$")
 
 
@@ -20,7 +21,7 @@ def linhas(h):
     h = re.sub(r"(?is)<(script|style|noscript|svg)\b.*?</\1>|<!--.*?-->", " ", h)
     h = re.sub(r"(?i)<(br|/p|/div|/li|/tr|/h\d|/td|/th|/span|/a)[^>]*>", "\n", h)
     t = html.unescape(re.sub(r"<[^>]+>", " ", h))
-    return [x for x in (re.sub(r"\s+", " ", l).strip() for l in t.split("\n")) if x and x != "-->"]
+    return [x for x in (re.sub(r"\s+", " ", l).strip() for l in t.split("\n")) if x and x != "-->" and not AGORA.match(x)]
 
 
 def sem(s):
@@ -232,13 +233,14 @@ def dias(url, a=None):
 
 
 def fixa(txt):
-    """Grade transcrita a mao. Linhas 'dias hora titulo'; dias: 0=segunda ... 6=domingo."""
+    """Grade transcrita a mao. Linhas 'dias hora[-fim] titulo'; dias: 0=segunda ... 6=domingo."""
     r = {}
     for l in txt.strip().splitlines():
         ds, h, t = l.strip().split(" ", 2)
         for d in ds:
-            r.setdefault(int(d), []).append([int(h[:2]) * 60 + int(h[3:]), None, t])
-    return lambda _: {d: sorted(v) for d, v in r.items()}
+            ini, fim = ([int(x[:2]) * 60 + int(x[3:]) for x in h.split("-")] + [None])[:2]
+            r.setdefault(int(d), []).append([ini, fim, t])
+    return lambda _: {d: sorted(v, key=lambda x: x[0]) for d, v in r.items()}
 
 
 SITES = {
@@ -330,9 +332,89 @@ SITES = {
 01234 19:00 A Voz do Brasil
 01234 20:00 Arena Futebol Itapoan FM
 01234 22:00 Programação Itapoan FM"""),
+    "h-radio-cultura-do-para-pa": fixa("""
+012345 06:00-07:00 Baú da Cultura
+01234 07:00-08:00 Jornal da Manhã
+01234 08:00-11:00 Conexão Cultura
+0123 11:00-13:00 Esporte 93
+4 11:00-12:00 Esporte 93
+4 12:00-14:00 Feira do Som
+0123 13:00-14:00 Banzeiro
+01234 14:00-15:00 Balaio
+01234 15:00-17:00 Estação Musical
+0 17:00-18:00 Só Toca Pará
+01234 18:00-19:00 As Marcantes
+01234 20:00-23:00 Batida Tropical
+5 08:00-11:00 Cultura Pai d'Égua
+5 11:00-12:00 Curimbó
+5 12:00-14:00 Clube do Samba
+5 14:00-15:00 Só Toca Pará (Reprise)
+5 16:00-17:00 Balanço do Rock
+5 18:00-19:00 Alma Reggae
+5 19:00-20:00 Palco
+5 20:00-21:00 Toque de Classe
+5 22:00-24:00 Coletânea
+6 06:00-08:00 Cultura Gospel
+6 09:00-10:00 Abracadabra
+6 10:00-11:00 Brasileiríssimo
+6 12:00-13:00 Canta Pará
+6 13:00-14:00 Brasil Brasileiro
+6 20:00-21:00 Axé Pará
+6 21:00-22:00 Raridades
+6 22:00-23:00 Sinfonia"""),
+    "h-cultura-do-para-pa": fixa("""
+01234 12:45-13:15 Jornal Cultura 1ª Edição
+01234 13:15 Esporte Cultura
+01234 14:00-15:30 Sem Censura Pará
+0 15:30 Cozinha Amazônia (Reprise)
+2 15:30 Discotoca (Reprise)
+4 15:30 Ver-o-Clipe
+01234 18:30-19:00 Jornal Cultura 2ª Edição
+1 20:00 Discotoca
+01234 23:00-24:30 Sem Censura Pará (Reprise)
+5 12:30 Cozinha Amazônia
+5 13:30 Ver-o-Clipe (Reprise)
+6 18:30 Discotoca (Reprise)
+6 19:00 Ver-o-Clipe (Reprise)"""),
+    "h-band-fm-sp": fixa("""
+0123456 00:00 Band Coruja
+0123456 05:00 Band Bom Dia
+01234 06:00 A Hora do Ronco
+01234 09:00 Manhã Show
+01234 11:00 Quem Ama Não Esquece
+01234 12:15 Minha Música, Minha Vida
+01234 13:00 Super 6
+01234 14:00 Curte Aí
+01234 15:00 Tamo Junto
+01234 17:00 Super 6
+01234 18:00 Band Ao Vivo
+01234 18:30 Estação Band FM
+01234 20:00-21:00 A Voz do Brasil
+012 21:00 Super 6 + Eu Te Encontrei
+01234 22:00 Band Love
+5 07:00 Top 5 - A Hora do Ronco
+5 09:00 Manhã Show
+56 11:00 Super 6
+56 11:30 Programação Musical
+56 12:00 Festa da Band
+5 14:00 Super 6
+5 14:30 Programação Musical
+5 15:00 Hora Cheia
+56 16:00 Dá Play
+56 17:00 Hora Cheia
+56 18:00 Band Ao Vivo
+56 19:00 Super 6
+56 19:30 Programação Musical
+5 20:00 Hora Cheia
+5 21:00 Super 6 + Pista da Band
+6 07:00 Estação Band
+6 09:00 Band Ao Vivo
+6 15:00 As Mais Pedidas da Semana
+6 20:00 As Mais Pedidas da Semana
+6 21:00 Band Love"""),
 }
 # duracao maxima quando o site nao diz a hora do fim (minutos)
-TETO = {"h-tv-horizonte-mg": 120, "h-cnn-brasil-money": 120, "h-tv-pantanal-ms": 1440, "h-cancao-nova-89-1-fm-sp": 60, "h-astral-tv-sp": 60}
+TETO = {"h-tv-horizonte-mg": 120, "h-cnn-brasil-money": 120, "h-tv-pantanal-ms": 1440, "h-cancao-nova-89-1-fm-sp": 60, "h-astral-tv-sp": 60, "h-cultura-do-para-pa": 60}
 # grades que mudam toda semana: se o site cair, nao repetir a da semana passada
 SO_DATA = {"h-canal-goat", "h-xsports", "h-tv-brasil-central-go", "h-tv-terceiro-anjo"}
 # trechos que sao so repetidora: ficam vazios aqui e o gerar_epg.py completa com a rede
