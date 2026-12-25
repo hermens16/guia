@@ -1,6 +1,6 @@
 # Visita os sites oficiais listados em epg/sites.txt e guarda as paginas que trazem grade de horarios.
 # Uso: python3 epg/varrer_sites.py pasta_de_saida
-import html, re, ssl, sys, urllib.parse, urllib.request
+import html, re, socket, ssl, sys, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 HORA = re.compile(r"(?<![\d:])(?:[01]?\d|2[0-3])\s?(?:[:hH]\s?[0-5]\d|h\b)(?!\d)")
@@ -25,11 +25,35 @@ def texto(h):
     return re.sub(r"\n\s*\n+", "\n", re.sub(r"[ \t\r\xa0]+", " ", t)).strip()
 
 
+def existe(h):
+    try:
+        socket.getaddrinfo(h, 443)
+        return True
+    except OSError:
+        return False
+
+
+def enderecos(s):
+    """'tvfulana' vira os enderecos possiveis que existem de verdade; os que ja sao URL ficam como estao."""
+    r = []
+    for x in s.split():
+        if x.startswith("http"):
+            r.append(x)
+            continue
+        for f in (".com.br", ".tv.br", ".com", ".tv", ".net.br", ".net", ".org.br"):
+            for p in ("www.", ""):
+                if existe(p + x + f):
+                    r += ["https://" + p + x + f, "http://" + p + x + f]
+                    break
+    return r
+
+
 def canal(l):
     nome, urls = l.split("|", 1)
+    urls = " ".join(enderecos(urls))
     vistas, achados, notas = set(), [], []
     fila = [(u, 0) for u in urls.split()]
-    while fila and len(vistas) < 14:
+    while fila and len(vistas) < 24:
         u, nivel = fila.pop(0)
         if u.rstrip("/") in vistas:
             continue
@@ -44,7 +68,8 @@ def canal(l):
             continue
         t = texto(h)
         n = len(HORA.findall(t))
-        notas.append("%s: ok, %d horarios" % (fim, n))
+        ti = re.search(r"(?is)<title[^>]*>(.*?)</title>", h)
+        notas.append("%s: ok, %d horarios [%s] {%d}" % (fim, n, html.unescape(re.sub(r"\s+", " ", ti[1]).strip())[:70] if ti else "", len(t)))
         if n >= 8:
             achados.append((n, fim, t))
         if nivel < 2:
@@ -57,8 +82,8 @@ def canal(l):
     return nome, achados, notas
 
 
-linhas = [x for x in open("epg/sites.txt", encoding="utf-8").read().splitlines() if "|" in x]
-with ThreadPoolExecutor(12) as ex:
+linhas = [x for x in open("epg/sites2.txt", encoding="utf-8").read().splitlines() if "|" in x]
+with ThreadPoolExecutor(24) as ex:
     res = list(ex.map(canal, linhas))
 with open(sys.argv[1] + "/sites.txt", "w", encoding="utf-8") as f:
     for nome, ach, notas in res:
