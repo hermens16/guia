@@ -1,11 +1,15 @@
 name: Guia do mundo
 on:
+  schedule:
+    - cron: "41 3,9,15,21 * * *"
   workflow_dispatch:
   push:
     branches: [main]
     paths:
       - "epg/mundo.py"
       - "epg/mundo.json"
+      - "epg/mundo_sites.txt"
+      - "epg/leitor.py"
       - ".github/workflows/mundo.yml"
 permissions:
   contents: write
@@ -31,12 +35,13 @@ jobs:
           python3 epg/mundo.py sites saida > saida/sites.log 2>&1 &
           python3 epg/mundo.py guias saida > saida/guias.log 2>&1 &
           wait
+          python3 epg/mundo.py junta saida | tee saida/junta.log
           tail -n 3 saida/*.log
       - env:
           TOKEN: ${{ github.token }}
         run: |
           cd saida
-          gzip -9 *.json sites.txt || true
+          rm -f *.json
           git init -q -b mundo
           git config user.name "github-actions"
           git config user.email "actions@github.com"
