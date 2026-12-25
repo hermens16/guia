@@ -616,7 +616,7 @@ def ler(antigas, agora=None):
             prox = next((x[0] for x in L[i + 1:] if x[0] > a), None)
             if z is None:
                 z = min(x for x in (prox, a + timedelta(minutes=TETO.get(cid, 480))) if x)
-            elif prox and prox < z:
+            elif prox and prox - z <= timedelta(minutes=5):
                 z = prox
             t = re.sub(r"\bPGM\b", "Programa", re.sub(r"\s*[-–]\s*(in[ée]dito|ao vivo)$", "", t, flags=re.I))
             if z > a and a not in r and not REDE.match(t):
