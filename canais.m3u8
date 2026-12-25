@@ -67,6 +67,10 @@ https://stream01.msolutionbrasil.com.br/hls/conectv/live.m3u8
 http://177.74.174.57:8080/hls/primertv.m3u8
 #EXTINF:-1 tvg-id="h-adesso-tv-rs" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/bbe51b0661a0.png" group-title="TV ABERTA",Adesso TV - RS
 https://cdn.live.br1.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/chunklist.m3u8
+#EXTINF:-1 tvg-id="h-awtv-sp" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/rXEBYmC.png" group-title="TV ABERTA",AWTV - SP
+https://awtv.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="h-tv-caravelas-mg" tvg-name="TV Caravelas - MG" tvg-logo="https://i.imgur.com/naVyW1Z.png" group-title="TV ABERTA",TV Caravelas - MG
+https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
 #EXTINF:-1 tvg-id="h-com-brasil" tvg-name="Com Brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/5232a4928928.png" group-title="TV ABERTA",Com Brasil
 https://br5093.streamingdevideo.com.br/abc/abc/master.m3u8
 #EXTINF:-1 tvg-id="h-tv-bahia-ba" tvg-name="TV Bahia - BA" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/aa515bdb3f52.png" group-title="TV ABERTA",TV Bahia - BA
@@ -8801,8 +8805,6 @@ https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
 https://rtmp.showplus.tv/hls/myshow.m3u8
 #EXTINF:-1 tvg-id="h-saab-tv-somalia" tvg-name="Saab TV - Somália" tvg-logo="https://i.imgur.com/JEC1J89.png" group-title="VARIEDADES",Saab TV - Somália
 https://cd198.anystream.uk:9092/iqapp/s03btv/playlist.m3u8
-#EXTINF:-1 tvg-id="h-awtv-sp" tvg-language="Portuguese" tvg-logo="https://i.imgur.com/rXEBYmC.png" group-title="REGIONAIS",AWTV - SP
-https://awtv.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="h-canal-plural-sp" tvg-logo="https://i.imgur.com/sFG3dSr.png" group-title="REGIONAIS",Canal Plural - SP
 https://stmv2.samcast.com.br/osc6197/osc6197/playlist.m3u8
 #EXTINF:-1 tvg-id="h-caragua-tv-sp" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/547336600879.png" group-title="REGIONAIS",Caraguá TV - SP
@@ -8879,8 +8881,6 @@ https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8
 https://video02.logicahost.com.br/wtjtvminas/wtjtvminas/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tv-ufop-mg" tvg-name="TV UFOP - MG" tvg-logo="https://raw.githubusercontent.com/daniloroxette/tvufop/refs/heads/main/images/tvufop_logo.png" group-title="REGIONAIS",TV UFOP - MG
 https://app.tvufop.com.br/hls/tvufop.m3u8
-#EXTINF:-1 tvg-id="h-tv-caravelas-mg" tvg-name="TV Caravelas - MG" tvg-logo="https://i.imgur.com/naVyW1Z.png" group-title="REGIONAIS",TV Caravelas - MG
-https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
 #EXTINF:-1 tvg-id="h-conexao-tv-mg" tvg-name="Conexão TV - MG" tvg-logo="https://i.imgur.com/CJ9SPsZ.png" group-title="REGIONAIS",Conexão TV - MG
 https://5a57bda70564a.streamlock.net/conexaotv/conexaotv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tv-guarapari-es" tvg-name="TV Guarapari - ES" tvg-logo="https://i.imgur.com/eDNzwK0.png" group-title="REGIONAIS",TV Guarapari - ES
