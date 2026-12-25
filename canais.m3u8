@@ -7879,7 +7879,7 @@ https://svs.itworkscdn.net/noursatenglive/noursateng.smil/playlist.m3u8
 https://1601580044.rsc.cdn77.org/live/_jcn_/amls:CHANNEL_2/playlist.m3u8
 #EXTINF:-1 tvg-id="h-medjugorje-italia-tv-italia" tvg-name="Medjugorje Italia TV - Itália" tvg-logo="https://i.imgur.com/hkZScXf.png" group-title="RELIGIOSO",Medjugorje Italia TV - Itália
 https://5f22d76e220e1.streamlock.net/medjugorjeitaliatv/medjugorjeitaliatv/playlist.m3u8
-#EXTINF:-1 tvg-id="h-tele-pace-trento-italia" tvg-name="Tele Pace Trento - Itália" tvg-logo="https://tvtvtv.ru/icons/telepace_trento.png" group-title="RELIGIOSO",Tele Pace Trento - Itália
+#EXTINF:-1 tvg-id="h-tele-pace-trento-italia" tvg-name="Tele Pace Trento - Itália" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/telepace-trento.png" group-title="RELIGIOSO",Tele Pace Trento - Itália
 https://5a1178b42cc03.streamlock.net/telepacetrento/telepacetrento/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tv-2000-italia" tvg-name="TV 2000 - Itália" tvg-logo="https://upload.wikimedia.org/wikipedia/it/thumb/0/0d/Logo_tv2000_2015.svg/960px-Logo_tv2000_2015.svg.png" group-title="RELIGIOSO",TV 2000 - Itália
 https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8
