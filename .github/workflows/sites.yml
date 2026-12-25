@@ -1,0 +1,27 @@
+name: Grades dos sites
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "epg/varrer_sites.py"
+      - "epg/sites.txt"
+permissions:
+  contents: write
+jobs:
+  sites:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir saida
+          python3 epg/varrer_sites.py saida
+      - run: |
+          cd saida
+          git init -q -b grades
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sites.txt
+          git commit -qm "Paginas de programacao"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" grades
