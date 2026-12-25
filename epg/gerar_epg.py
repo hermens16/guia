@@ -187,7 +187,6 @@ Ubisoft TV Brasil=L:ublut6000000114_BR
 Good Game=L:br-offgrid_creative_plus_content_llc_goodgame_1
 BandNews FM | SP=L:bandnewsfm_bndnws_BR
 Cazé TV=L:cazetv3_cazliv_BR
-IMPERIAL TV - MA=M:br#tv-imperial
 TV PANTANAL - MT=M:br#tv-pantanal
 TV SÃO LUIS - MA=M:br#tv-s-o-luis
 TVE RS=M:TVERS.br@SD
@@ -307,9 +306,7 @@ TVE - BA=M:TVEBahia.br@SD M:br#tv-educativa-da-bahia-hd
 TV ARAPUAN - PB=M:br#tv-arapuan
 TV A CRITICA - AM=M:TVACritica.br@SD
 AMAZON SAT - AM=M:AmazonSat.br@SD
-TV GUARÁ - MA=M:TVGuara.br@SD
 TV ALDEIA - AC=M:br#tv-aldeia
-TV CIDADE VERDE CUIABA - MT=M:TVCidadeVerdeCuiaba.br@SD
 CHEF TV=V:lch2064 M:ChefTV.br@SD
 TERRA VIVA=V:lch5553 M:TerraViva.br@SD
 CANAL GOV=C:Canal GOV HD V:lch86
@@ -624,7 +621,8 @@ def main(saida):
     # afiliadas: a grade da rede completa os horarios que a emissora nao informa
     rede = {"h-tv-beltrao-pr": "TVBRASIL", "h-tv-horizonte-mg": "CULTURA", "h-record-manaus-am": "h-record-sp",
             "h-tv-vila-real-mt": "h-record-sp", "h-band-mais-sp": "h-band-sp",
-            "6317ba014d4d040007227f72": "JPNEWS"}
+            "6317ba014d4d040007227f72": "JPNEWS",
+            "h-imperial-tv-ma": "REDETVSP", "h-tv-guara-caxias-ma": "REDETVSP", "h-o-dia-tv-pi": "REDETVSP", "h-sgc-tv-ro": "REDETVSP"}
     for cid, mae in rede.items():
         if cid not in canais or mae not in canais:
             continue
