@@ -6321,8 +6321,6 @@ https://jmp2.uk/plu-62568a94ed1f380007b0211f.m3u8
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/clan_int_main_1080.m3u8
 #EXTINF:-1 tvg-id="h-tvg-infantil-espanha" tvg-name="TVG Infantil - Espanha" tvg-logo="https://i.imgur.com/brsE5Ow.png" group-title="INFANTIL",TVG Infantil - Espanha
 https://crtvg-infantil-schlive.flumotion.cloud/crtvglive/smil:channel5PRG.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="h-13-kids-chile" tvg-name="13 Kids - Chile" tvg-logo="https://i.imgur.com/8WJUbSD.png" group-title="INFANTIL",13 Kids - Chile
-https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8
 #EXTINF:-1 tvg-id="6450209d939a5900084dba1d" tvg-logo="https://images.pluto.tv/channels/6450209d939a5900084dba1d/colorLogoPNG.png" group-title="INFANTIL",iCarly TV - EUA
 https://jmp2.uk/plu-6450209d939a5900084dba1d.m3u8
 #EXTINF:-1 tvg-id="5ca6748a37b88b269472dad9" tvg-logo="https://images.pluto.tv/channels/5ca6748a37b88b269472dad9/colorLogoPNG.png" group-title="INFANTIL",Nick Jr. - EUA
@@ -8625,6 +8623,8 @@ https://cls.alcarria.tv/live/alcarriatv-livestream.m3u8
 https://vs20.live.opencaster.com/canalpulpotv_bdeee6e2/index.m3u8
 #EXTINF:-1 tvg-id="h-telemax-argentina" tvg-name="Telemax - Argentina" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Telemax_Argentina_%282018%29.png/960px-Telemax_Argentina_%282018%29.png" group-title="VARIEDADES",Telemax - Argentina
 https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
+#EXTINF:-1 tvg-id="h-13-go-chile" tvg-name="13 Go - Chile" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/13-go.png" group-title="VARIEDADES",13 Go - Chile
+https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8
 #EXTINF:-1 tvg-id="h-13-realities-chile" tvg-name="13 Realities - Chile" tvg-logo="https://i.imgur.com/m0SuwMU.png" group-title="VARIEDADES",13 Realities - Chile
 https://origin.dpsgo.com/ssai/event/g7_JOM0ORki9SR5RKHe-Kw/master.m3u8
 #EXTINF:-1 tvg-id="h-wapp-chile" tvg-name="Wapp - Chile" tvg-logo="https://i.imgur.com/Bv1yJ1d.png" group-title="VARIEDADES",Wapp - Chile
