@@ -17,6 +17,7 @@ FONTES = {
     "I": G + "BuddyChewChew/lg-playlist-generator/main/LG_Channels_EPG_output/LG_Channels_IN.xml",
     "J": G + "BuddyChewChew/lg-playlist-generator/main/LG_Channels_EPG_output/LG_Channels_JP.xml",
     "S": G + "BuddyChewChew/lg-playlist-generator/main/LG_Channels_EPG_output/LG_Channels_SG.xml",
+    "A": G + "matthuisman/i.mjh.nz/master/au/Sydney/epg.xml.gz",
 }
 # Fontes extras, usadas so para quem ficou sem grade: casa pelo nome do canal dentro do mesmo pais.
 MJ = G + "matthuisman/i.mjh.nz/master/"
@@ -32,7 +33,11 @@ TAI - - TH1|FIL - - PH1 PH2|VIE - - VN1|PAQ - - PK1|NIG - - NG1|RSA - - ZA1|MLT 
 CRC - - CR1|DOM - - DO1|EQU - - EC1|URU - - UY1|PAN - - PA1|HON - - HN1|SLV - - SV1|PAR - - PY1|VEN - - VE1|BOL - - BO1|HKG - - HK1|TWN - - TW1|CHN - - CN1
 BRA - - BR1 BR2"""
 # nome na lista = fonte:codigo da fonte (o primeiro com programacao vale)
+# canais de um programa so (24 horas) que ficam em outros grupos
+VOD = re.compile(r"(Alienígenas do Passado|A Beleza Secreta dos Animais|60 Dias Infiltrados na Prisão|Aeroporto: .*|Operação Fronteira.*|Febre do Ouro|Teletubbies|Cocoricó)$")
 MAPA = """
+Nine - Austrália=A:mjh-channel-9-nsw
+ABC Me - Austrália=A:mjh-abc-me
 Arirang - Coreia do Sul=J:arirang_arirng_JP
 YTN - Coreia do Sul=J:ytn_amg01614c1_jp
 Yonhap News TV - Coreia do Sul=K:kr_yhnew_live_260904
@@ -581,7 +586,7 @@ def main(saida):
         if cid in canais:
             continue
         bonito = nome_bonito(nome)
-        if grupo in ("DESENHOS 24H", "SÉRIES", "ANIME & TOKUSATSU"):
+        if grupo in ("DESENHOS 24H", "SÉRIES", "ANIME & TOKUSATSU") or VOD.match(nome):
             titulo = bonito + " - 24 Horas"
         elif grupo == "ADULTO":
             titulo = "Programação Adulta"

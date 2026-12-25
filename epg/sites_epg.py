@@ -314,7 +314,30 @@ def fixa(txt):
     return lambda _: {d: sorted(v, key=lambda x: x[0]) for d, v in r.items()}
 
 
+
+def soul(n):
+    """grade do dia no guia da Soul TV (www.soultv.com.br/guide), que traz varias emissoras"""
+    def f(hoje):
+        if datetime.now(BR).hour >= 21:
+            raise ValueError("perto da virada do dia")
+        if not SOUL:
+            for b in re.split(r'href="/channel/(?=\d+")', pega("https://www.soultv.com.br/guide"))[1:]:
+                g = re.findall(r'(?s)item-slider-schedule__name[^>]*>(.*?)</h4>.*?(\d\d):(\d\d):\d\d - (\d\d):(\d\d):(\d\d)', b)
+                if g:
+                    SOUL[int(re.match(r"\d+", b)[0])] = [[int(a) * 60 + int(c), (int(d) * 60 + int(e) + (s == "59")) % 1440, re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", t))).strip()] for t, a, c, d, e, s in g]
+        return {hoje.strftime("%Y-%m-%d"): SOUL[n]}
+    return f
+
+
+SOUL = {}
 SITES = {
+    "h-q-tal-channel": soul(110),
+    "h-rede-mais-familia": soul(288),
+    "h-tv-marchetti": soul(257),
+    "h-tv-nova-nordeste-pe": soul(231),
+    "h-adesso-tv-rs": soul(126),
+    "h-tv-mais-pet": soul(284),
+    "h-tv-grande-natal-rn": soul(61),
     "h-gazeta-sp": gazeta,
     "h-tv-brasil-central-go": tbc,
     "h-tv-beltrao-pr": beltrao,

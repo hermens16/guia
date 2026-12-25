@@ -60,3 +60,26 @@ Teleromagna - Itália|https://www.teleromagna.it/it/palinsesto/teleromagna/{Y}/{
 Shanson TV - Rússia|https://shanson.tv/schedule/|primeiro|Europe/Moscow
 S1 - Rússia|https://sitv.ru/efir/c1/|hoje|Asia/Yekaterinburg
 Galaxy TV - Nigéria|galaxy.txt|copia|Africa/Lagos
+UCV Televisión - Chile|https://ucvtv.cl/programacion/|auto|America/Santiago
+Radio Bianconera TV - Itália|https://www.radiobianconera.com/palinsesto|antes+auto|Europe/Rome
+Radio Piter Pan TV - Itália|https://www.piterpan.it/palinsesto/|auto|Europe/Rome
+Radio Punto Zero TV - Itália|https://www.radiopuntozero.it/palinsesto/|auto|Europe/Rome
+Radio KISS KISS TV - Itália|https://kisskiss.it/palinsesto|auto|Europe/Rome
+Radio Ibiza - Itália|https://radioibiza.it/palinsesto/|desde|Europe/Rome
+Radio 10 - Holanda|https://www.radio10.nl/programmering|hoje|Europe/Amsterdam
+Cafe TV 24 - Itália|https://www.cafetv24.it/palinsesto/|auto|Europe/Rome
+Azzurra TV Vco - Itália|https://www.vcoazzurratv.it/schedule.php|auto|Europe/Rome
+Bella e Monella TV - Itália|https://www.belllaemonella.it/palinsesto-2/|auto|Europe/Rome
+Cremona 1 - Itália|https://www.cremona1.it/guida-tv|auto|Europe/Rome
+Tele Friuli - Itália|https://www.telefriuli.it/palinsesto/|auto|Europe/Rome
+Rete 7 TV - Itália|https://www.rete7.cloud/guida-tv/|auto|Europe/Rome
+Studio 100 - Itália|https://www.studio100.it/palinsesto/|auto|Europe/Rome
+Tele Cupole - Itália|https://www.telecupole.com/programmi-tv-telecupole-piemonte-lombardia-liguria/|auto|Europe/Rome
+Telecolor - Itália|https://www.telecolor.net/guida-tv/|auto|Europe/Rome
+Tv Luna Napoli - Itália|https://tvmtv.it/palinsesto-2/|auto|Europe/Rome
+Reggio TV - Itália|https://www.reggiotv.it/programmi|auto|Europe/Rome
+TGS Telegiornale di Sicilia - Itália|https://tgs.gds.it/guida-tv/|primeiro|Europe/Rome
+Vera TV - Itália|https://www.veratv.it/palinsesto?secondmenu=schedule|semana:0|Europe/Rome
+Videonovara - Itália|https://www.videonovara.it|semana:0|Europe/Rome
+NTI Canale 271 - Itália|https://www.ntimedia.it/palinsesto|datas|Europe/Rome
+Sangeorz TV - Romênia|https://sangeorztv.ro/program-sangeorz-tv/|auto|Europe/Bucharest
