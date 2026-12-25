@@ -1,6 +1,6 @@
 # Gera o guia (EPG) da lista canais.m3u8 juntando fontes gratuitas.
 # Publicado todo dia pela tarefa .github/workflows/epg.yml no ramo "epg".
-import gzip, html, io, lzma, re, sys, unicodedata, urllib.request
+import gzip, html, io, json, lzma, os, re, sys, unicodedata, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
@@ -599,6 +599,53 @@ def main(saida):
         aviso += 1
         if grupo not in ("ADULTO", "CÂMERAS AO VIVO", "RÁDIO") and (PAIS.search(nome) or grupo not in ("SÉRIES", "DESENHOS 24H", "ANIME & TOKUSATSU")):
             semgrade[cid] = nome
+
+    # grades publicadas no site da propria emissora (sites_epg.py): substituem o aviso fixo
+    try:
+        import sites_epg
+        try:
+            antigas = json.loads(urllib.request.urlopen(G + "hermens16/guia/epg/grades.json", timeout=30).read())
+        except Exception:
+            antigas = {}
+        lidas, novas, avisos = sites_epg.ler(antigas, AGORA)
+        json.dump(novas, open(os.path.join(os.path.dirname(saida) or ".", "grades.json"), "w", encoding="utf-8"), ensure_ascii=False)
+        print("\n".join("site " + x for x in avisos))
+        for cid, g in lidas.items():
+            if cid in canais and any(z > AGORA for z, _ in g.values()) and (cid in semgrade or len({c[0][1] for _, c in canais[cid][1].values()}) < 2):
+                nome = canais[cid][0]
+                canais[cid] = (nome, {a: (z, [("title", t)]) for a, (z, t) in g.items()})
+                semgrade.pop(cid, None)
+                real, aviso = real + 1, aviso - 1
+                print("site", cid, len(g), "programas")
+    except Exception as e:
+        lidas = {}
+        print("sites_epg FALHOU:", type(e).__name__, e)
+
+    # afiliadas: a grade da rede completa os horarios que a emissora nao informa
+    rede = {"h-tv-beltrao-pr": "TVBRASIL", "h-tv-horizonte-mg": "CULTURA", "h-record-manaus-am": "h-record-sp",
+            "h-tv-vila-real-mt": "h-record-sp", "h-band-mais-sp": "h-band-sp"}
+    for cid, mae in rede.items():
+        if cid not in canais or mae not in canais:
+            continue
+        nome, g = canais[cid]
+        if cid in semgrade:
+            semgrade.pop(cid)
+            g, real, aviso = {}, real + 1, aviso - 1
+        for a, (z, campos) in canais[mae][1].items():
+            if all(v[0] <= a or i >= z for i, v in g.items()):
+                g[a] = (z, campos)
+        canais[cid] = (nome, g)
+    # buracos no meio da grade dos sites: mostra o nome do canal em vez de nada
+    for cid in lidas:
+        if cid in canais and cid not in semgrade:
+            nome, g = canais[cid]
+            ordem = sorted(g)
+            for a, b in zip(ordem, ordem[1:]):
+                i = g[a][0]
+                while i < b:
+                    f = min(b, i + timedelta(hours=6))
+                    g[i] = (f, [("title", "Programação " + nome_bonito(nome))])
+                    i = f
 
     # segunda chance: fontes extras por nome e pais
     faltam = {}
