@@ -1,5 +1,5 @@
 # Revisao, segunda parte. Uso: revisao2.py fontes|quadros|figuras pasta
-import asyncio, collections, hashlib, io, json, os, re, subprocess, sys, time, urllib.parse, urllib.request
+import asyncio, collections, hashlib, io, json, os, re, subprocess, sys, time, unicodedata, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 AQUI = os.path.dirname(os.path.abspath(__file__))
 modo, pasta = sys.argv[1], sys.argv[2]
@@ -105,7 +105,7 @@ elif modo == "quadros":
 else:
     # copia as logos escolhidas e as da Wikimedia (que limita acessos) para o ramo "logos"
     from PIL import Image
-    pares = {re.sub(r"\W+", "-", n.lower()).strip("-") + ".png": u for n, u in REV["figuras"].items()}
+    pares = {re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFD", n.lower()).encode("ascii", "ignore").decode()).strip("-") + ".png": u for n, u in REV["figuras"].items()}
     for l in T:
         m = re.search(r'tvg-logo="(https?://upload\.wikimedia\.org/[^"]+)"', l)
         if m:
@@ -117,7 +117,7 @@ else:
             continue
         for t in range(4):
             try:
-                r = urllib.request.Request(urllib.parse.quote(u, safe=":/?&=%#+,;@!~*'()[]$"), headers={"User-Agent": "guia-epg-logos/1.0 (https://github.com/hermens16/guia)" if "wikimedia" in u else UA})
+                r = urllib.request.Request(u if u.startswith("data:") else urllib.parse.quote(u, safe=":/?&=%#+,;@!~*'()[]$"), headers={"User-Agent": "guia-epg-logos/1.0 (https://github.com/hermens16/guia)" if "wikimedia" in u else UA})
                 b = urllib.request.urlopen(r, timeout=30).read(9000000)
                 if b[:400].lstrip().startswith((b"<svg", b"<?xml")):
                     import cairosvg
