@@ -184,8 +184,11 @@ def sites():
                 g = fixa(open(AQUI + "/" + url, encoding="utf-8").read())(None)
             else:
                 dow = DIAS[hoje.weekday()]
-                g = grade_modo(linhas(pega(url.format(Y=hoje.year, m="%02d" % hoje.month, d="%02d" % hoje.day, y="%02d" % (hoje.year % 100), dia=dow, dow=dow[:3]))[1]),
-                               modo.replace(",", "|"), hoje.weekday())
+                L = linhas(pega(url.format(Y=hoje.year, m="%02d" % hoje.month, d="%02d" % hoje.day, y="%02d" % (hoje.year % 100), dia=dow, dow=dow[:3]))[1])
+                g = grade_modo(L, modo.replace(",", "|"), hoje.weekday())
+                # paginas com muita coisa depois da grade: tenta so o comeco
+                for corte in (16000, 9000, 5000):
+                    g = g or grade_modo("\n".join(L)[:corte].split("\n"), modo.replace(",", "|"), hoje.weekday())
         except Exception as e:
             return nome, [], "%s %s" % (type(e).__name__, str(e)[:60])
         P = []
