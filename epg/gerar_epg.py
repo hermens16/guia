@@ -653,7 +653,7 @@ def main(saida):
         mundo = json.loads(gzip.decompress(urllib.request.urlopen(G + "hermens16/guia/mundo/grade.json.gz", timeout=60).read()))
         n = 0
         for cid, g in mundo.items():
-            if cid in semgrade:
+            if cid in semgrade and not re.match(r"(France 24 (English|Arabic)|Telesur English|Canale 10) - ", semgrade[cid]):  # as fontes trazem a grade de outro canal
                 nome = canais[cid][0] if cid in canais else semgrade[cid]
                 h = {datetime.fromtimestamp(a, timezone.utc): (datetime.fromtimestamp(z, timezone.utc), [("title", sites_epg.bonito(t))] + ([("sub-title", e)] if e else [])) for a, z, t, e in g}
                 if any(z > AGORA for z, _ in h.values()):
