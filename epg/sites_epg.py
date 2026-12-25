@@ -1,13 +1,13 @@
 # Grades lidas direto dos sites oficiais das emissoras (usado por gerar_epg.py).
 # Cada site tem seu leitor; se um falhar, vale a ultima grade guardada em grades.json (por dia da semana).
-import html, json, re, unicodedata, urllib.request
+import html, json, os, re, unicodedata, urllib.request
 from datetime import datetime, timedelta, timezone
 
 BR = timezone(timedelta(hours=-3))
 DIAS = ["segunda", "terca", "quarta", "quinta", "sexta", "sabado", "domingo"]
 HORA = re.compile(r"^(\d{1,2})\s?[:hH]\s?(\d{2})?\s?h?$")
 AGORA = re.compile(r"^(agora )?no ar( agora)?$", re.I)
-FAIXA = re.compile(r"^(\d{1,2})[:hH](\d{2})?\s*(?:-|–|às|as)\s*(\d{1,2})[:hH](\d{2})?$")
+FAIXA = re.compile(r"^(\d{1,2})[:hH](\d{2})?\s*(?:-|–|às|as|)\s*(\d{1,2})[:hH](\d{2})?$")
 
 
 def pega(url):
@@ -224,6 +224,76 @@ def astral(_):
     return {d: sorted(v, key=lambda x: x[0]) for d, v in r.items()}
 
 
+def boqueirao(_):
+    return semana(linhas(pega("https://tvboqueirao.com.br/programacao")), 0, r"^Apresentador$")
+
+
+def racer(_):
+    """O site guarda a semana toda em JSON dentro da pagina."""
+    h, r = pega("https://racerbrasil.com/programacao").replace('\\"', '"'), {}
+    for d, a, z, t, e in re.findall(r'"date":"([\d-]{10})","start":"(\d\d:\d\d)","end":"(\d\d:\d\d)","series":"([^"]*)","event":"([^"]*)"', h):
+        x = [minutos(a), minutos(z), t.strip() + (" - " + e.strip() if e.strip() else "")]
+        if x not in r.setdefault(d, []):
+            r[d].append(x)
+    return r
+
+
+def impacto(_):
+    j = json.loads(pega("https://redeimpactogospel.com/programacao/hoje.json"))
+    m = lambda s: (datetime.fromtimestamp(s, BR).hour * 60 + datetime.fromtimestamp(s, BR).minute)
+    return {j["data"]: [[m(i["ini"]), m(i["fim"]), i["titulo"]] for i in j["itens"]]}
+
+
+def xtreme(_):
+    r, d = {}, None
+    L = linhas(pega("https://xtremetv.com.br/programacao"))
+    cortes = [(i, dia(m[1])) for i, l in enumerate(L) for m in [re.search(r"Programação de (\S+)$", l)] if m and dia(m[1]) is not None]
+    for (i, d), (j, _x) in zip(cortes, cortes[1:] + [(len(L), None)]):
+        r[d] = [[a, z, t] for a, z, t, _y in horarios(L[i:j])]
+    return r
+
+
+def vrt(_):
+    L, r, d = linhas(pega("https://vrtchannel.tv.br/")), {}, None
+    for i, l in enumerate(L):
+        d = dia(l) if dia(l) is not None else d
+        m = re.match(r"^Hr: (\d\d:\d\d) - (\d\d:\d\d)$", l)
+        if m and d is not None and i:
+            a, z = minutos(m[1]), minutos(m[2])
+            r.setdefault(d, []).append([a, z if z > a else None, L[i - 1].replace("DoBala", "Do Bala")])
+    return r
+
+
+def conectv(_):
+    t = " ".join(linhas(pega("https://conectv.tv/pg/programacao.html")))
+    t = t[t.index("Horário"):] if "Horário" in t else t
+    p = re.split(r"\b(DOMINGO|SEGUNDA-FEIRA|TERÇA-FEIRA|QUARTA-FEIRA|QUINTA-FEIRA|SEXTA-FEIRA|SÁBADO)\b", t.split("Obs:")[0])
+    r = {}
+    for d, x in zip(p[1::2], p[2::2]):
+        for a, b, n in re.findall(r"(\d{1,2})[hH](\d{0,2}) ?Br ?/ ?[\d,hH]+ ?(?:Pt)? ?- ?(.*?)(?= \d{1,2}[hH]\d{0,2} ?Br|$)", x):
+            r.setdefault(dia(d), []).append([int(a) * 60 + int(b or 0), None, n.strip()])
+    return r
+
+
+def catve(_):
+    """catve.com recusa robos: grade copiada pelo navegador para epg/catve.txt."""
+    with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "catve.txt"), encoding="utf-8") as f:
+        return fixa(f.read())(_)
+
+
+def bonito(t):
+    """TITULO EM MAIUSCULAS vira Titulo com iniciais maiusculas."""
+    t = re.sub(r"\s+", " ", re.sub(r"-?\d{3,4}×\d{3,4}$", "", t).replace("CARLOS-MAGNO", "CARLOS MAGNO")).strip()
+    if re.search(r"[a-zà-ÿ]{2}", t) or len(re.findall(r"[^\W\d_]", t)) < 5:
+        return t
+    x = " ".join(w if w in SIGLAS or re.search(r"\d", w) else w[:1] + w[1:].lower() if w[:1].isalpha() else w[:2] + w[2:].lower() for w in t.split(" "))
+    x = re.sub(r"(?<=[^:.!?–-] )(Da|De|Do|Das|Dos|E|Em|No|Na|Nos|Nas|Com|Para|Pra|Por|Pelo|Pela|Ao|A|O|Que)(?= )", lambda m: m[1].lower(), x)
+    return re.sub(r"(?<=\w-)([a-zà-ÿ])(?=\w{3})", lambda m: m[1].upper(), x)
+
+
+SIGLAS = {"TV", "TVA", "VRT", "RJ", "SP", "FM", "ISN", "ISTV", "CBTV", "PJ", "PI", "SBT", "CNN", "PH", "3A", "BWF", "MASH", "G", "X", "II", "IV", "III", "WW", "RB", "SAT", "USP", "ACIT", "JP", "AD", "VT", "DVD", "UFC", "MMA", "NBA", "RSN", "AG", "CJ", "BR", "EUA"}
+
+
 def simples(url, primeiro, a=None, z=None):
     return lambda _: semana(linhas(pega(url)), primeiro, a, z)
 
@@ -267,7 +337,93 @@ SITES = {
     "h-tv-j-sid-ba": jsid,
     "h-astral-tv-sp": astral,
     "h-bandnews-fm-sp": bandnews,
+    "h-tv-boqueirao-ce": boqueirao,
+    "65a6818c7bdc8d0008457b21": racer,
+    "h-rede-impacto-gospel-tv": impacto,
+    "h-xtreme-tv": xtreme,
+    "h-vrt-channel-sp": vrt,
+    "h-conectv-brasil-sp": conectv,
+    "h-tv-marajoara-pa": simples("https://tvmarajoara.com.br/programacao/", 0, r"^Domingo$"),
+    "h-tv-mega-brejo": simples("https://megabrejo.com.br/programacao", 6, r"quem está no comando"),
+    "h-vv8-tv-sp": simples("https://vv8.tv.br/programacao", 6, r"^Sáb$"),
+    "h-tv-ondas-play-rj": simples("https://tvondasplay.com.br/timetable", 6, r"^Apresentador$"),
     # transcritas dos sites em 25/12/2026
+    "h-catve-pr": catve,
+    "h-tv-aldeia-rj": fixa("0123456 06:00-23:00 Rádio 87,9 FM - Itaocara"),
+    "h-cbtv-play": fixa("""
+0123456 00:00 Madruga Films
+0123456 11:00 Jornal do Boris
+0123456 15:30 Ô Filmim Bom!
+0123456 16:30 É Show!
+0123456 17:30 CBTV Kids
+0123456 17:57 Ave Maria
+0123456 18:00 Conectividade
+0123456 20:00 Área de Box
+0123456 23:00 Provocando com Ernesto"""),
+    "h-istv": fixa("""
+0123456 00:00 Madrugada Cinéfilos
+0123456 06:00 Hora Animada
+01234 07:00 ISN News
+5 08:00 A Super Máquina
+6 08:00 Thunderbirds
+0 08:30 Alf
+1 08:30 A Noviça Voadora
+2 08:30 O Besouro Verde
+3 08:30 Zorro
+4 08:30 MASH
+024 09:00 MacGyver
+36 09:00 O Incrível Hulk
+15 09:00 Viagem ao Fundo do Mar
+0 10:00 Esquadrão Classe A
+15 10:00 Daniel Boone
+2 10:00 O Homem de 6 Milhões de Dólares
+3 10:00 Thunderbirds
+4 10:00 Magnum PI
+6 10:00 Miami Vice
+01234 11:00 Batman
+5 11:00 O Homem que Veio do Céu
+6 11:00 Missão Impossível
+01234 11:30 Super Vicky
+01234 12:00 ISN na Comunidade
+5 12:00 Lois e Clark
+6 12:00 Casal 20
+01234 13:00 Só no Forró
+5 13:00 Mulher Maravilha
+6 13:00 Perdidos no Espaço
+01234 14:00 Cine Família
+5 14:00 O Besouro Verde
+6 14:00 Zorro
+5 14:30 MASH
+6 14:30 Super Boy
+56 15:00 Cine ISTV Play
+024 16:00 MacGyver
+1 16:00 Viagem ao Fundo do Mar
+3 16:00 O Incrível Hulk
+01234 17:00 Hora Animada
+0 18:00 Esquadrão Classe A
+1 18:00 Daniel Boone
+2 18:00 O Homem de 6 Milhões de Dólares
+3 18:00 Thunderbirds
+4 18:00 Magnum PI
+5 18:00 A Noviça Voadora
+6 18:00 Domingo com Cris Lopes
+5 18:30 Alf
+5 19:00 Chips
+6 19:30 Jeannie É um Gênio
+01234 20:00 Batman
+5 20:00 Magnum PI
+6 20:00 O Homem de 6 Milhões de Dólares
+0 20:30 A Feiticeira
+1 20:30 Os Monstros
+2 20:30 Cybercop
+3 20:30 Agente 86
+4 20:30 Ultraman
+0123456 21:00 Cine ISTV Play
+0 23:00 Miami Vice
+15 23:00 Ilha da Fantasia
+2 23:00 A Super Máquina
+36 23:00 Kolchak
+4 23:00 Twin Peaks"""),
     "h-cnn-brasil-money": fixa("""
 01234 06:55 Agro Money
 01234 07:00 CNN Morning Call
@@ -416,7 +572,7 @@ SITES = {
 # duracao maxima quando o site nao diz a hora do fim (minutos)
 TETO = {"h-tv-horizonte-mg": 120, "h-cnn-brasil-money": 120, "h-tv-pantanal-ms": 1440, "h-cancao-nova-89-1-fm-sp": 60, "h-astral-tv-sp": 60, "h-cultura-do-para-pa": 60}
 # grades que mudam toda semana: se o site cair, nao repetir a da semana passada
-SO_DATA = {"h-canal-goat", "h-xsports", "h-tv-brasil-central-go", "h-tv-terceiro-anjo"}
+SO_DATA = {"h-canal-goat", "h-xsports", "h-tv-brasil-central-go", "h-tv-terceiro-anjo", "65a6818c7bdc8d0008457b21", "h-rede-impacto-gospel-tv"}
 # trechos que sao so repetidora: ficam vazios aqui e o gerar_epg.py completa com a rede
 REDE = re.compile(r"^(Programação Nacional|Retransmissão da TV Cultura|Repete a Programação)$", re.I)
 
@@ -463,6 +619,6 @@ def ler(antigas, agora=None):
                 z = prox
             t = re.sub(r"\bPGM\b", "Programa", re.sub(r"\s*[-–]\s*(in[ée]dito|ao vivo)$", "", t, flags=re.I))
             if z > a and a not in r and not REDE.match(t):
-                r[a] = (z, t)
+                r[a] = (z, bonito(t))
         saida[cid] = r
     return saida, novas, avisos

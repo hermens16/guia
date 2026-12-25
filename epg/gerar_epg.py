@@ -623,7 +623,8 @@ def main(saida):
 
     # afiliadas: a grade da rede completa os horarios que a emissora nao informa
     rede = {"h-tv-beltrao-pr": "TVBRASIL", "h-tv-horizonte-mg": "CULTURA", "h-record-manaus-am": "h-record-sp",
-            "h-tv-vila-real-mt": "h-record-sp", "h-band-mais-sp": "h-band-sp"}
+            "h-tv-vila-real-mt": "h-record-sp", "h-band-mais-sp": "h-band-sp",
+            "6317ba014d4d040007227f72": "JPNEWS"}
     for cid, mae in rede.items():
         if cid not in canais or mae not in canais:
             continue
