@@ -41,6 +41,7 @@ BRA - - BR1 BR2"""
 # canais de um programa so (24 horas) que ficam em outros grupos
 VOD = re.compile(r"(Alienígenas do Passado|A Beleza Secreta dos Animais|60 Dias Infiltrados na Prisão|Aeroporto: .*|Operação Fronteira.*|Febre do Ouro|Teletubbies|Cocoricó)$")
 MAPA = """
+Sesc TV=M:SESCTV.br@SD
 Tennis TV=G:tennistv_ttvc_GB
 Rally TV - EUA=G:FREQ1281-GB
 WildEarth=U:wildearthus_wildearthus_US X:99991628
