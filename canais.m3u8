@@ -15,8 +15,6 @@
 -
 #EXTINF:-1 tvg-id="TVBRASIL" tvg-name="TV Brasil 2" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/9b898a1805b2.png" group-title="TV ABERTA",TV Brasil 2
 https://tvbrasil-stream.ebc.com.br/index.m3u8
-#EXTINF:-1 tvg-id="h-tv-brasil-internacional" tvg-name="TV Brasil Internacional" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/tv-brasil-internacional.png" group-title="TV ABERTA",TV Brasil Internacional
-https://tvbrasilinternacional-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="GLOBOPLAYNOVELAS" tvg-name="Globoplay Novelas" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/05e7013f5c55.png" group-title="TV ABERTA",Globoplay Novelas
 -
 #EXTINF:-1 tvg-id="MULTISHOW" tvg-name="Multishow" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/ac95f41f9ea6.png" group-title="TV ABERTA",Multishow
@@ -51,6 +49,10 @@ https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 https://rtmp.irdeb.ba.gov.br/stream/hls/tvehd.m3u8
 #EXTINF:-1 tvg-id="h-amazon-sat-am" tvg-logo="https://i.imgur.com/7rjCS5i.png" group-title="TV ABERTA",Amazon Sat - AM
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
+#EXTINF:-1 tvg-id="h-rede-cnt" tvg-name="Rede CNT" tvg-logo="https://i.imgur.com/jcasAmw.png" group-title="TV ABERTA",Rede CNT
+http://186.219.52.187/cnt/index.m3u8
+#EXTINF:-1 tvg-id="h-tv-brasil-internacional" tvg-name="TV Brasil Internacional" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/tv-brasil-internacional.png" group-title="TV ABERTA",TV Brasil Internacional
+https://tvbrasilinternacional-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="h-ngt" tvg-logo="https://i.imgur.com/u6DuMQk.png" group-title="TV ABERTA",NGT
 https://isaocorp.cloudecast.com/ngt/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="h-com-brasil" tvg-name="Com Brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/5232a4928928.png" group-title="TV ABERTA",Com Brasil
@@ -6959,6 +6961,8 @@ https://video09.logicahost.com.br/tvnoticiasagricolas/tvnoticiasagricolas/playli
 https://stream.canalsolofertil.com.br/live/canalsolofertil/index.m3u8
 #EXTINF:-1 tvg-id="h-tv-camara" tvg-logo="https://i.imgur.com/Sdou1Ab.png" group-title="NOTÍCIAS",TV Câmara
 https://stream3.camara.gov.br/tv1/manifest.m3u8
+#EXTINF:-1 tvg-id="h-tv-senado" tvg-name="TV Senado" tvg-logo="https://i.imgur.com/duy6waL.png" group-title="NOTÍCIAS",TV Senado
+http://170.83.16.50/TV_SENADO/index.m3u8
 #EXTINF:-1 tvg-id="h-tv-justica" tvg-name="TV Justiça" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/tv-justica.png" group-title="NOTÍCIAS",TV Justiça
 https://live.lixe.net/hls/g5/TV%20Justica%20TV/index.m3u8
 #EXTINF:-1 tvg-id="h-canal-gov" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/d68eb09b2a72.png" group-title="NOTÍCIAS",Canal Gov
