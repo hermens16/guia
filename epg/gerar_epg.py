@@ -6,7 +6,7 @@ from datetime import datetime, timedelta, timezone
 
 G = "https://raw.githubusercontent.com/"
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import titulos
+import titulos  # limpeza dos titulos
 
 FONTES = {
     "R": G + "rootcoder/epgtv/main/guide.xml.gz",
