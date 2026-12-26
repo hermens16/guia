@@ -1,0 +1,310 @@
+[
+[
+"lote0",
+[
+"https://5ffab78b24f94.streamlock.net/saojudastadeubr/saojudastadeubr/playlist.m3u8 ok ",
+"https://stmv1.srvif.com/avemaria/avemaria/playlist.m3u8 ok ",
+"https://cdn.live.br1.jmvstream.com/w/LVW-8504/LVW8504_ZRmDvTbrLK/playlist.m3u8 ok ",
+"https://uni8rtmp.tulix.tv/cfntv/cfntv/playlist.m3u8 ok ",
+"https://cdn3.wowza.com/1/Y09GU2RCUG9EbVRr/WlpHUVVx/hls/live/playlist.m3u8 ok "
+],
+[
+[
+"https://5ffab78b24f94.streamlock.net/saojudastadeubr/saojudastadeubr/playlist.m3u8",
+"ok"
+],
+[
+"https://cdn.live.br1.jmvstream.com/w/LVW-8504/LVW8504_ZRmDvTbrLK/chunklist.m3u8",
+"ok"
+],
+[
+"https://cdn.live.br1.jmvstream.com/w/LVW-8504/LVW8504_ZRmDvTbrLK/playlist.m3u8",
+"ok"
+],
+[
+"https://cdn3.wowza.com/1/Y09GU2RCUG9EbVRr/WlpHUVVx/hls/live/playlist.m3u8",
+"ok"
+],
+[
+"https://cdn3.wowza.com/1/Y09GU2RCUG9EbVRr/WlpHUVVx/hls/sv746tpf/180/chunklist.m3u8",
+"ok"
+],
+[
+"https://cdn3.wowza.com/1/Y09GU2RCUG9EbVRr/WlpHUVVx/hls/sv746tpf/720/chunklist.m3u8",
+"ok"
+],
+[
+"https://stmv1.srvif.com/avemaria/avemaria/playlist.m3u8",
+"ok"
+],
+[
+"https://uni8rtmp.tulix.tv/cfntv/cfntv/chunklist_w759139198.m3u8",
+"ok"
+]
+]
+],
+[
+"lote5",
+[
+"https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/live/playlist.m3u8 ok ",
+"https://cdn3.wowza.com/1/ZVBYYXFLLzE0c3NC/Qk1FMURC/hls/live/playlist.m3u8 ok ",
+"https://cdn3.wowza.com/1/QmVNUVhTNTZSS3Uz/YWQ0aHpi/hls/live/playlist.m3u8 ok ",
+"https://bild-und-ton.stream/sophiatv-en/smil:sophia-tv-en.smil/playlist.m3u8 ok ",
+"https://bild-und-ton.stream/sophiatv-es/smil:sophia-tv-es.smil/playlist.m3u8 ok "
+],
+[
+[
+"https://bild-und-ton.stream/sophiatv-en/smil:sophia-tv-en.smil/chunklist_w2032407331_b105000_slen.m3u8",
+"ok"
+],
+[
+"https://bild-und-ton.stream/sophiatv-en/smil:sophia-tv-en.smil/chunklist_w2032407331_b2000000_slen.m3u8",
+"ok"
+],
+[
+"https://bild-und-ton.stream/sophiatv-en/smil:sophia-tv-en.smil/playlist.m3u8",
+"ok"
+],
+[
+"https://bild-und-ton.stream/sophiatv-es/smil:sophia-tv-es.smil/chunklist_w131935755_b105000_sles.m3u8",
+"ok"
+],
+[
+"https://bild-und-ton.stream/sophiatv-es/smil:sophia-tv-es.smil/chunklist_w131935755_b2000000_sles.m3u8",
+"ok"
+],
+[
+"https://bild-und-ton.stream/sophiatv-es/smil:sophia-tv-es.smil/playlist.m3u8",
+"ok"
+],
+[
+"https://cdn3.wowza.com/1/QmVNUVhTNTZSS3Uz/YWQ0aHpi/hls/live/playlist.m3u8",
+"ok"
+],
+[
+"https://cdn3.wowza.com/1/SmVrQmZCUXZhVDgz/b3J3MFJv/hls/live/playlist.m3u8",
+"ok"
+]
+]
+],
+[
+"lote10",
+[
+"https://bild-und-ton.stream/sophiatv-fr/smil:sophia-tv-fr.smil/playlist.m3u8 ok ",
+"https://bild-und-ton.stream/sophiatv-it/smil:sophia-tv-it.smil/playlist.m3u8 ok ",
+"https://cdn.pishow.tv/ott/live/1265/master.m3u8 ok ",
+"https://d28xtgmk9tfk6b.cloudfront.net/master.m3u8 ok ",
+"https://n-2-2.eu.cdn-redge.media/livehls/oeu/mt/live/vatican_media_europa/live.livx/playlist.m3u8 ok "
+],
+[
+[
+"https://bild-und-ton.stream/sophiatv-fr/smil:sophia-tv-fr.smil/chunklist_w1734031019_b105000_slfr.m3u8",
+"ok"
+],
+[
+"https://bild-und-ton.stream/sophiatv-fr/smil:sophia-tv-fr.smil/chunklist_w1734031019_b2000000_slfr.m3u8",
+"ok"
+],
+[
+"https://bild-und-ton.stream/sophiatv-fr/smil:sophia-tv-fr.smil/chunklist_w1734031019_b350000_slfr.m3u8",
+"ok"
+],
+[
+"https://bild-und-ton.stream/sophiatv-fr/smil:sophia-tv-fr.smil/playlist.m3u8",
+"ok"
+],
+[
+"https://bild-und-ton.stream/sophiatv-it/smil:sophia-tv-it.smil/chunklist_w2083104927_b105000_slit.m3u8",
+"ok"
+],
+[
+"https://bild-und-ton.stream/sophiatv-it/smil:sophia-tv-it.smil/chunklist_w2083104927_b2000000_slit.m3u8",
+"ok"
+],
+[
+"https://bild-und-ton.stream/sophiatv-it/smil:sophia-tv-it.smil/playlist.m3u8",
+"ok"
+],
+[
+"https://cdn.pishow.tv/ott/live/1265/1265_0.m3u8",
+"ok"
+]
+]
+],
+[
+"lote15",
+[
+"https://streamer.clickadia.ps/nz_upper_basilica/index.m3u8 ok ",
+"https://streamer.clickadia.ps/nz_grotto/index.m3u8 ok ",
+"https://streamer.clickadia.ps/nz_saint_joseph/index.m3u8 ok ",
+"https://streamer.clickadia.ps/nativity/index.m3u8 ok ",
+"https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Privado2/playlist.m3u8 ok "
+],
+[
+[
+"https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Privado2/chunklist_b1428000.m3u8",
+"ok"
+],
+[
+"https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Privado2/chunklist_b478000.m3u8",
+"ok"
+],
+[
+"https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Privado2/playlist.m3u8",
+"ok"
+],
+[
+"https://streamer.clickadia.ps/nativity/index.m3u8",
+"ok"
+],
+[
+"https://streamer.clickadia.ps/nativity/tracks-v1a1/mono.m3u8",
+"ok"
+],
+[
+"https://streamer.clickadia.ps/nz_grotto/index.m3u8",
+"ok"
+],
+[
+"https://streamer.clickadia.ps/nz_grotto/tracks-v1a1/mono.m3u8",
+"ok"
+],
+[
+"https://streamer.clickadia.ps/nz_grotto/tracks-v3a1/mono.m3u8",
+"ok"
+]
+]
+],
+[
+"lote20",
+[
+"https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Italiatre/playlist.m3u8 ok ",
+"https://kl6.tech5.pl:8105/hls/live.stream.m3u8 ok ",
+"https://kl6.tech5.pl:8075/hls/live.stream.m3u8 ok ",
+"https://streaming.airmax.pl/olesno_parafia/index.m3u8 ok ",
+"https://hoktastream4.webcamera.pl/okocam_cam_9f90fb/okocam_cam_9f90fb.stream/playlist.m3u8 ok "
+],
+[
+[
+"https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Italiatre/chunklist_b1428000.m3u8",
+"ok"
+],
+[
+"https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Italiatre/chunklist_b478000.m3u8",
+"ok"
+],
+[
+"https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:Italiatre/playlist.m3u8",
+"ok"
+],
+[
+"https://hoktastream4.webcamera.pl/okocam_cam_9f90fb/okocam_cam_9f90fb.stream/chunks.m3u8?nimblesessionid=58963480",
+"ok"
+],
+[
+"https://hoktastream4.webcamera.pl/okocam_cam_9f90fb/okocam_cam_9f90fb.stream/playlist.m3u8",
+"ok"
+],
+[
+"https://kl6.tech5.pl:8075/hls/live.stream.m3u8",
+"ok"
+],
+[
+"https://kl6.tech5.pl:8105/hls/live.stream.m3u8",
+"ok"
+],
+[
+"https://streaming.airmax.pl/olesno_parafia/index.m3u8",
+"ok"
+]
+]
+],
+[
+"lote25",
+[
+"https://streaming.airmax.pl/wrockatedrahd/index.m3u8 ok ",
+"https://dash2.antik.sk/live/ewtn_bonum/index.m3u8 ok ",
+"https://cnn.hostlagarto.com/televida/playlist.m3u8 ok ",
+"https://652930de05533.streamlock.net/live/ngrp:livestream_all/playlist.m3u8 ok ",
+"https://d1pz8zear993v8.cloudfront.net/hlsme/kathtv.m3u8 ok "
+],
+[
+[
+"https://652930de05533.streamlock.net/live/ngrp:livestream_all/160p/index.m3u8?s=9ad48cb4f21fe58bcff967c4",
+"ok"
+],
+[
+"https://652930de05533.streamlock.net/live/ngrp:livestream_all/480p/index.m3u8?s=9ad48cb4f21fe58bcff967c4",
+"ok"
+],
+[
+"https://652930de05533.streamlock.net/live/ngrp:livestream_all/720p/index.m3u8?s=9ad48cb4f21fe58bcff967c4",
+"ok"
+],
+[
+"https://652930de05533.streamlock.net/live/ngrp:livestream_all/playlist.m3u8",
+"ok"
+],
+[
+"https://cnn.hostlagarto.com/televida/playlist.m3u8",
+"ok"
+],
+[
+"https://cnn.hostlagarto.com/televida/tracks-v1a1/mono.m3u8",
+"ok"
+],
+[
+"https://d1pz8zear993v8.cloudfront.net/hlsme/kathtv.m3u8",
+"ok"
+],
+[
+"https://d1pz8zear993v8.cloudfront.net/hlsme/stream_0.m3u8",
+"ok"
+]
+]
+],
+[
+"lote30",
+[
+"https://g5nl63z8lpq6-hls-live.5centscdn.com/tvistream/a5586d8ea3b7b021120a05c60dc59876.sdp/playlist. ok ",
+"https://cdn3.wowza.com/1/WjduMm1tYnlwNXQx/M01NV3Uz/hls/live/playlist.m3u8 ok ",
+"https://cdn3.wowza.com/1/cVNxT0FpaGQrVzh4/SXUzMkJw/hls/live/playlist.m3u8 ok ",
+"https://streamingcws30.com/suyapa2/videosuyapa2/playlist.m3u8 ok ",
+"https://www.crtvg.es:1554/hls/quintana/index.m3u8 ok "
+],
+[
+[
+"https://cdn3.wowza.com/1/WjduMm1tYnlwNXQx/M01NV3Uz/hls/live/playlist.m3u8",
+"ok"
+],
+[
+"https://cdn3.wowza.com/1/WjduMm1tYnlwNXQx/M01NV3Uz/hls/xrf5kgxs/180/chunklist.m3u8",
+"ok"
+],
+[
+"https://cdn3.wowza.com/1/WjduMm1tYnlwNXQx/M01NV3Uz/hls/xrf5kgxs/288/chunklist.m3u8",
+"ok"
+],
+[
+"https://cdn3.wowza.com/1/cVNxT0FpaGQrVzh4/SXUzMkJw/hls/jl4vmnbv/180/chunklist.m3u8",
+"ok"
+],
+[
+"https://cdn3.wowza.com/1/cVNxT0FpaGQrVzh4/SXUzMkJw/hls/jl4vmnbv/360/chunklist.m3u8",
+"ok"
+],
+[
+"https://cdn3.wowza.com/1/cVNxT0FpaGQrVzh4/SXUzMkJw/hls/jl4vmnbv/720/chunklist.m3u8",
+"ok"
+],
+[
+"https://cdn3.wowza.com/1/cVNxT0FpaGQrVzh4/SXUzMkJw/hls/live/playlist.m3u8",
+"ok"
+],
+[
+"https://g5nl63z8lpq6-hls-live.5centscdn.com/tvistream/a5586d8ea3b7b021120a05c60dc59876.sdp/chunks.m3u8",
+"ok"
+]
+]
+]
+]
