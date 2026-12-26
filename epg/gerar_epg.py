@@ -5,6 +5,9 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
 G = "https://raw.githubusercontent.com/"
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import titulos
+
 FONTES = {
     "R": G + "rootcoder/epgtv/main/guide.xml.gz",
     "M": G + "LITUATUI/M3UPT/main/EPG/epg-mitv-br.xml.xz",
@@ -713,7 +716,7 @@ def main(saida):
     tv = ET.Element("tv", {"generator-info-name": "hermens16/guia"})
     for cid, (nome, _) in canais.items():
         ET.SubElement(ET.SubElement(tv, "channel", id=cid), "display-name").text = nome_bonito(nome)
-    for cid, (_, progs) in canais.items():
+    for cid, (nome, progs) in canais.items():
         fim = None
         for a in sorted(progs):
             z, campos = progs[a]
@@ -722,8 +725,17 @@ def main(saida):
             fim = z
             p = ET.SubElement(tv, "programme", start=a.astimezone(BR).strftime("%Y%m%d%H%M%S %z"),
                               stop=z.astimezone(BR).strftime("%Y%m%d%H%M%S %z"), channel=cid)
+            tit = None
             for t, v in campos:
-                ET.SubElement(p, t, lang="pt").text = v if t == "desc" else capitalizar(v)
+                if t == "title":
+                    v = tit = titulos.titulo(capitalizar(v), nome_bonito(nome))
+                elif t == "sub-title":
+                    v = titulos.subtitulo(capitalizar(v))
+                    if not v or v == tit:
+                        continue
+                elif t != "desc":
+                    v = capitalizar(v)
+                ET.SubElement(p, t, lang="pt").text = v
     with gzip.open(saida, "wb") as f:
         ET.ElementTree(tv).write(f, encoding="utf-8", xml_declaration=True)
     print("programacao real:", real, "| avisos fixos:", aviso)
