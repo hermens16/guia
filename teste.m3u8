@@ -1,0 +1,47 @@
+#EXTM3U
+#EXTINF:-1 group-title="TESTE",TV Senado - teste 1
+https://senado-g2.web.senado.leg.br/live/ramal1580/playlist.m3u8
+#EXTINF:-1 group-title="TESTE",TV Senado - teste 2
+https://ythls.armelin.one/channel/UCLgti7NuK0RuW9wty-fxPjQ.m3u8
+#EXTINF:-1 group-title="TESTE",TV Senado - teste 3
+http://170.83.16.50/TV_SENADO/index.m3u8
+#EXTINF:-1 group-title="TESTE",TV Senado - teste 4
+http://186.219.52.187/tv_senado/index.m3u8
+#EXTINF:-1 group-title="TESTE",TV Senado - teste 5
+http://45.162.64.114/TV_SENADO/index.m3u8
+#EXTINF:-1 group-title="TESTE",TV Senado - teste 6
+http://168.197.104.22/TV_SENADO/index.m3u8
+#EXTINF:-1 group-title="TESTE",TV Senado - teste 7
+http://170.83.49.66:8083/TVSENADOHD/index.m3u8
+#EXTINF:-1 group-title="TESTE",Rede CNT - teste 1
+https://dd8umsy8yf96u.cloudfront.net/live/cnt-curitiba.m3u8
+#EXTINF:-1 group-title="TESTE",Rede CNT - teste 2
+https://dd8umsy8yf96u.cloudfront.net/live/cnt-americana.m3u8
+#EXTINF:-1 group-title="TESTE",Rede CNT - teste 3
+https://dd8umsy8yf96u.cloudfront.net/live/cnt-rio_360p614k/index.m3u8
+#EXTINF:-1 group-title="TESTE",Rede CNT - teste 4
+https://dd8umsy8yf96u.cloudfront.net/live/cnt-salvador.m3u8
+#EXTINF:-1 group-title="TESTE",Rede CNT - teste 5
+https://d338xh8x3vxa9e.cloudfront.net/out/v1/7d3c93fd8b74415d988bafbb9d515db3/index.m3u8
+#EXTINF:-1 group-title="TESTE",Rede CNT - teste 6
+https://cdn0.showcase.com.br/hls/cnt/cwb.m3u8
+#EXTINF:-1 group-title="TESTE",Rede CNT - teste 7
+http://170.84.165.204/CNT_HD/index.m3u8
+#EXTINF:-1 group-title="TESTE",Rede CNT - teste 8
+http://186.219.52.187/cnt/index.m3u8
+#EXTINF:-1 group-title="TESTE",Rede CNT - teste 9
+http://45.162.64.114/CNT/index.m3u8
+#EXTINF:-1 group-title="TESTE",Rede CNT - teste 10
+http://168.197.104.22/CNT/index.m3u8
+#EXTINF:-1 group-title="TESTE",Rede CNT - teste 11
+http://170.83.49.66:8083/REDECNTHD/index.m3u8
+#EXTINF:-1 group-title="TESTE",TV Alesp - teste 1
+http://srv3.zoeweb.tv:1935/z93-live/stream/livestream.m3u8
+#EXTINF:-1 group-title="TESTE",TV Alesp - teste 2
+https://srv3.zoeweb.tv/z93-live/stream/playlist.m3u8
+#EXTINF:-1 group-title="TESTE",Boa Vontade TV - teste 1
+https://ythls.armelin.one/channel/UCedt33latJW7StRfdF4-1FQ.m3u8
+#EXTINF:-1 group-title="TESTE",Boa Vontade TV - teste 2
+https://ythls.onrender.com/channel/UCedt33latJW7StRfdF4-1FQ.m3u8
+#EXTINF:-1 group-title="TESTE",Boa Vontade TV - teste 3
+http://api.new.livestream.com/accounts/15107153/events/4338771/live.m3u8
