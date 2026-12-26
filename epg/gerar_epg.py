@@ -45,6 +45,8 @@ BRA - - BR1 BR2"""
 VOD = re.compile(r"(Alienígenas do Passado|A Beleza Secreta dos Animais|60 Dias Infiltrados na Prisão|Aeroporto: .*|Operação Fronteira.*|Febre do Ouro|Teletubbies|Cocoricó)$")
 MAPA = """
 Sesc TV=M:SESCTV.br@SD
+TV Justiça=M:TVJustica.br@SD C:TV Justica
+TV Brasil Internacional=P:TVBrasilInternacional.br
 Tennis TV=G:tennistv_ttvc_GB
 Rally TV - EUA=G:FREQ1281-GB
 WildEarth=U:wildearthus_wildearthus_US X:99991628
@@ -646,7 +648,9 @@ def main(saida):
         print("sites_epg FALHOU:", type(e).__name__, e)
 
     # afiliadas: a grade da rede completa os horarios que a emissora nao informa
-    rede = {"h-tv-beltrao-pr": "TVBRASIL", "h-tv-horizonte-mg": "CULTURA", "h-record-manaus-am": "h-record-sp",
+    rede = {"h-tv-ufg-go": "TVBRASIL", "h-tv-plan-mg": "TVBRASIL", "h-guia-tv-pb": "TVBRASIL", "h-tv-serra-do-mar-sp": "TVBRASIL", "h-foz-tv-pr": "TVBRASIL", "h-entorno-sul-tv-df": "TVBRASIL",
+            "h-nossa-tv-rn": "CULTURA", "h-tv-mais-news-mt": "CULTURA", "h-tvc-concordia-ms": "CULTURA",
+            "h-tv-beltrao-pr": "TVBRASIL", "h-tv-horizonte-mg": "CULTURA", "h-record-manaus-am": "h-record-sp",
             "h-tv-vila-real-mt": "h-record-sp", "h-band-mais-sp": "h-band-sp",
             "6317ba014d4d040007227f72": "JPNEWS",
             "h-imperial-tv-ma": "REDETVSP", "h-tv-guara-caxias-ma": "REDETVSP", "h-o-dia-tv-pi": "REDETVSP", "h-sgc-tv-ro": "REDETVSP"}
