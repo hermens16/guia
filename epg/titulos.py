@@ -45,6 +45,8 @@ def sem_codigo(t):
             s += (" " if p[0] == "(" else ": " if antes.rstrip().endswith(":") else " - ") + p
         else:
             s = s or p
+    if s.count("(") > s.count(")"):
+        s += ")"
     return re.sub(r"\s{2,}", " ", s).strip()
 
 
@@ -122,3 +124,63 @@ def titulo(t, canal="", siglas=()):
 def subtitulo(t, siglas=()):
     n = sem_codigo(t)
     return sem_grito(n, siglas).strip() if re.search(r"\w", n) else ""
+
+
+# ---- series mantem temporada e episodio; programas de TV nao ----
+_GRUPOS = {"SÉRIES", "DESENHOS 24H", "ANIME & TOKUSATSU", "INFANTIL"}
+_CANAIS = re.compile(r"^(AXN|Canal Sony|Film & Arts|HBO.*|Space|Studio Universal|TNT.*|TCM|Cinemax|Universal Channel|Warner Channel|Prime Video.*|AWTV - SP)$")
+_CANAIS_NAO = re.compile(r"^(Prime Box Brazil|MTV (?!Classic).*|Mais MasterChef.*|MasterChef.*|Vida Real|O Reino Infantil|El Reino Infantil.*|Baby Shark TV.*|All Babies.*|Weekly Idol.*|Comedia a lo bestia.*|Kwai|Shore.*|Negócio Fechado)$")
+_NOVELA = re.compile(r"novel", re.I)
+# reality, entrevista, competicao, bastidores e documentario que passam em canais de serie
+_PROGRAMAS = re.compile(r"""tnt buzz|hollywood (?:one|em)|graham norton|master ?chef|drag race|judge judy|topa ou n|deal or no|are you the one|com o ex\b|\bshore\b
+|cheaters|paradise|luksusf|lyxf|skönhet|skjønn|forsidefruer|hollywoodfruar|unga mammor|charterfeber|cheerleader|love island|hardcore pawn|wipeout|escape perfecto
+|hell's kitchen|negócio fechado|mestres da restau|acumuladores|weekly idol|i am solo|plastikmareridt|fra bryggen|krimsaker|funk\.doc|carlinhos brown|viva o cinema
+|^matches|coisa de menino|entre fãs|um tanto familiar|operação (?:fronteira|transplante)|legends of the fork|o artista e o amor|nua na rede|bateau mouche|só acontece na
+|music box|morte e mistério na|oobah|x-factor|enchufe|beyond belief|vaya semanita|de olho na liga|survivor|big brother|gran hermano|american idol|got talent|shark tank|minuto para|8 out of 10|super humanos|hell’s kitchen|fboy island|fristet|next top model|project runway|fear factor|robinson ekspe|lækker til love|udebane|basketball wives|whose line|dry bar|tosh\.0|osbournes|les anges|nabilla|tahiti quest|friends trip|ieuvs|eva dans|sosies|show must go home|undercover boss|tattoo fixers|case pazzesche|gigolos|ce soir avec|passaporte feminino|buzum|west end|como a magia|minha vida é um circo""".replace("\n", ""), re.I)
+_SERIES = re.compile(r"""^(?:vai que cola|tô de graça|a grande família|chapolin|chaves|a vila$|os suburbanos|o dono do lar|o verão que mudou|tapas & beijos|toma lá, dá cá|cosme e damião quase
+|choque de cultura - a série|notícias populares$|homens sem lei|angeli - the killer|beavis|mike judge's beavis|yu-gi-oh|tainá e os guardiões|contos do iéti|tuiga|mytikah
+|heaven official|phim truyện|телесериал|художественный)""".replace("\n", ""), re.I)
+_NUM_T = re.compile(r"\b[TS](\d{1,4})\s*[:.,|-]?\s*(?:e|ep)|\b(?:temporada|season|saison|staffel|stagione|stag\.|temp\.|series?)\s*(\d{1,3})|(\d{1,2})\s?[ªº]\s*temporada|[-–—:|]\s[TS](\d{1,2})$", re.I)
+_NUM_E = re.compile(r"\b[TS]\d{1,4}\s*[:.,|-]?\s*(?:ep?\s?\.?|epis\w+)\s*(\d{1,5})(?:\s*E(\d+))?|" + _EPL + r"\s*(\d{1,5})|(?:^|[-–—:|]\s)E(\d{1,5})\b|\b(\d{1,5})\s*сери", re.I)
+
+
+def codigo(t):
+    """'S2 E6' -> 'T02E06'; 'Episode 7' -> 'E07'; '4a Temporada' -> 'T04'."""
+    if sem_codigo(t) == t:
+        return ""
+    a, b = _NUM_T.search(t), _NUM_E.search(t)
+    a = next((x for x in a.groups() if x), "") if a else ""
+    b = [x for x in b.groups() if x] if b else []
+    return ("T%02d" % int(a) if a else "") + "".join("E%02d" % int(x) for x in b)
+
+
+def _serie(nome):
+    """Nome da serie sem o titulo do episodio, para comparar entre canais."""
+    n = unicodedata.normalize("NFD", re.split(r": | - ", nome)[0].lower()).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", " ", n).strip()
+
+
+def canal_de_serie(canal, grupo):
+    return not _CANAIS_NAO.match(canal) and (grupo in _GRUPOS or bool(_CANAIS.match(canal)))
+
+
+def aprende(canal, grupo, titulos):
+    """Nomes de series vistos nos canais de serie; valem tambem nos canais de programacao mista."""
+    if not canal_de_serie(canal, grupo) or _NOVELA.search(canal):
+        return set()
+    return {_serie(sem_codigo(t)) for t in titulos if codigo(t) and not _PROGRAMAS.search(t)} - {""}
+
+
+def com_codigo(novo, original, sub, canal, grupo, conhecidas, dia):
+    """Devolve o titulo limpo com ' - T01E02' no fim quando for serie. dia: dia do ano do programa."""
+    c = codigo(original) or codigo(sub or "")
+    if not c or _PROGRAMAS.search(original) or _PROGRAMAS.search(canal):
+        return novo
+    e = re.search(r"E(\d+)", c)
+    n = int(e[1]) if e else 0
+    # programas diarios usam o dia do ano como numero do episodio
+    if grupo != "ANIME & TOKUSATSU" and n >= 100 and abs(n - dia) <= 5:
+        return novo
+    if canal_de_serie(canal, grupo) or (n < 300 and (_SERIES.search(novo) or len(_serie(novo)) > 4 and _serie(novo) in conhecidas)):
+        return novo + " - " + c
+    return novo

@@ -572,7 +572,7 @@ def main(saida):
         nome, alvos = l.rsplit("=", 1)
         mapa[slug(nome)] = [x for x in re.split(r" (?=[A-Z]:)", alvos)]
 
-    canais, semgrade, real, aviso = {}, {}, 0, 0
+    canais, semgrade, grupos, real, aviso = {}, {}, {}, 0, 0
     linhas = open("canais.m3u8", encoding="utf-8").read().splitlines()
     for l in linhas:
         if not l.startswith("#EXTINF") or 'group-title="EVENTOS"' in l:
@@ -580,6 +580,8 @@ def main(saida):
         grupo = (re.search(r'group-title="([^"]*)"', l) or [0, ""])[1]
         tid = (re.search(r'tvg-id="([^"]*)"', l) or [0, ""])[1]
         nome = re.split(r'",', l)[-1].strip()
+        grupos.setdefault(tid, grupo)
+        grupos.setdefault(slug(nome), grupo)
         pluto = re.fullmatch(r"[0-9a-f]{24}", tid)
         if slug(nome) in mapa and not pluto:
             cid, progs = slug(nome), {}
@@ -716,6 +718,9 @@ def main(saida):
     tv = ET.Element("tv", {"generator-info-name": "hermens16/guia"})
     for cid, (nome, _) in canais.items():
         ET.SubElement(ET.SubElement(tv, "channel", id=cid), "display-name").text = nome_bonito(nome)
+    conhecidas = set()
+    for cid, (nome, progs) in canais.items():
+        conhecidas |= titulos.aprende(nome, grupos.get(cid, ""), [c[0][1] for _, c in progs.values()])
     for cid, (nome, progs) in canais.items():
         fim = None
         for a in sorted(progs):
@@ -728,7 +733,8 @@ def main(saida):
             tit = None
             for t, v in campos:
                 if t == "title":
-                    v = tit = titulos.titulo(capitalizar(v), nome_bonito(nome))
+                    v = tit = titulos.com_codigo(titulos.titulo(capitalizar(v), nome_bonito(nome)), v, dict(campos).get("sub-title"),
+                                                 nome, grupos.get(cid, ""), conhecidas, a.astimezone(BR).timetuple().tm_yday)
                 elif t == "sub-title":
                     v = titulos.subtitulo(capitalizar(v))
                     if not v or v == tit:
