@@ -270,8 +270,35 @@ def sites():
             print("site", nome, len(r), nota, "" if ok else "SEM GRADE", flush=True)
             if ok:
                 achados[ids[nome]] = ("site", r)
+    achados.update(ewtn())
     grava("sites", achados)
     print("TOTAL sites", len(achados), "de", len(L))
+
+
+def ewtn():
+    """EWTN: a pagina oficial traz a semana inteira, com o horario exato de cada programa."""
+    r = {}
+    for nome, reg in (("EWTN Latinoamérica - EUA", "es-latam"), ("EWTN África - EUA", "africa-asia"), ("EWTN Ásia-Pacífico - EUA", "asia-pacific"),
+                      ("EWTN Adoração - EUA", "adoration"), ("EWTN Ukraine - Ucrânia", "ukraine")):
+        g = {}
+        for n in (0, 7):
+            try:
+                h = pega("https://www.ewtn.com/tv/schedule/%s/%s" % (reg, (AGORA + timedelta(days=n)).strftime("%Y-%m-%d")))[1]
+            except Exception as e:
+                print("ewtn", reg, type(e).__name__, e)
+                continue
+            for b in h.split('class="schedule__entry')[1:]:
+                m = re.search(r'data-datetime="([^"]+)"\s+data-endtime="([^"]+)"', b)
+                t, s = (re.search(r'class="schedule__%s"[^>]*>(.*?)</' % c, b, re.S) for c in ("title", "sub-title"))
+                if m and t:
+                    a, z = (int(datetime.fromisoformat(x.replace("Z", "+00:00")).timestamp()) for x in m.groups())
+                    t, s = (re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x[1]))).strip() if x else "" for x in (t, s))
+                    if t and a < z and z > AGORA.timestamp() - 21600:
+                        g[a] = [a, z, t, s]
+        print("ewtn", reg, len(g))
+        if nome in DALISTA and len(g) > 3:
+            r[DALISTA[nome]] = ("site", [g[a] for a in sorted(g)])
+    return r
 
 
 def junta():
