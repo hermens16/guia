@@ -1,0 +1,165 @@
+fonte R 343 canais
+fonte M 610 canais
+fonte P 316 canais
+fonte V 157 canais
+fonte C 164 canais
+fonte L 229 canais
+fonte T 2718 canais
+fonte K 101 canais
+fonte I 206 canais
+fonte J 20 canais
+fonte S 64 canais
+fonte G 357 canais
+fonte U 472 canais
+fonte N 175 canais
+fonte D 224 canais
+fonte X 380 canais
+fonte A 129 canais
+
+site h-q-tal-channel 20 programas
+site h-rede-mais-familia 34 programas
+site h-tv-marchetti 7 programas
+site h-tv-nova-nordeste-pe 38 programas
+site h-adesso-tv-rs 34 programas
+site h-tv-mais-pet 50 programas
+site h-tv-grande-natal-rn 4 programas
+site h-gazeta-sp 67 programas
+site h-tv-brasil-central-go 120 programas
+site h-tv-beltrao-pr 27 programas
+site h-xsports 92 programas
+site h-canal-goat 2 programas
+site h-reisen-clube-tv-sc 144 programas
+site h-tv-imaculada 74 programas
+site h-tv-terceiro-anjo 73 programas
+site h-santuario-de-aparecida 34 programas
+site h-aparecida-104-3-fm-sp 102 programas
+site h-ag-tv-rs 62 programas
+site h-masper-tv-rs 360 programas
+site h-primer-tv-sc 128 programas
+site h-tv-mais-brasil-sp 85 programas
+site h-tv-sao-raimundo-pi 39 programas
+site h-caravana-play 117 programas
+site h-rede-sdp-tv 165 programas
+site h-cidade-104-9-fm-jequie-ba 58 programas
+site h-tv-pantanal-ms 22 programas
+site h-tvcom-maceio-al 74 programas
+site h-tv-j-sid-ba 66 programas
+site h-astral-tv-sp 52 programas
+site h-tv-boqueirao-ce 18 programas
+site 65a6818c7bdc8d0008457b21 69 programas
+site h-rede-impacto-gospel-tv 115 programas
+site h-xtreme-tv 72 programas
+site h-vrt-channel-sp 26 programas
+site h-conectv-brasil-sp 82 programas
+site h-tv-marajoara-pa 71 programas
+site h-vv8-tv-sp 94 programas
+site h-tv-ondas-play-rj 24 programas
+site h-catve-pr 177 programas
+site h-tv-aldeia-rj 6 programas
+site h-istv 105 programas
+site h-tv-horizonte-mg 75 programas
+site h-cancao-nova-89-1-fm-sp 48 programas
+site h-itapoan-97-5-fm-salvador-ba 20 programas
+site h-radio-cultura-do-para-pa 55 programas
+site h-cultura-do-para-pa 28 programas
+site h-band-fm-sp 91 programas
+mundo: 343 canais com grade
+extra AUS ['SamsungTVPlus', 'au.xml.gz'] sem resposta: HTTPError 404
+extra GBR gb.xml.gz +74
+extra EUA us.xml.gz +150
+extra AUS au.xml.gz +9
+extra EUA us.xml.gz +34
+extra GBR gb.xml.gz +4
+extra EUA LG_Channels_US.xml +1
+extra AUS epg.xml.gz +3
+extra CAN ca.xml.gz +21
+extra EUA all.xml.gz +18
+extra CAN ca.xml.gz +1
+extra NZL ['SamsungTVPlus', 'nz.xml.gz'] sem resposta: HTTPError 404
+extra GBR UK_guide.xml.gz +8
+extra EUA US_guide.xml.gz +6
+extra GBR epg_ripper_UK1.xml.gz +1
+extra MEX ['SamsungTVPlus', 'mx.xml.gz'] sem resposta: HTTPError 404
+extra NZL nz.xml.gz +3
+extra CAN epg_ripper_CA2.xml.gz +5
+extra MEX mx.xml.gz +3
+extra ESP es.xml.gz +13
+extra NZL epg.xml.gz +1
+extra EUA FreeTV_guide.xml.gz +2
+extra FRA fr.xml.gz +12
+extra ESP epg_ripper_ES1.xml.gz +11
+extra ITA it.xml.gz +20
+extra FRA fr.xml.gz +4
+extra ITA ['Plex', 'it.xml.gz'] sem resposta: HTTPError 404
+extra MEX Latino_guide.xml.gz +6
+extra FRA LG_Channels_FR.xml +1
+extra ALE de.xml.gz +15
+extra ALE ['Plex', 'de.xml.gz'] sem resposta: HTTPError 404
+extra EUA epg_ripper_US2.xml.gz +6
+extra ITA epg_ripper_IT1.xml.gz +7
+extra AUT at.xml.gz +1
+extra AUT ['Plex', 'at.xml.gz'] sem resposta: HTTPError 404
+extra FRA epg_ripper_FR1.xml.gz +6
+extra SUI ch.xml.gz +1
+extra SUI ['Plex', 'ch.xml.gz'] sem resposta: HTTPError 404
+extra ARG epg_ripper_AR1.xml.gz +1
+extra ALE epg_ripper_DE1.xml.gz +3
+extra AUT epg_ripper_AT1.xml.gz +2
+extra CHI epg_ripper_CL1.xml.gz +1
+extra SUI epg_ripper_CH1.xml.gz +2
+extra PER epg_ripper_PE1.xml.gz +1
+extra POR epg_ripper_PT1.xml.gz +5
+extra HOL epg_ripper_NL1.xml.gz +9
+extra POL epg_ripper_PL1.xml.gz +10
+extra DIN epg_ripper_DK1.xml.gz +1
+extra FIN epg_ripper_FI1.xml.gz +1
+extra IND in.xml.gz +37
+extra COR kr.xml.gz +1
+extra IND ['Plex', 'in.xml.gz'] sem resposta: HTTPError 404
+extra IND LG_Channels_IN.xml +1
+extra COR ['Plex', 'kr.xml.gz'] sem resposta: HTTPError 404
+extra IRL epg_ripper_IE1.xml.gz +1
+extra TUR epg_ripper_TR1.xml.gz +8
+extra COR epg_ripper_KR1.xml.gz +4
+extra IND epg_ripper_IN1.xml.gz +25
+extra TUR epg_ripper_TR3.xml.gz +4
+extra GRE epg_ripper_GR1.xml.gz +16
+extra EAU epg_ripper_AE1.xml.gz +13
+extra HUN epg_ripper_HU1.xml.gz +2
+extra IND epg_ripper_IN4.xml.gz +12
+extra ROM epg_ripper_RO1.xml.gz +20
+extra TCH epg_ripper_CZ1.xml.gz +10
+extra ESL epg_ripper_SK1.xml.gz +1
+extra BIH epg_ripper_BA1.xml.gz +1
+extra ROM epg_ripper_RO2.xml.gz +1
+extra CRO epg_ripper_HR1.xml.gz +2
+extra BUL epg_ripper_BG1.xml.gz +1
+extra MKD ['epgshare01', 'epg_ripper_MK1.xml.gz'] sem resposta: HTTPError 404
+extra RUS ['epgshare01', 'epg_ripper_RU1.xml.gz'] sem resposta: HTTPError 404
+extra ALB epg_ripper_AL1.xml.gz +2
+extra EGI ['epgshare01', 'epg_ripper_EG1.xml.gz'] sem resposta: HTTPError 404
+extra SAU ['epgshare01', 'epg_ripper_SA1.xml.gz'] sem resposta: HTTPError 404
+extra SER epg_ripper_RS1.xml.gz +9
+extra LIB ['epgshare01', 'epg_ripper_LB1.xml.gz'] sem resposta: HTTPError 404
+extra CAT ['epgshare01', 'epg_ripper_QA1.xml.gz'] sem resposta: HTTPError 404
+extra ISR epg_ripper_IL1.xml.gz +2
+extra FIL ['epgshare01', 'epg_ripper_PH1.xml.gz'] sem resposta: HTTPError 404
+extra INA epg_ripper_ID1.xml.gz +2
+extra PAQ ['epgshare01', 'epg_ripper_PK1.xml.gz'] sem resposta: HTTPError 404
+extra VIE epg_ripper_VN1.xml.gz +4
+extra FIL epg_ripper_PH2.xml.gz +1
+extra UCR epg_ripper_UA1.xml.gz +1
+extra MLT epg_ripper_MT1.xml.gz +1
+extra CHP epg_ripper_CY1.xml.gz +1
+extra EST ['epgshare01', 'epg_ripper_EE1.xml.gz'] sem resposta: HTTPError 404
+extra LET epg_ripper_LV1.xml.gz +1
+extra LIT epg_ripper_LT1.xml.gz +2
+extra HON ['epgshare01', 'epg_ripper_HN1.xml.gz'] sem resposta: HTTPError 404
+extra VEN ['epgshare01', 'epg_ripper_VE1.xml.gz'] sem resposta: HTTPError 404
+extra PAR ['epgshare01', 'epg_ripper_PY1.xml.gz'] sem resposta: HTTPError 404
+extra TWN ['epgshare01', 'epg_ripper_TW1.xml.gz'] sem resposta: HTTPError 404
+extra BOL ['epgshare01', 'epg_ripper_BO1.xml.gz'] sem resposta: HTTPError 404
+extra CHN ['epgshare01', 'epg_ripper_CN1.xml.gz'] sem resposta: HTTPError 404
+extra BRA epg_ripper_BR2.xml.gz +3
+programacao real: 3342 | avisos fixos: 2061
+eventos: 27 nomes atualizados
