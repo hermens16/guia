@@ -45,6 +45,8 @@ BRA - - BR1 BR2"""
 VOD = re.compile(r"(Alienígenas do Passado|A Beleza Secreta dos Animais|60 Dias Infiltrados na Prisão|Aeroporto: .*|Operação Fronteira.*|Febre do Ouro|Teletubbies|Cocoricó)$")
 MAPA = """
 Sesc TV=M:SESCTV.br@SD
+TV Senado=M:TVSenado.br@SD C:TV Senado
+Rede CNT=M:br#cnt R:CNT C:CNT HD
 TV Justiça=M:TVJustica.br@SD C:TV Justica
 TV Brasil Internacional=P:TVBrasilInternacional.br
 Tennis TV=G:tennistv_ttvc_GB
