@@ -1,0 +1,658 @@
+xml PT https://iptv-epg.org/files/epg-pt.xml.gz: 0 casados, +0
+xml PT https://epg.pw/xmltv/epg_PT.xml.gz: HTTPError 404
+xml PT https://www.open-epg.com/files/portugal1.xml.gz: HTTPError 404
+xml PT https://www.open-epg.com/files/portugal2.xml.gz: HTTPError 404
+xml PT https://www.open-epg.com/files/portugal3.xml.gz: HTTPError 404
+xml PT https://www.open-epg.com/files/portugal4.xml.gz: HTTPError 404
+xml PT https://raw.githubusercontent.com/globetvapp/epg/main/Portugal/portugal1.xml: HTTPError 404
+xml PT https://raw.githubusercontent.com/globetvapp/epg/main/Portugal/portugal2.xml: HTTPError 404
+xml PT https://raw.githubusercontent.com/globetvapp/epg/main/Portugal/portugal3.xml: HTTPError 404
+xml MZ https://iptv-epg.org/files/epg-mz.xml.gz: 0 casados, +0
+xml MZ https://epg.pw/xmltv/epg_MZ.xml.gz: HTTPError 404
+xml ES https://iptv-epg.org/files/epg-es.xml.gz: 0 casados, +0
+xml ES https://epg.pw/xmltv/epg_ES.xml.gz: 0 casados, +0
+xml ES https://www.open-epg.com/files/spain1.xml.gz: HTTPError 404
+xml ES https://www.open-epg.com/files/spain2.xml.gz: HTTPError 404
+xml ES https://www.open-epg.com/files/spain3.xml.gz: HTTPError 404
+xml ES https://www.open-epg.com/files/spain4.xml.gz: HTTPError 404
+xml ES https://raw.githubusercontent.com/globetvapp/epg/main/Spain/spain1.xml: HTTPError 404
+xml ES https://raw.githubusercontent.com/globetvapp/epg/main/Spain/spain2.xml: HTTPError 404
+xml ES https://raw.githubusercontent.com/globetvapp/epg/main/Spain/spain3.xml: HTTPError 404
+xml AR https://iptv-epg.org/files/epg-ar.xml.gz: 0 casados, +0
+xml AR https://epg.pw/xmltv/epg_AR.xml.gz: HTTPError 404
+xml AR https://www.open-epg.com/files/argentina1.xml.gz: HTTPError 404
+xml AR https://www.open-epg.com/files/argentina2.xml.gz: HTTPError 404
+xml AR https://www.open-epg.com/files/argentina3.xml.gz: HTTPError 404
+xml AR https://www.open-epg.com/files/argentina4.xml.gz: HTTPError 404
+xml AR https://raw.githubusercontent.com/globetvapp/epg/main/Argentina/argentina1.xml: HTTPError 404
+xml AR https://raw.githubusercontent.com/globetvapp/epg/main/Argentina/argentina2.xml: HTTPError 404
+xml AR https://raw.githubusercontent.com/globetvapp/epg/main/Argentina/argentina3.xml: HTTPError 404
+xml VE https://iptv-epg.org/files/epg-ve.xml.gz: 0 casados, +0
+xml VE https://epg.pw/xmltv/epg_VE.xml.gz: HTTPError 404
+xml MX https://iptv-epg.org/files/epg-mx.xml.gz: 0 casados, +0
+xml MX https://epg.pw/xmltv/epg_MX.xml.gz: HTTPError 404
+xml MX https://www.open-epg.com/files/mexico1.xml.gz: HTTPError 404
+xml MX https://www.open-epg.com/files/mexico2.xml.gz: HTTPError 404
+xml MX https://www.open-epg.com/files/mexico3.xml.gz: HTTPError 404
+xml MX https://www.open-epg.com/files/mexico4.xml.gz: HTTPError 404
+xml MX https://raw.githubusercontent.com/globetvapp/epg/main/Mexico/mexico1.xml: HTTPError 404
+xml MX https://raw.githubusercontent.com/globetvapp/epg/main/Mexico/mexico2.xml: HTTPError 404
+xml MX https://raw.githubusercontent.com/globetvapp/epg/main/Mexico/mexico3.xml: HTTPError 404
+xml CL https://iptv-epg.org/files/epg-cl.xml.gz: 0 casados, +0
+xml CL https://epg.pw/xmltv/epg_CL.xml.gz: HTTPError 404
+xml CL https://www.open-epg.com/files/chile1.xml.gz: HTTPError 404
+xml CL https://www.open-epg.com/files/chile2.xml.gz: HTTPError 404
+xml CL https://www.open-epg.com/files/chile3.xml.gz: HTTPError 404
+xml CL https://www.open-epg.com/files/chile4.xml.gz: HTTPError 404
+xml CL https://raw.githubusercontent.com/globetvapp/epg/main/Chile/chile1.xml: HTTPError 404
+xml CL https://raw.githubusercontent.com/globetvapp/epg/main/Chile/chile2.xml: HTTPError 404
+xml CL https://raw.githubusercontent.com/globetvapp/epg/main/Chile/chile3.xml: HTTPError 404
+xml CO https://iptv-epg.org/files/epg-co.xml.gz: 0 casados, +0
+xml CO https://epg.pw/xmltv/epg_CO.xml.gz: HTTPError 404
+xml CO https://www.open-epg.com/files/colombia1.xml.gz: HTTPError 404
+xml CO https://www.open-epg.com/files/colombia2.xml.gz: HTTPError 404
+xml CO https://www.open-epg.com/files/colombia3.xml.gz: HTTPError 404
+xml CO https://www.open-epg.com/files/colombia4.xml.gz: HTTPError 404
+xml CO https://raw.githubusercontent.com/globetvapp/epg/main/Colombia/colombia1.xml: HTTPError 404
+xml CO https://raw.githubusercontent.com/globetvapp/epg/main/Colombia/colombia2.xml: HTTPError 404
+xml CO https://raw.githubusercontent.com/globetvapp/epg/main/Colombia/colombia3.xml: HTTPError 404
+xml PE https://iptv-epg.org/files/epg-pe.xml.gz: 0 casados, +0
+xml PE https://epg.pw/xmltv/epg_PE.xml.gz: HTTPError 404
+xml PE https://www.open-epg.com/files/peru1.xml.gz: HTTPError 404
+xml PE https://www.open-epg.com/files/peru2.xml.gz: HTTPError 404
+xml PE https://www.open-epg.com/files/peru3.xml.gz: HTTPError 404
+xml PE https://www.open-epg.com/files/peru4.xml.gz: HTTPError 404
+xml PE https://raw.githubusercontent.com/globetvapp/epg/main/Peru/peru1.xml: HTTPError 404
+xml PE https://raw.githubusercontent.com/globetvapp/epg/main/Peru/peru2.xml: HTTPError 404
+xml PE https://raw.githubusercontent.com/globetvapp/epg/main/Peru/peru3.xml: HTTPError 404
+xml AD https://iptv-epg.org/files/epg-ad.xml.gz: 0 casados, +0
+xml AD https://epg.pw/xmltv/epg_AD.xml.gz: HTTPError 404
+xml BO https://iptv-epg.org/files/epg-bo.xml.gz: 0 casados, +0
+xml BO https://epg.pw/xmltv/epg_BO.xml.gz: HTTPError 404
+xml CR https://iptv-epg.org/files/epg-cr.xml.gz: 0 casados, +0
+xml CR https://epg.pw/xmltv/epg_CR.xml.gz: HTTPError 404
+xml DO https://iptv-epg.org/files/epg-do.xml.gz: 0 casados, +0
+xml DO https://epg.pw/xmltv/epg_DO.xml.gz: HTTPError 404
+xml DO https://www.open-epg.com/files/dominicanrepublic1.xml.gz: HTTPError 404
+xml DO https://www.open-epg.com/files/dominicanrepublic2.xml.gz: HTTPError 404
+xml DO https://www.open-epg.com/files/dominicanrepublic3.xml.gz: HTTPError 404
+xml DO https://www.open-epg.com/files/dominicanrepublic4.xml.gz: HTTPError 404
+xml DO https://raw.githubusercontent.com/globetvapp/epg/main/Dominicanrepublic/dominicanrepublic1.xml: HTTPError 404
+xml DO https://raw.githubusercontent.com/globetvapp/epg/main/Dominicanrepublic/dominicanrepublic2.xml: HTTPError 404
+xml DO https://raw.githubusercontent.com/globetvapp/epg/main/Dominicanrepublic/dominicanrepublic3.xml: HTTPError 404
+xml EC https://iptv-epg.org/files/epg-ec.xml.gz: 0 casados, +0
+xml EC https://epg.pw/xmltv/epg_EC.xml.gz: HTTPError 404
+xml HN https://iptv-epg.org/files/epg-hn.xml.gz: 0 casados, +0
+xml HN https://epg.pw/xmltv/epg_HN.xml.gz: HTTPError 404
+xml PY https://iptv-epg.org/files/epg-py.xml.gz: 0 casados, +0
+xml PY https://epg.pw/xmltv/epg_PY.xml.gz: HTTPError 404
+xml PY https://www.open-epg.com/files/paraguay1.xml.gz: HTTPError 404
+xml PY https://www.open-epg.com/files/paraguay2.xml.gz: HTTPError 404
+xml PY https://www.open-epg.com/files/paraguay3.xml.gz: HTTPError 404
+xml PY https://www.open-epg.com/files/paraguay4.xml.gz: HTTPError 404
+xml PY https://raw.githubusercontent.com/globetvapp/epg/main/Paraguay/paraguay1.xml: HTTPError 404
+xml PY https://raw.githubusercontent.com/globetvapp/epg/main/Paraguay/paraguay2.xml: HTTPError 404
+xml PY https://raw.githubusercontent.com/globetvapp/epg/main/Paraguay/paraguay3.xml: HTTPError 404
+xml AU https://iptv-epg.org/files/epg-au.xml.gz: 0 casados, +0
+xml AU https://epg.pw/xmltv/epg_AU.xml.gz: 3 casados, +2
+xml AU https://www.open-epg.com/files/australia1.xml.gz: HTTPError 404
+xml AU https://www.open-epg.com/files/australia2.xml.gz: HTTPError 404
+xml AU https://www.open-epg.com/files/australia3.xml.gz: HTTPError 404
+xml AU https://www.open-epg.com/files/australia4.xml.gz: HTTPError 404
+xml AU https://raw.githubusercontent.com/globetvapp/epg/main/Australia/australia1.xml: HTTPError 404
+xml AU https://raw.githubusercontent.com/globetvapp/epg/main/Australia/australia2.xml: HTTPError 404
+xml AU https://raw.githubusercontent.com/globetvapp/epg/main/Australia/australia3.xml: HTTPError 404
+xml US https://iptv-epg.org/files/epg-us.xml.gz: 0 casados, +0
+xml US https://epg.pw/xmltv/epg_US.xml.gz: 5 casados, +1
+xml US https://www.open-epg.com/files/unitedstates1.xml.gz: HTTPError 404
+xml US https://www.open-epg.com/files/unitedstates2.xml.gz: HTTPError 404
+xml US https://www.open-epg.com/files/unitedstates3.xml.gz: HTTPError 404
+xml US https://www.open-epg.com/files/unitedstates4.xml.gz: HTTPError 404
+xml US https://raw.githubusercontent.com/globetvapp/epg/main/Unitedstates/unitedstates1.xml: HTTPError 404
+xml US https://raw.githubusercontent.com/globetvapp/epg/main/Unitedstates/unitedstates2.xml: HTTPError 404
+xml US https://raw.githubusercontent.com/globetvapp/epg/main/Unitedstates/unitedstates3.xml: HTTPError 404
+xml FR https://iptv-epg.org/files/epg-fr.xml.gz: 0 casados, +0
+xml FR https://epg.pw/xmltv/epg_FR.xml.gz: 2 casados, +0
+xml FR https://www.open-epg.com/files/france1.xml.gz: HTTPError 404
+xml FR https://www.open-epg.com/files/france2.xml.gz: HTTPError 404
+xml FR https://www.open-epg.com/files/france3.xml.gz: HTTPError 404
+xml FR https://www.open-epg.com/files/france4.xml.gz: HTTPError 404
+xml FR https://raw.githubusercontent.com/globetvapp/epg/main/France/france1.xml: HTTPError 404
+xml FR https://raw.githubusercontent.com/globetvapp/epg/main/France/france2.xml: HTTPError 404
+xml FR https://raw.githubusercontent.com/globetvapp/epg/main/France/france3.xml: HTTPError 404
+xml CA https://iptv-epg.org/files/epg-ca.xml.gz: 0 casados, +0
+xml CA https://epg.pw/xmltv/epg_CA.xml.gz: 16 casados, +0
+xml CA https://www.open-epg.com/files/canada1.xml.gz: HTTPError 404
+xml CA https://www.open-epg.com/files/canada2.xml.gz: HTTPError 404
+xml CA https://www.open-epg.com/files/canada3.xml.gz: HTTPError 404
+xml CA https://www.open-epg.com/files/canada4.xml.gz: HTTPError 404
+xml CA https://raw.githubusercontent.com/globetvapp/epg/main/Canada/canada1.xml: HTTPError 404
+xml CA https://raw.githubusercontent.com/globetvapp/epg/main/Canada/canada2.xml: HTTPError 404
+xml CA https://raw.githubusercontent.com/globetvapp/epg/main/Canada/canada3.xml: HTTPError 404
+xml AF https://iptv-epg.org/files/epg-af.xml.gz: 0 casados, +0
+xml AF https://epg.pw/xmltv/epg_AF.xml.gz: HTTPError 404
+xml AG https://iptv-epg.org/files/epg-ag.xml.gz: 0 casados, +0
+xml AG https://epg.pw/xmltv/epg_AG.xml.gz: HTTPError 404
+xml BI https://iptv-epg.org/files/epg-bi.xml.gz: 0 casados, +0
+xml BI https://epg.pw/xmltv/epg_BI.xml.gz: HTTPError 404
+xml KE https://iptv-epg.org/files/epg-ke.xml.gz: 0 casados, +0
+xml KE https://epg.pw/xmltv/epg_KE.xml.gz: HTTPError 404
+xml KZ https://iptv-epg.org/files/epg-kz.xml.gz: 0 casados, +0
+xml KZ https://epg.pw/xmltv/epg_KZ.xml.gz: HTTPError 404
+xml LC https://iptv-epg.org/files/epg-lc.xml.gz: 0 casados, +0
+xml LC https://epg.pw/xmltv/epg_LC.xml.gz: HTTPError 404
+xml NG https://iptv-epg.org/files/epg-ng.xml.gz: 0 casados, +0
+xml NG https://epg.pw/xmltv/epg_NG.xml.gz: HTTPError 404
+xml PS https://iptv-epg.org/files/epg-ps.xml.gz: 0 casados, +0
+xml PS https://epg.pw/xmltv/epg_PS.xml.gz: HTTPError 404
+xml RW https://iptv-epg.org/files/epg-rw.xml.gz: 0 casados, +0
+xml RW https://epg.pw/xmltv/epg_RW.xml.gz: HTTPError 404
+xml UG https://iptv-epg.org/files/epg-ug.xml.gz: 0 casados, +0
+xml UG https://epg.pw/xmltv/epg_UG.xml.gz: HTTPError 404
+xml BE https://iptv-epg.org/files/epg-be.xml.gz: 0 casados, +0
+xml BE https://epg.pw/xmltv/epg_BE.xml.gz: HTTPError 404
+xml BE https://www.open-epg.com/files/belgium1.xml.gz: HTTPError 404
+xml BE https://www.open-epg.com/files/belgium2.xml.gz: HTTPError 404
+xml BE https://www.open-epg.com/files/belgium3.xml.gz: HTTPError 404
+xml BE https://www.open-epg.com/files/belgium4.xml.gz: HTTPError 404
+xml BE https://raw.githubusercontent.com/globetvapp/epg/main/Belgium/belgium1.xml: HTTPError 404
+xml BE https://raw.githubusercontent.com/globetvapp/epg/main/Belgium/belgium2.xml: HTTPError 404
+xml BE https://raw.githubusercontent.com/globetvapp/epg/main/Belgium/belgium3.xml: HTTPError 404
+xml BJ https://iptv-epg.org/files/epg-bj.xml.gz: 0 casados, +0
+xml BJ https://epg.pw/xmltv/epg_BJ.xml.gz: HTTPError 404
+xml CM https://iptv-epg.org/files/epg-cm.xml.gz: 0 casados, +0
+xml CM https://epg.pw/xmltv/epg_CM.xml.gz: HTTPError 404
+xml MC https://iptv-epg.org/files/epg-mc.xml.gz: 0 casados, +0
+xml MC https://epg.pw/xmltv/epg_MC.xml.gz: HTTPError 404
+xml MQ https://iptv-epg.org/files/epg-mq.xml.gz: 0 casados, +0
+xml MQ https://epg.pw/xmltv/epg_MQ.xml.gz: HTTPError 404
+xml TD https://iptv-epg.org/files/epg-td.xml.gz: 0 casados, +0
+xml TD https://epg.pw/xmltv/epg_TD.xml.gz: HTTPError 404
+xml IT https://iptv-epg.org/files/epg-it.xml.gz: 0 casados, +0
+xml IT https://epg.pw/xmltv/epg_IT.xml.gz: HTTPError 404
+xml IT https://www.open-epg.com/files/italy1.xml.gz: HTTPError 404
+xml IT https://www.open-epg.com/files/italy2.xml.gz: HTTPError 404
+xml IT https://www.open-epg.com/files/italy3.xml.gz: HTTPError 404
+xml IT https://www.open-epg.com/files/italy4.xml.gz: HTTPError 404
+xml IT https://raw.githubusercontent.com/globetvapp/epg/main/Italy/italy1.xml: HTTPError 404
+xml IT https://raw.githubusercontent.com/globetvapp/epg/main/Italy/italy2.xml: HTTPError 404
+xml IT https://raw.githubusercontent.com/globetvapp/epg/main/Italy/italy3.xml: HTTPError 404
+xml DE https://iptv-epg.org/files/epg-de.xml.gz: 0 casados, +0
+xml DE https://epg.pw/xmltv/epg_DE.xml.gz: 1 casados, +0
+xml DE https://www.open-epg.com/files/germany1.xml.gz: HTTPError 404
+xml DE https://www.open-epg.com/files/germany2.xml.gz: HTTPError 404
+xml DE https://www.open-epg.com/files/germany3.xml.gz: HTTPError 404
+xml DE https://www.open-epg.com/files/germany4.xml.gz: HTTPError 404
+xml DE https://raw.githubusercontent.com/globetvapp/epg/main/Germany/germany1.xml: HTTPError 404
+xml DE https://raw.githubusercontent.com/globetvapp/epg/main/Germany/germany2.xml: HTTPError 404
+xml DE https://raw.githubusercontent.com/globetvapp/epg/main/Germany/germany3.xml: HTTPError 404
+xml LU https://iptv-epg.org/files/epg-lu.xml.gz: 0 casados, +0
+xml LU https://epg.pw/xmltv/epg_LU.xml.gz: HTTPError 404
+xml AT https://iptv-epg.org/files/epg-at.xml.gz: 0 casados, +0
+xml AT https://epg.pw/xmltv/epg_AT.xml.gz: HTTPError 404
+xml AT https://www.open-epg.com/files/austria1.xml.gz: HTTPError 404
+xml AT https://www.open-epg.com/files/austria2.xml.gz: HTTPError 404
+xml AT https://www.open-epg.com/files/austria3.xml.gz: HTTPError 404
+xml AT https://www.open-epg.com/files/austria4.xml.gz: HTTPError 404
+xml AT https://raw.githubusercontent.com/globetvapp/epg/main/Austria/austria1.xml: HTTPError 404
+xml AT https://raw.githubusercontent.com/globetvapp/epg/main/Austria/austria2.xml: HTTPError 404
+xml AT https://raw.githubusercontent.com/globetvapp/epg/main/Austria/austria3.xml: HTTPError 404
+xml KR https://iptv-epg.org/files/epg-kr.xml.gz: 0 casados, +0
+xml KR https://epg.pw/xmltv/epg_KR.xml.gz: 0 casados, +0
+xml KR https://www.open-epg.com/files/southkorea1.xml.gz: HTTPError 404
+xml KR https://www.open-epg.com/files/southkorea2.xml.gz: HTTPError 404
+xml KR https://www.open-epg.com/files/southkorea3.xml.gz: HTTPError 404
+xml KR https://www.open-epg.com/files/southkorea4.xml.gz: HTTPError 404
+xml KR https://raw.githubusercontent.com/globetvapp/epg/main/Southkorea/southkorea1.xml: HTTPError 404
+xml KR https://raw.githubusercontent.com/globetvapp/epg/main/Southkorea/southkorea2.xml: HTTPError 404
+xml KR https://raw.githubusercontent.com/globetvapp/epg/main/Southkorea/southkorea3.xml: HTTPError 404
+xml CN https://iptv-epg.org/files/epg-cn.xml.gz: 0 casados, +0
+xml CN https://epg.pw/xmltv/epg_CN.xml.gz: 5 casados, +1
+xml CN https://www.open-epg.com/files/china1.xml.gz: HTTPError 404
+xml CN https://www.open-epg.com/files/china2.xml.gz: HTTPError 404
+xml CN https://www.open-epg.com/files/china3.xml.gz: HTTPError 404
+xml CN https://www.open-epg.com/files/china4.xml.gz: HTTPError 404
+xml CN https://raw.githubusercontent.com/globetvapp/epg/main/China/china1.xml: HTTPError 404
+xml CN https://raw.githubusercontent.com/globetvapp/epg/main/China/china2.xml: HTTPError 404
+xml CN https://raw.githubusercontent.com/globetvapp/epg/main/China/china3.xml: HTTPError 404
+xml HK https://iptv-epg.org/files/epg-hk.xml.gz: 0 casados, +0
+xml HK https://epg.pw/xmltv/epg_HK.xml.gz: 0 casados, +0
+xml HK https://www.open-epg.com/files/hongkong1.xml.gz: HTTPError 404
+xml HK https://www.open-epg.com/files/hongkong2.xml.gz: HTTPError 404
+xml HK https://www.open-epg.com/files/hongkong3.xml.gz: HTTPError 404
+xml HK https://www.open-epg.com/files/hongkong4.xml.gz: HTTPError 404
+xml HK https://raw.githubusercontent.com/globetvapp/epg/main/Hongkong/hongkong1.xml: HTTPError 404
+xml HK https://raw.githubusercontent.com/globetvapp/epg/main/Hongkong/hongkong2.xml: HTTPError 404
+xml HK https://raw.githubusercontent.com/globetvapp/epg/main/Hongkong/hongkong3.xml: HTTPError 404
+xml NL https://iptv-epg.org/files/epg-nl.xml.gz: 0 casados, +0
+xml NL https://epg.pw/xmltv/epg_NL.xml.gz: HTTPError 404
+xml NL https://www.open-epg.com/files/netherlands1.xml.gz: HTTPError 404
+xml NL https://www.open-epg.com/files/netherlands2.xml.gz: HTTPError 404
+xml NL https://www.open-epg.com/files/netherlands3.xml.gz: HTTPError 404
+xml NL https://www.open-epg.com/files/netherlands4.xml.gz: HTTPError 404
+xml NL https://raw.githubusercontent.com/globetvapp/epg/main/Netherlands/netherlands1.xml: HTTPError 404
+xml NL https://raw.githubusercontent.com/globetvapp/epg/main/Netherlands/netherlands2.xml: HTTPError 404
+xml NL https://raw.githubusercontent.com/globetvapp/epg/main/Netherlands/netherlands3.xml: HTTPError 404
+xml PL https://iptv-epg.org/files/epg-pl.xml.gz: 0 casados, +0
+xml PL https://epg.pw/xmltv/epg_PL.xml.gz: HTTPError 404
+xml PL https://www.open-epg.com/files/poland1.xml.gz: HTTPError 404
+xml PL https://www.open-epg.com/files/poland2.xml.gz: HTTPError 404
+xml PL https://www.open-epg.com/files/poland3.xml.gz: HTTPError 404
+xml PL https://www.open-epg.com/files/poland4.xml.gz: HTTPError 404
+xml PL https://raw.githubusercontent.com/globetvapp/epg/main/Poland/poland1.xml: HTTPError 404
+xml PL https://raw.githubusercontent.com/globetvapp/epg/main/Poland/poland2.xml: HTTPError 404
+xml PL https://raw.githubusercontent.com/globetvapp/epg/main/Poland/poland3.xml: HTTPError 404
+xml FO https://iptv-epg.org/files/epg-fo.xml.gz: HTTPError 404
+xml FO https://epg.pw/xmltv/epg_FO.xml.gz: HTTPError 404
+xml FI https://iptv-epg.org/files/epg-fi.xml.gz: 0 casados, +0
+xml FI https://epg.pw/xmltv/epg_FI.xml.gz: HTTPError 404
+xml FI https://www.open-epg.com/files/finland1.xml.gz: HTTPError 404
+xml FI https://www.open-epg.com/files/finland2.xml.gz: HTTPError 404
+xml FI https://www.open-epg.com/files/finland3.xml.gz: HTTPError 404
+xml FI https://www.open-epg.com/files/finland4.xml.gz: HTTPError 404
+xml FI https://raw.githubusercontent.com/globetvapp/epg/main/Finland/finland1.xml: HTTPError 404
+xml FI https://raw.githubusercontent.com/globetvapp/epg/main/Finland/finland2.xml: HTTPError 404
+xml FI https://raw.githubusercontent.com/globetvapp/epg/main/Finland/finland3.xml: HTTPError 404
+xml SA https://iptv-epg.org/files/epg-sa.xml.gz: 0 casados, +0
+xml SA https://epg.pw/xmltv/epg_SA.xml.gz: HTTPError 404
+xml SA https://www.open-epg.com/files/saudiarabia1.xml.gz: HTTPError 404
+xml SA https://www.open-epg.com/files/saudiarabia2.xml.gz: HTTPError 404
+xml SA https://www.open-epg.com/files/saudiarabia3.xml.gz: HTTPError 404
+xml SA https://www.open-epg.com/files/saudiarabia4.xml.gz: HTTPError 404
+xml SA https://raw.githubusercontent.com/globetvapp/epg/main/Saudiarabia/saudiarabia1.xml: HTTPError 404
+xml SA https://raw.githubusercontent.com/globetvapp/epg/main/Saudiarabia/saudiarabia2.xml: HTTPError 404
+xml SA https://raw.githubusercontent.com/globetvapp/epg/main/Saudiarabia/saudiarabia3.xml: HTTPError 404
+xml QA https://iptv-epg.org/files/epg-qa.xml.gz: 0 casados, +0
+xml QA https://epg.pw/xmltv/epg_QA.xml.gz: HTTPError 404
+xml EG https://iptv-epg.org/files/epg-eg.xml.gz: 0 casados, +0
+xml EG https://epg.pw/xmltv/epg_EG.xml.gz: HTTPError 404
+xml EG https://www.open-epg.com/files/egypt1.xml.gz: HTTPError 404
+xml EG https://www.open-epg.com/files/egypt2.xml.gz: HTTPError 404
+xml EG https://www.open-epg.com/files/egypt3.xml.gz: HTTPError 404
+xml EG https://www.open-epg.com/files/egypt4.xml.gz: HTTPError 404
+xml EG https://raw.githubusercontent.com/globetvapp/epg/main/Egypt/egypt1.xml: HTTPError 404
+xml EG https://raw.githubusercontent.com/globetvapp/epg/main/Egypt/egypt2.xml: HTTPError 404
+xml EG https://raw.githubusercontent.com/globetvapp/epg/main/Egypt/egypt3.xml: HTTPError 404
+xml IQ https://iptv-epg.org/files/epg-iq.xml.gz: 0 casados, +0
+xml IQ https://epg.pw/xmltv/epg_IQ.xml.gz: HTTPError 404
+xml IR https://iptv-epg.org/files/epg-ir.xml.gz: 0 casados, +0
+xml IR https://epg.pw/xmltv/epg_IR.xml.gz: HTTPError 404
+xml JO https://iptv-epg.org/files/epg-jo.xml.gz: 0 casados, +0
+xml JO https://epg.pw/xmltv/epg_JO.xml.gz: HTTPError 404
+xml LB https://iptv-epg.org/files/epg-lb.xml.gz: 0 casados, +0
+xml LB https://epg.pw/xmltv/epg_LB.xml.gz: HTTPError 404
+xml RU https://iptv-epg.org/files/epg-ru.xml.gz: 0 casados, +0
+xml RU https://epg.pw/xmltv/epg_RU.xml.gz: 2 casados, +2
+xml RU https://www.open-epg.com/files/russia1.xml.gz: HTTPError 404
+xml RU https://www.open-epg.com/files/russia2.xml.gz: HTTPError 404
+xml RU https://www.open-epg.com/files/russia3.xml.gz: HTTPError 404
+xml RU https://www.open-epg.com/files/russia4.xml.gz: HTTPError 404
+xml RU https://raw.githubusercontent.com/globetvapp/epg/main/Russia/russia1.xml: HTTPError 404
+xml RU https://raw.githubusercontent.com/globetvapp/epg/main/Russia/russia2.xml: HTTPError 404
+xml RU https://raw.githubusercontent.com/globetvapp/epg/main/Russia/russia3.xml: HTTPError 404
+xml BY https://iptv-epg.org/files/epg-by.xml.gz: 0 casados, +0
+xml BY https://epg.pw/xmltv/epg_BY.xml.gz: HTTPError 404
+xml TR https://iptv-epg.org/files/epg-tr.xml.gz: 0 casados, +0
+xml TR https://epg.pw/xmltv/epg_TR.xml.gz: HTTPError 404
+xml TR https://www.open-epg.com/files/turkey1.xml.gz: HTTPError 404
+xml TR https://www.open-epg.com/files/turkey2.xml.gz: HTTPError 404
+xml TR https://www.open-epg.com/files/turkey3.xml.gz: HTTPError 404
+xml TR https://www.open-epg.com/files/turkey4.xml.gz: HTTPError 404
+xml TR https://raw.githubusercontent.com/globetvapp/epg/main/Turkey/turkey1.xml: HTTPError 404
+xml TR https://raw.githubusercontent.com/globetvapp/epg/main/Turkey/turkey2.xml: HTTPError 404
+xml TR https://raw.githubusercontent.com/globetvapp/epg/main/Turkey/turkey3.xml: HTTPError 404
+xml UA https://iptv-epg.org/files/epg-ua.xml.gz: 0 casados, +0
+xml UA https://epg.pw/xmltv/epg_UA.xml.gz: HTTPError 404
+xml UA https://www.open-epg.com/files/ukraine1.xml.gz: HTTPError 404
+xml UA https://www.open-epg.com/files/ukraine2.xml.gz: HTTPError 404
+xml UA https://www.open-epg.com/files/ukraine3.xml.gz: HTTPError 404
+xml UA https://www.open-epg.com/files/ukraine4.xml.gz: HTTPError 404
+xml UA https://raw.githubusercontent.com/globetvapp/epg/main/Ukraine/ukraine1.xml: HTTPError 404
+xml UA https://raw.githubusercontent.com/globetvapp/epg/main/Ukraine/ukraine2.xml: HTTPError 404
+xml UA https://raw.githubusercontent.com/globetvapp/epg/main/Ukraine/ukraine3.xml: HTTPError 404
+xml CY https://iptv-epg.org/files/epg-cy.xml.gz: 0 casados, +0
+xml CY https://epg.pw/xmltv/epg_CY.xml.gz: HTTPError 404
+xml CY https://www.open-epg.com/files/cyprus1.xml.gz: HTTPError 404
+xml CY https://www.open-epg.com/files/cyprus2.xml.gz: HTTPError 404
+xml CY https://www.open-epg.com/files/cyprus3.xml.gz: HTTPError 404
+xml CY https://www.open-epg.com/files/cyprus4.xml.gz: HTTPError 404
+xml CY https://raw.githubusercontent.com/globetvapp/epg/main/Cyprus/cyprus1.xml: HTTPError 404
+xml CY https://raw.githubusercontent.com/globetvapp/epg/main/Cyprus/cyprus2.xml: HTTPError 404
+xml CY https://raw.githubusercontent.com/globetvapp/epg/main/Cyprus/cyprus3.xml: HTTPError 404
+xml GR https://iptv-epg.org/files/epg-gr.xml.gz: 0 casados, +0
+xml GR https://epg.pw/xmltv/epg_GR.xml.gz: HTTPError 404
+xml GR https://www.open-epg.com/files/greece1.xml.gz: HTTPError 404
+xml GR https://www.open-epg.com/files/greece2.xml.gz: HTTPError 404
+xml GR https://www.open-epg.com/files/greece3.xml.gz: HTTPError 404
+xml GR https://www.open-epg.com/files/greece4.xml.gz: HTTPError 404
+xml GR https://raw.githubusercontent.com/globetvapp/epg/main/Greece/greece1.xml: HTTPError 404
+xml GR https://raw.githubusercontent.com/globetvapp/epg/main/Greece/greece2.xml: HTTPError 404
+xml GR https://raw.githubusercontent.com/globetvapp/epg/main/Greece/greece3.xml: HTTPError 404
+xml MD https://iptv-epg.org/files/epg-md.xml.gz: 0 casados, +0
+xml MD https://epg.pw/xmltv/epg_MD.xml.gz: HTTPError 404
+xml RO https://iptv-epg.org/files/epg-ro.xml.gz: 0 casados, +0
+xml RO https://epg.pw/xmltv/epg_RO.xml.gz: HTTPError 404
+xml RO https://www.open-epg.com/files/romania1.xml.gz: HTTPError 404
+xml RO https://www.open-epg.com/files/romania2.xml.gz: HTTPError 404
+xml RO https://www.open-epg.com/files/romania3.xml.gz: HTTPError 404
+xml RO https://www.open-epg.com/files/romania4.xml.gz: HTTPError 404
+xml RO https://raw.githubusercontent.com/globetvapp/epg/main/Romania/romania1.xml: HTTPError 404
+xml RO https://raw.githubusercontent.com/globetvapp/epg/main/Romania/romania2.xml: HTTPError 404
+xml RO https://raw.githubusercontent.com/globetvapp/epg/main/Romania/romania3.xml: HTTPError 404
+xml HU https://iptv-epg.org/files/epg-hu.xml.gz: 0 casados, +0
+xml HU https://epg.pw/xmltv/epg_HU.xml.gz: HTTPError 404
+xml HU https://www.open-epg.com/files/hungary1.xml.gz: HTTPError 404
+xml HU https://www.open-epg.com/files/hungary2.xml.gz: HTTPError 404
+xml HU https://www.open-epg.com/files/hungary3.xml.gz: HTTPError 404
+xml HU https://www.open-epg.com/files/hungary4.xml.gz: HTTPError 404
+xml HU https://raw.githubusercontent.com/globetvapp/epg/main/Hungary/hungary1.xml: HTTPError 404
+xml HU https://raw.githubusercontent.com/globetvapp/epg/main/Hungary/hungary2.xml: HTTPError 404
+xml HU https://raw.githubusercontent.com/globetvapp/epg/main/Hungary/hungary3.xml: HTTPError 404
+xml CZ https://iptv-epg.org/files/epg-cz.xml.gz: 0 casados, +0
+xml CZ https://epg.pw/xmltv/epg_CZ.xml.gz: HTTPError 404
+xml CZ https://www.open-epg.com/files/czech1.xml.gz: HTTPError 404
+xml CZ https://www.open-epg.com/files/czech2.xml.gz: HTTPError 404
+xml CZ https://www.open-epg.com/files/czech3.xml.gz: HTTPError 404
+xml CZ https://www.open-epg.com/files/czech4.xml.gz: HTTPError 404
+xml CZ https://raw.githubusercontent.com/globetvapp/epg/main/Czech/czech1.xml: HTTPError 404
+xml CZ https://raw.githubusercontent.com/globetvapp/epg/main/Czech/czech2.xml: HTTPError 404
+xml CZ https://raw.githubusercontent.com/globetvapp/epg/main/Czech/czech3.xml: HTTPError 404
+xml SK https://iptv-epg.org/files/epg-sk.xml.gz: 0 casados, +0
+xml SK https://epg.pw/xmltv/epg_SK.xml.gz: HTTPError 404
+xml SK https://www.open-epg.com/files/slovakia1.xml.gz: HTTPError 404
+xml SK https://www.open-epg.com/files/slovakia2.xml.gz: HTTPError 404
+xml SK https://www.open-epg.com/files/slovakia3.xml.gz: HTTPError 404
+xml SK https://www.open-epg.com/files/slovakia4.xml.gz: HTTPError 404
+xml SK https://raw.githubusercontent.com/globetvapp/epg/main/Slovakia/slovakia1.xml: HTTPError 404
+xml SK https://raw.githubusercontent.com/globetvapp/epg/main/Slovakia/slovakia2.xml: HTTPError 404
+xml SK https://raw.githubusercontent.com/globetvapp/epg/main/Slovakia/slovakia3.xml: HTTPError 404
+xml IL https://iptv-epg.org/files/epg-il.xml.gz: 0 casados, +0
+xml IL https://epg.pw/xmltv/epg_IL.xml.gz: HTTPError 404
+xml IL https://www.open-epg.com/files/israel1.xml.gz: HTTPError 404
+xml IL https://www.open-epg.com/files/israel2.xml.gz: HTTPError 404
+xml IL https://www.open-epg.com/files/israel3.xml.gz: HTTPError 404
+xml IL https://www.open-epg.com/files/israel4.xml.gz: HTTPError 404
+xml IL https://raw.githubusercontent.com/globetvapp/epg/main/Israel/israel1.xml: HTTPError 404
+xml IL https://raw.githubusercontent.com/globetvapp/epg/main/Israel/israel2.xml: HTTPError 404
+xml IL https://raw.githubusercontent.com/globetvapp/epg/main/Israel/israel3.xml: HTTPError 404
+xml BA https://iptv-epg.org/files/epg-ba.xml.gz: 0 casados, +0
+xml BA https://epg.pw/xmltv/epg_BA.xml.gz: HTTPError 404
+xml BA https://www.open-epg.com/files/bosnia1.xml.gz: HTTPError 404
+xml BA https://www.open-epg.com/files/bosnia2.xml.gz: HTTPError 404
+xml BA https://www.open-epg.com/files/bosnia3.xml.gz: HTTPError 404
+xml BA https://www.open-epg.com/files/bosnia4.xml.gz: HTTPError 404
+xml BA https://raw.githubusercontent.com/globetvapp/epg/main/Bosnia/bosnia1.xml: HTTPError 404
+xml BA https://raw.githubusercontent.com/globetvapp/epg/main/Bosnia/bosnia2.xml: HTTPError 404
+xml BA https://raw.githubusercontent.com/globetvapp/epg/main/Bosnia/bosnia3.xml: HTTPError 404
+xml ME https://iptv-epg.org/files/epg-me.xml.gz: 0 casados, +0
+xml ME https://epg.pw/xmltv/epg_ME.xml.gz: HTTPError 404
+xml RS https://iptv-epg.org/files/epg-rs.xml.gz: 0 casados, +0
+xml RS https://epg.pw/xmltv/epg_RS.xml.gz: HTTPError 404
+xml RS https://www.open-epg.com/files/serbia1.xml.gz: HTTPError 404
+xml RS https://www.open-epg.com/files/serbia2.xml.gz: HTTPError 404
+xml RS https://www.open-epg.com/files/serbia3.xml.gz: HTTPError 404
+xml RS https://www.open-epg.com/files/serbia4.xml.gz: HTTPError 404
+xml RS https://raw.githubusercontent.com/globetvapp/epg/main/Serbia/serbia1.xml: HTTPError 404
+xml RS https://raw.githubusercontent.com/globetvapp/epg/main/Serbia/serbia2.xml: HTTPError 404
+xml RS https://raw.githubusercontent.com/globetvapp/epg/main/Serbia/serbia3.xml: HTTPError 404
+xml HR https://iptv-epg.org/files/epg-hr.xml.gz: 0 casados, +0
+xml HR https://epg.pw/xmltv/epg_HR.xml.gz: HTTPError 404
+xml HR https://www.open-epg.com/files/croatia1.xml.gz: HTTPError 404
+xml HR https://www.open-epg.com/files/croatia2.xml.gz: HTTPError 404
+xml HR https://www.open-epg.com/files/croatia3.xml.gz: HTTPError 404
+xml HR https://www.open-epg.com/files/croatia4.xml.gz: HTTPError 404
+xml HR https://raw.githubusercontent.com/globetvapp/epg/main/Croatia/croatia1.xml: HTTPError 404
+xml HR https://raw.githubusercontent.com/globetvapp/epg/main/Croatia/croatia2.xml: HTTPError 404
+xml HR https://raw.githubusercontent.com/globetvapp/epg/main/Croatia/croatia3.xml: HTTPError 404
+xml MK https://iptv-epg.org/files/epg-mk.xml.gz: 0 casados, +0
+xml MK https://epg.pw/xmltv/epg_MK.xml.gz: HTTPError 404
+xml MK https://www.open-epg.com/files/macedonia1.xml.gz: HTTPError 404
+xml MK https://www.open-epg.com/files/macedonia2.xml.gz: HTTPError 404
+xml MK https://www.open-epg.com/files/macedonia3.xml.gz: HTTPError 404
+xml MK https://www.open-epg.com/files/macedonia4.xml.gz: HTTPError 404
+xml MK https://raw.githubusercontent.com/globetvapp/epg/main/Macedonia/macedonia1.xml: HTTPError 404
+xml MK https://raw.githubusercontent.com/globetvapp/epg/main/Macedonia/macedonia2.xml: HTTPError 404
+xml MK https://raw.githubusercontent.com/globetvapp/epg/main/Macedonia/macedonia3.xml: HTTPError 404
+xml AL https://iptv-epg.org/files/epg-al.xml.gz: 0 casados, +0
+xml AL https://epg.pw/xmltv/epg_AL.xml.gz: HTTPError 404
+xml AL https://www.open-epg.com/files/albania1.xml.gz: HTTPError 404
+xml AL https://www.open-epg.com/files/albania2.xml.gz: HTTPError 404
+xml AL https://www.open-epg.com/files/albania3.xml.gz: HTTPError 404
+xml AL https://www.open-epg.com/files/albania4.xml.gz: HTTPError 404
+xml AL https://raw.githubusercontent.com/globetvapp/epg/main/Albania/albania1.xml: HTTPError 404
+xml AL https://raw.githubusercontent.com/globetvapp/epg/main/Albania/albania2.xml: HTTPError 404
+xml AL https://raw.githubusercontent.com/globetvapp/epg/main/Albania/albania3.xml: HTTPError 404
+xml XK https://iptv-epg.org/files/epg-xk.xml.gz: 0 casados, +0
+xml XK https://epg.pw/xmltv/epg_XK.xml.gz: HTTPError 404
+xml BG https://iptv-epg.org/files/epg-bg.xml.gz: 0 casados, +0
+xml BG https://epg.pw/xmltv/epg_BG.xml.gz: HTTPError 404
+xml BG https://www.open-epg.com/files/bulgaria1.xml.gz: HTTPError 404
+xml BG https://www.open-epg.com/files/bulgaria2.xml.gz: HTTPError 404
+xml BG https://www.open-epg.com/files/bulgaria3.xml.gz: HTTPError 404
+xml BG https://www.open-epg.com/files/bulgaria4.xml.gz: HTTPError 404
+xml BG https://raw.githubusercontent.com/globetvapp/epg/main/Bulgaria/bulgaria1.xml: HTTPError 404
+xml BG https://raw.githubusercontent.com/globetvapp/epg/main/Bulgaria/bulgaria2.xml: HTTPError 404
+xml BG https://raw.githubusercontent.com/globetvapp/epg/main/Bulgaria/bulgaria3.xml: HTTPError 404
+xml EE https://iptv-epg.org/files/epg-ee.xml.gz: 0 casados, +0
+xml EE https://epg.pw/xmltv/epg_EE.xml.gz: HTTPError 404
+xml IN https://iptv-epg.org/files/epg-in.xml.gz: 0 casados, +0
+xml IN https://epg.pw/xmltv/epg_IN.xml.gz: 1 casados, +1
+xml IN https://www.open-epg.com/files/india1.xml.gz: HTTPError 404
+xml IN https://www.open-epg.com/files/india2.xml.gz: HTTPError 404
+xml IN https://www.open-epg.com/files/india3.xml.gz: HTTPError 404
+xml IN https://www.open-epg.com/files/india4.xml.gz: HTTPError 404
+xml IN https://raw.githubusercontent.com/globetvapp/epg/main/India/india1.xml: HTTPError 404
+xml IN https://raw.githubusercontent.com/globetvapp/epg/main/India/india2.xml: HTTPError 404
+xml IN https://raw.githubusercontent.com/globetvapp/epg/main/India/india3.xml: HTTPError 404
+xml BD https://iptv-epg.org/files/epg-bd.xml.gz: 0 casados, +0
+xml BD https://epg.pw/xmltv/epg_BD.xml.gz: HTTPError 404
+xml UK https://iptv-epg.org/files/epg-gb.xml.gz: HTTPError 404
+xml UK https://epg.pw/xmltv/epg_GB.xml.gz: 3 casados, +2
+xml UK https://www.open-epg.com/files/unitedkingdom1.xml.gz: HTTPError 404
+xml UK https://www.open-epg.com/files/unitedkingdom2.xml.gz: HTTPError 404
+xml UK https://www.open-epg.com/files/unitedkingdom3.xml.gz: HTTPError 404
+xml UK https://www.open-epg.com/files/unitedkingdom4.xml.gz: HTTPError 404
+xml UK https://raw.githubusercontent.com/globetvapp/epg/main/Unitedkingdom/unitedkingdom1.xml: HTTPError 404
+xml UK https://raw.githubusercontent.com/globetvapp/epg/main/Unitedkingdom/unitedkingdom2.xml: HTTPError 404
+xml UK https://raw.githubusercontent.com/globetvapp/epg/main/Unitedkingdom/unitedkingdom3.xml: HTTPError 404
+xml NP https://iptv-epg.org/files/epg-np.xml.gz: HTTPError 404
+xml NP https://epg.pw/xmltv/epg_NP.xml.gz: HTTPError 404
+xml VN https://iptv-epg.org/files/epg-vn.xml.gz: 0 casados, +0
+xml VN https://epg.pw/xmltv/epg_VN.xml.gz: 0 casados, +0
+xml VN https://www.open-epg.com/files/vietnam1.xml.gz: HTTPError 404
+xml VN https://www.open-epg.com/files/vietnam2.xml.gz: HTTPError 404
+xml VN https://www.open-epg.com/files/vietnam3.xml.gz: HTTPError 404
+xml VN https://www.open-epg.com/files/vietnam4.xml.gz: HTTPError 404
+xml VN https://raw.githubusercontent.com/globetvapp/epg/main/Vietnam/vietnam1.xml: HTTPError 404
+xml VN https://raw.githubusercontent.com/globetvapp/epg/main/Vietnam/vietnam2.xml: HTTPError 404
+xml VN https://raw.githubusercontent.com/globetvapp/epg/main/Vietnam/vietnam3.xml: HTTPError 404
+xml ID https://iptv-epg.org/files/epg-id.xml.gz: 0 casados, +0
+xml ID https://epg.pw/xmltv/epg_ID.xml.gz: 2 casados, +0
+xml ID https://www.open-epg.com/files/indonesia1.xml.gz: HTTPError 404
+xml ID https://www.open-epg.com/files/indonesia2.xml.gz: HTTPError 404
+xml ID https://www.open-epg.com/files/indonesia3.xml.gz: HTTPError 404
+xml ID https://www.open-epg.com/files/indonesia4.xml.gz: HTTPError 404
+xml ID https://raw.githubusercontent.com/globetvapp/epg/main/Indonesia/indonesia1.xml: HTTPError 404
+xml ID https://raw.githubusercontent.com/globetvapp/epg/main/Indonesia/indonesia2.xml: HTTPError 404
+xml ID https://raw.githubusercontent.com/globetvapp/epg/main/Indonesia/indonesia3.xml: HTTPError 404
+xml TH https://iptv-epg.org/files/epg-th.xml.gz: 0 casados, +0
+xml TH https://epg.pw/xmltv/epg_TH.xml.gz: 0 casados, +0
+xml TH https://www.open-epg.com/files/thailand1.xml.gz: HTTPError 404
+xml TH https://www.open-epg.com/files/thailand2.xml.gz: HTTPError 404
+xml TH https://www.open-epg.com/files/thailand3.xml.gz: HTTPError 404
+xml TH https://www.open-epg.com/files/thailand4.xml.gz: HTTPError 404
+xml TH https://raw.githubusercontent.com/globetvapp/epg/main/Thailand/thailand1.xml: HTTPError 404
+xml TH https://raw.githubusercontent.com/globetvapp/epg/main/Thailand/thailand2.xml: HTTPError 404
+xml TH https://raw.githubusercontent.com/globetvapp/epg/main/Thailand/thailand3.xml: HTTPError 404
+xml KH https://iptv-epg.org/files/epg-kh.xml.gz: 0 casados, +0
+xml KH https://epg.pw/xmltv/epg_KH.xml.gz: HTTPError 404
+xml PH https://iptv-epg.org/files/epg-ph.xml.gz: 0 casados, +0
+xml PH https://epg.pw/xmltv/epg_PH.xml.gz: 0 casados, +0
+xml PH https://www.open-epg.com/files/philippines1.xml.gz: HTTPError 404
+xml PH https://www.open-epg.com/files/philippines2.xml.gz: HTTPError 404
+xml PH https://www.open-epg.com/files/philippines3.xml.gz: HTTPError 404
+xml PH https://www.open-epg.com/files/philippines4.xml.gz: HTTPError 404
+xml PH https://raw.githubusercontent.com/globetvapp/epg/main/Philippines/philippines1.xml: HTTPError 404
+xml PH https://raw.githubusercontent.com/globetvapp/epg/main/Philippines/philippines2.xml: HTTPError 404
+xml PH https://raw.githubusercontent.com/globetvapp/epg/main/Philippines/philippines3.xml: HTTPError 404
+xml GE https://iptv-epg.org/files/epg-ge.xml.gz: 0 casados, +0
+xml GE https://epg.pw/xmltv/epg_GE.xml.gz: HTTPError 404
+xml AM https://iptv-epg.org/files/epg-am.xml.gz: 0 casados, +0
+xml AM https://epg.pw/xmltv/epg_AM.xml.gz: HTTPError 404
+xml AZ https://iptv-epg.org/files/epg-az.xml.gz: 0 casados, +0
+xml AZ https://epg.pw/xmltv/epg_AZ.xml.gz: HTTPError 404
+xml TM https://iptv-epg.org/files/epg-tm.xml.gz: 0 casados, +0
+xml TM https://epg.pw/xmltv/epg_TM.xml.gz: HTTPError 404
+xml BQ https://iptv-epg.org/files/epg-bq.xml.gz: HTTPError 404
+xml BQ https://epg.pw/xmltv/epg_BQ.xml.gz: HTTPError 404
+xml LK https://iptv-epg.org/files/epg-lk.xml.gz: HTTPError 404
+xml LK https://epg.pw/xmltv/epg_LK.xml.gz: HTTPError 404
+xml MN https://iptv-epg.org/files/epg-mn.xml.gz: 0 casados, +0
+xml MN https://epg.pw/xmltv/epg_MN.xml.gz: HTTPError 404
+xml NZ https://iptv-epg.org/files/epg-nz.xml.gz: 0 casados, +0
+xml NZ https://epg.pw/xmltv/epg_NZ.xml.gz: 0 casados, +0
+xml NZ https://www.open-epg.com/files/newzealand1.xml.gz: HTTPError 404
+xml NZ https://www.open-epg.com/files/newzealand2.xml.gz: HTTPError 404
+xml NZ https://www.open-epg.com/files/newzealand3.xml.gz: HTTPError 404
+xml NZ https://www.open-epg.com/files/newzealand4.xml.gz: HTTPError 404
+xml NZ https://raw.githubusercontent.com/globetvapp/epg/main/Newzealand/newzealand1.xml: HTTPError 404
+xml NZ https://raw.githubusercontent.com/globetvapp/epg/main/Newzealand/newzealand2.xml: HTTPError 404
+xml NZ https://raw.githubusercontent.com/globetvapp/epg/main/Newzealand/newzealand3.xml: HTTPError 404
+xml MY https://iptv-epg.org/files/epg-my.xml.gz: 0 casados, +0
+xml MY https://epg.pw/xmltv/epg_MY.xml.gz: 0 casados, +0
+xml MY https://www.open-epg.com/files/malaysia1.xml.gz: HTTPError 404
+xml MY https://www.open-epg.com/files/malaysia2.xml.gz: HTTPError 404
+xml MY https://www.open-epg.com/files/malaysia3.xml.gz: HTTPError 404
+xml MY https://www.open-epg.com/files/malaysia4.xml.gz: HTTPError 404
+xml MY https://raw.githubusercontent.com/globetvapp/epg/main/Malaysia/malaysia1.xml: HTTPError 404
+xml MY https://raw.githubusercontent.com/globetvapp/epg/main/Malaysia/malaysia2.xml: HTTPError 404
+xml MY https://raw.githubusercontent.com/globetvapp/epg/main/Malaysia/malaysia3.xml: HTTPError 404
+xml SG https://iptv-epg.org/files/epg-sg.xml.gz: 0 casados, +0
+xml SG https://epg.pw/xmltv/epg_SG.xml.gz: 0 casados, +0
+xml SG https://www.open-epg.com/files/singapore1.xml.gz: HTTPError 404
+xml SG https://www.open-epg.com/files/singapore2.xml.gz: HTTPError 404
+xml SG https://www.open-epg.com/files/singapore3.xml.gz: HTTPError 404
+xml SG https://www.open-epg.com/files/singapore4.xml.gz: HTTPError 404
+xml SG https://raw.githubusercontent.com/globetvapp/epg/main/Singapore/singapore1.xml: HTTPError 404
+xml SG https://raw.githubusercontent.com/globetvapp/epg/main/Singapore/singapore2.xml: HTTPError 404
+xml SG https://raw.githubusercontent.com/globetvapp/epg/main/Singapore/singapore3.xml: HTTPError 404
+xml SE https://iptv-epg.org/files/epg-se.xml.gz: 0 casados, +0
+xml SE https://epg.pw/xmltv/epg_SE.xml.gz: HTTPError 404
+xml SE https://www.open-epg.com/files/sweden1.xml.gz: HTTPError 404
+xml SE https://www.open-epg.com/files/sweden2.xml.gz: HTTPError 404
+xml SE https://www.open-epg.com/files/sweden3.xml.gz: HTTPError 404
+xml SE https://www.open-epg.com/files/sweden4.xml.gz: HTTPError 404
+xml SE https://raw.githubusercontent.com/globetvapp/epg/main/Sweden/sweden1.xml: HTTPError 404
+xml SE https://raw.githubusercontent.com/globetvapp/epg/main/Sweden/sweden2.xml: HTTPError 404
+xml SE https://raw.githubusercontent.com/globetvapp/epg/main/Sweden/sweden3.xml: HTTPError 404
+xml AE https://iptv-epg.org/files/epg-ae.xml.gz: 0 casados, +0
+xml AE https://epg.pw/xmltv/epg_AE.xml.gz: HTTPError 404
+xml AE https://www.open-epg.com/files/uae1.xml.gz: HTTPError 404
+xml AE https://www.open-epg.com/files/uae2.xml.gz: HTTPError 404
+xml AE https://www.open-epg.com/files/uae3.xml.gz: HTTPError 404
+xml AE https://www.open-epg.com/files/uae4.xml.gz: HTTPError 404
+xml AE https://raw.githubusercontent.com/globetvapp/epg/main/Uae/uae1.xml: HTTPError 404
+xml AE https://raw.githubusercontent.com/globetvapp/epg/main/Uae/uae2.xml: HTTPError 404
+xml AE https://raw.githubusercontent.com/globetvapp/epg/main/Uae/uae3.xml: HTTPError 404
+xml TT https://iptv-epg.org/files/epg-tt.xml.gz: 0 casados, +0
+xml TT https://epg.pw/xmltv/epg_TT.xml.gz: HTTPError 404
+xml ZA https://iptv-epg.org/files/epg-za.xml.gz: 0 casados, +0
+xml ZA https://epg.pw/xmltv/epg_ZA.xml.gz: 0 casados, +0
+xml ZA https://www.open-epg.com/files/southafrica1.xml.gz: HTTPError 404
+xml ZA https://www.open-epg.com/files/southafrica2.xml.gz: HTTPError 404
+xml ZA https://www.open-epg.com/files/southafrica3.xml.gz: HTTPError 404
+xml ZA https://www.open-epg.com/files/southafrica4.xml.gz: HTTPError 404
+xml ZA https://raw.githubusercontent.com/globetvapp/epg/main/Southafrica/southafrica1.xml: HTTPError 404
+xml ZA https://raw.githubusercontent.com/globetvapp/epg/main/Southafrica/southafrica2.xml: HTTPError 404
+xml ZA https://raw.githubusercontent.com/globetvapp/epg/main/Southafrica/southafrica3.xml: HTTPError 404
+xml GP https://iptv-epg.org/files/epg-gp.xml.gz: HTTPError 404
+xml GP https://epg.pw/xmltv/epg_GP.xml.gz: HTTPError 404
+xml TN https://iptv-epg.org/files/epg-tn.xml.gz: 0 casados, +0
+xml TN https://epg.pw/xmltv/epg_TN.xml.gz: HTTPError 404
+xml CW https://iptv-epg.org/files/epg-cw.xml.gz: 0 casados, +0
+xml CW https://epg.pw/xmltv/epg_CW.xml.gz: HTTPError 404
+xml JP https://iptv-epg.org/files/epg-jp.xml.gz: 0 casados, +0
+xml JP https://epg.pw/xmltv/epg_JP.xml.gz: 0 casados, +0
+xml JP https://www.open-epg.com/files/japan1.xml.gz: HTTPError 404
+xml JP https://www.open-epg.com/files/japan2.xml.gz: HTTPError 404
+xml JP https://www.open-epg.com/files/japan3.xml.gz: HTTPError 404
+xml JP https://www.open-epg.com/files/japan4.xml.gz: HTTPError 404
+xml JP https://raw.githubusercontent.com/globetvapp/epg/main/Japan/japan1.xml: HTTPError 404
+xml JP https://raw.githubusercontent.com/globetvapp/epg/main/Japan/japan2.xml: HTTPError 404
+xml JP https://raw.githubusercontent.com/globetvapp/epg/main/Japan/japan3.xml: HTTPError 404
+xml TG https://iptv-epg.org/files/epg-tg.xml.gz: 0 casados, +0
+xml TG https://epg.pw/xmltv/epg_TG.xml.gz: HTTPError 404
+xml CI https://iptv-epg.org/files/epg-ci.xml.gz: 0 casados, +0
+xml CI https://epg.pw/xmltv/epg_CI.xml.gz: HTTPError 404
+xml CH https://iptv-epg.org/files/epg-ch.xml.gz: 0 casados, +0
+xml CH https://epg.pw/xmltv/epg_CH.xml.gz: HTTPError 404
+xml CH https://www.open-epg.com/files/switzerland1.xml.gz: HTTPError 404
+xml CH https://www.open-epg.com/files/switzerland2.xml.gz: HTTPError 404
+xml CH https://www.open-epg.com/files/switzerland3.xml.gz: HTTPError 404
+xml CH https://www.open-epg.com/files/switzerland4.xml.gz: HTTPError 404
+xml CH https://raw.githubusercontent.com/globetvapp/epg/main/Switzerland/switzerland1.xml: HTTPError 404
+xml CH https://raw.githubusercontent.com/globetvapp/epg/main/Switzerland/switzerland2.xml: HTTPError 404
+xml CH https://raw.githubusercontent.com/globetvapp/epg/main/Switzerland/switzerland3.xml: HTTPError 404
+xml DK https://iptv-epg.org/files/epg-dk.xml.gz: 0 casados, +0
+xml DK https://epg.pw/xmltv/epg_DK.xml.gz: HTTPError 404
+xml DK https://www.open-epg.com/files/denmark1.xml.gz: HTTPError 404
+xml DK https://www.open-epg.com/files/denmark2.xml.gz: HTTPError 404
+xml DK https://www.open-epg.com/files/denmark3.xml.gz: HTTPError 404
+xml DK https://www.open-epg.com/files/denmark4.xml.gz: HTTPError 404
+xml DK https://raw.githubusercontent.com/globetvapp/epg/main/Denmark/denmark1.xml: HTTPError 404
+xml DK https://raw.githubusercontent.com/globetvapp/epg/main/Denmark/denmark2.xml: HTTPError 404
+xml DK https://raw.githubusercontent.com/globetvapp/epg/main/Denmark/denmark3.xml: HTTPError 404
+xml IS https://iptv-epg.org/files/epg-is.xml.gz: 0 casados, +0
+xml IS https://epg.pw/xmltv/epg_IS.xml.gz: HTTPError 404
+xml SY https://iptv-epg.org/files/epg-sy.xml.gz: HTTPError 404
+xml SY https://epg.pw/xmltv/epg_SY.xml.gz: HTTPError 404
+xml SD https://iptv-epg.org/files/epg-sd.xml.gz: 0 casados, +0
+xml SD https://epg.pw/xmltv/epg_SD.xml.gz: HTTPError 404
+xml PK https://iptv-epg.org/files/epg-pk.xml.gz: 0 casados, +0
+xml PK https://epg.pw/xmltv/epg_PK.xml.gz: HTTPError 404
+xml PK https://www.open-epg.com/files/pakistan1.xml.gz: HTTPError 404
+xml PK https://www.open-epg.com/files/pakistan2.xml.gz: HTTPError 404
+xml PK https://www.open-epg.com/files/pakistan3.xml.gz: HTTPError 404
+xml PK https://www.open-epg.com/files/pakistan4.xml.gz: HTTPError 404
+xml PK https://raw.githubusercontent.com/globetvapp/epg/main/Pakistan/pakistan1.xml: HTTPError 404
+xml PK https://raw.githubusercontent.com/globetvapp/epg/main/Pakistan/pakistan2.xml: HTTPError 404
+xml PK https://raw.githubusercontent.com/globetvapp/epg/main/Pakistan/pakistan3.xml: HTTPError 404
+xml GT https://iptv-epg.org/files/epg-gt.xml.gz: 0 casados, +0
+xml GT https://epg.pw/xmltv/epg_GT.xml.gz: HTTPError 404
+xml BZ https://iptv-epg.org/files/epg-bz.xml.gz: 0 casados, +0
+xml BZ https://epg.pw/xmltv/epg_BZ.xml.gz: HTTPError 404
+xml AO https://iptv-epg.org/files/epg-ao.xml.gz: 0 casados, +0
+xml AO https://epg.pw/xmltv/epg_AO.xml.gz: HTTPError 404
+xml SV https://iptv-epg.org/files/epg-sv.xml.gz: 0 casados, +0
+xml SV https://epg.pw/xmltv/epg_SV.xml.gz: HTTPError 404
+xml UY https://iptv-epg.org/files/epg-uy.xml.gz: 0 casados, +0
+xml UY https://epg.pw/xmltv/epg_UY.xml.gz: HTTPError 404
+xml UY https://www.open-epg.com/files/uruguay1.xml.gz: HTTPError 404
+xml UY https://www.open-epg.com/files/uruguay2.xml.gz: HTTPError 404
+xml UY https://www.open-epg.com/files/uruguay3.xml.gz: HTTPError 404
+xml UY https://www.open-epg.com/files/uruguay4.xml.gz: HTTPError 404
+xml UY https://raw.githubusercontent.com/globetvapp/epg/main/Uruguay/uruguay1.xml: HTTPError 404
+xml UY https://raw.githubusercontent.com/globetvapp/epg/main/Uruguay/uruguay2.xml: HTTPError 404
+xml UY https://raw.githubusercontent.com/globetvapp/epg/main/Uruguay/uruguay3.xml: HTTPError 404
+xml ML https://iptv-epg.org/files/epg-ml.xml.gz: 0 casados, +0
+xml ML https://epg.pw/xmltv/epg_ML.xml.gz: HTTPError 404
+xml TW https://iptv-epg.org/files/epg-tw.xml.gz: 0 casados, +0
+xml TW https://epg.pw/xmltv/epg_TW.xml.gz: 0 casados, +0
+xml TW https://www.open-epg.com/files/taiwan1.xml.gz: HTTPError 404
+xml TW https://www.open-epg.com/files/taiwan2.xml.gz: HTTPError 404
+xml TW https://www.open-epg.com/files/taiwan3.xml.gz: HTTPError 404
+xml TW https://www.open-epg.com/files/taiwan4.xml.gz: HTTPError 404
+xml TW https://raw.githubusercontent.com/globetvapp/epg/main/Taiwan/taiwan1.xml: HTTPError 404
+xml TW https://raw.githubusercontent.com/globetvapp/epg/main/Taiwan/taiwan2.xml: HTTPError 404
+xml TW https://raw.githubusercontent.com/globetvapp/epg/main/Taiwan/taiwan3.xml: HTTPError 404
+xml TZ https://iptv-epg.org/files/epg-tz.xml.gz: 0 casados, +0
+xml TZ https://epg.pw/xmltv/epg_TZ.xml.gz: HTTPError 404
+xml SN https://iptv-epg.org/files/epg-sn.xml.gz: 0 casados, +0
+xml SN https://epg.pw/xmltv/epg_SN.xml.gz: HTTPError 404
+xml GQ https://iptv-epg.org/files/epg-gq.xml.gz: HTTPError 404
+xml GQ https://epg.pw/xmltv/epg_GQ.xml.gz: HTTPError 404
+xml CD https://iptv-epg.org/files/epg-cd.xml.gz: 0 casados, +0
+xml CD https://epg.pw/xmltv/epg_CD.xml.gz: HTTPError 404
+xml SO https://iptv-epg.org/files/epg-so.xml.gz: 0 casados, +0
+xml SO https://epg.pw/xmltv/epg_SO.xml.gz: HTTPError 404
+TOTAL xml 9
