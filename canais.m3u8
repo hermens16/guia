@@ -99,13 +99,13 @@ https://live.cdn.upx.com/7550/myStream.sdp/playlist.m3u8
 https://5cf4a2c2512a2.streamlock.net/8028/8028/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tv-bahia-ba" tvg-name="TV Bahia - BA" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/aa515bdb3f52.png" group-title="TV ABERTA",TV Bahia - BA
 -
-#EXTINF:-1 tvg-id="GLOBORJ" tvg-name="TV Oeste - BA" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/6c73036f3ca2.png" group-title="TV ABERTA",TV Oeste - BA
+#EXTINF:-1 tvg-id="h-tv-oeste-ba" tvg-name="TV Oeste - BA" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/6c73036f3ca2.png" group-title="TV ABERTA",TV Oeste - BA
 -
-#EXTINF:-1 tvg-id="GLOBORJ" tvg-name="TV Santa Cruz - BA" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/c456245abee6.png" group-title="TV ABERTA",TV Santa Cruz - BA
+#EXTINF:-1 tvg-id="h-tv-santa-cruz-ba" tvg-name="TV Santa Cruz - BA" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/c456245abee6.png" group-title="TV ABERTA",TV Santa Cruz - BA
 -
-#EXTINF:-1 tvg-id="GLOBORJ" tvg-name="TV Subaé - BA" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/ee20411452f8.png" group-title="TV ABERTA",TV Subaé - BA
+#EXTINF:-1 tvg-id="h-tv-subae-ba" tvg-name="TV Subaé - BA" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/ee20411452f8.png" group-title="TV ABERTA",TV Subaé - BA
 -
-#EXTINF:-1 tvg-id="GLOBORJ" tvg-name="TV São Francisco - BA" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/33145b980bcf.png" group-title="TV ABERTA",TV São Francisco - BA
+#EXTINF:-1 tvg-id="h-tv-sao-francisco-ba" tvg-name="TV São Francisco - BA" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/33145b980bcf.png" group-title="TV ABERTA",TV São Francisco - BA
 -
 #EXTINF:-1 tvg-id="h-tv-gazeta-de-alagoas-al" tvg-name="TV Gazeta de Alagoas - AL" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/030a5b5bf6de.png" group-title="TV ABERTA",TV Gazeta de Alagoas - AL
 -
@@ -177,19 +177,19 @@ https://5cf4a2c2512a2.streamlock.net/8028/8028/playlist.m3u8
 -
 #EXTINF:-1 tvg-id="h-inter-tv-grande-minas-mg" tvg-name="Inter TV Grande Minas - MG" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/8a16f6038ea5.png" group-title="TV ABERTA",Inter TV Grande Minas - MG
 -
-#EXTINF:-1 tvg-id="GLOBORJ" tvg-name="Inter TV dos Vales - MG" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/8a16f6038ea5.png" group-title="TV ABERTA",Inter TV dos Vales - MG
+#EXTINF:-1 tvg-id="h-inter-tv-dos-vales-mg" tvg-name="Inter TV dos Vales - MG" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/8a16f6038ea5.png" group-title="TV ABERTA",Inter TV dos Vales - MG
 -
 #EXTINF:-1 tvg-id="h-tv-globo-minas-mg" tvg-name="TV Globo Minas - MG" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/c21d651ea2cb.png" group-title="TV ABERTA",TV Globo Minas - MG
 -
-#EXTINF:-1 tvg-id="GLOBORJ" tvg-name="TV Integração Juiz de Fora - MG" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/b28d502ed96e.png" group-title="TV ABERTA",TV Integração Juiz de Fora - MG
+#EXTINF:-1 tvg-id="h-tv-integracao-juiz-de-fora-mg" tvg-name="TV Integração Juiz de Fora - MG" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/b28d502ed96e.png" group-title="TV ABERTA",TV Integração Juiz de Fora - MG
 -
 #EXTINF:-1 tvg-id="h-tv-integracao-uberlandia-mg" tvg-name="TV Integração Uberlândia - MG" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/b28d502ed96e.png" group-title="TV ABERTA",TV Integração Uberlândia - MG
 -
 #EXTINF:-1 tvg-id="h-tv-integracao-araxa-mg" tvg-name="TV Integração Araxá - MG" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/b28d502ed96e.png" group-title="TV ABERTA",TV Integração Araxá - MG
 -
-#EXTINF:-1 tvg-id="GLOBORJ" tvg-name="TV Gazeta Vitória - ES" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/36f15a318e41.png" group-title="TV ABERTA",TV Gazeta Vitória - ES
+#EXTINF:-1 tvg-id="h-tv-gazeta-vitoria-es" tvg-name="TV Gazeta Vitória - ES" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/36f15a318e41.png" group-title="TV ABERTA",TV Gazeta Vitória - ES
 -
-#EXTINF:-1 tvg-id="GLOBORJ" tvg-name="TV Gazeta Sul - ES" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/36f15a318e41.png" group-title="TV ABERTA",TV Gazeta Sul - ES
+#EXTINF:-1 tvg-id="h-tv-gazeta-sul-es" tvg-name="TV Gazeta Sul - ES" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/36f15a318e41.png" group-title="TV ABERTA",TV Gazeta Sul - ES
 -
 #EXTINF:-1 tvg-id="h-rpc-tv-ponta-grossa-pr" tvg-name="RPC TV Ponta Grossa - PR" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/8bbc304fb97f.png" group-title="TV ABERTA",RPC TV Ponta Grossa - PR
 -
@@ -227,7 +227,7 @@ https://5cf4a2c2512a2.streamlock.net/8028/8028/playlist.m3u8
 -
 #EXTINF:-1 tvg-id="h-record-belem-pa" tvg-name="Record Belém - PA" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/6e66ec7781fa.png" group-title="TV ABERTA",Record Belém - PA
 -
-#EXTINF:-1 tvg-id="RECORDRJ" tvg-name="TV Guararapes - PE" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/9303da6c57b5.png" group-title="TV ABERTA",TV Guararapes - PE
+#EXTINF:-1 tvg-id="h-tv-guararapes-pe" tvg-name="TV Guararapes - PE" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/9303da6c57b5.png" group-title="TV ABERTA",TV Guararapes - PE
 -
 #EXTINF:-1 tvg-id="h-tv-pajucara-al" tvg-name="TV Pajuçara - AL" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/e77466e2fdb4.png" group-title="TV ABERTA",TV Pajuçara - AL
 -
@@ -265,7 +265,7 @@ https://tvconquistalrv.duckdns.org:3334/hls/tvconquistalrv.m3u8
 -
 #EXTINF:-1 tvg-id="h-tv-alterosa-mg" tvg-name="TV Alterosa - MG" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/a3552114d207.png" group-title="TV ABERTA",TV Alterosa - MG
 -
-#EXTINF:-1 tvg-id="SBTRJ" tvg-name="VTV - SP" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/c095150dde17.png" group-title="TV ABERTA",VTV - SP
+#EXTINF:-1 tvg-id="h-vtv-sp" tvg-name="VTV - SP" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/c095150dde17.png" group-title="TV ABERTA",VTV - SP
 -
 #EXTINF:-1 tvg-id="h-sbt-brasilia-df" tvg-name="SBT Brasília - DF" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/cb5c4e86b19e.png" group-title="TV ABERTA",SBT Brasília - DF
 -
@@ -307,7 +307,7 @@ https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
 https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tv-vale-do-aruara-pa" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/045f635b2c45.png" group-title="TV ABERTA",TV Vale do Aruará - PA
 https://stmv8.samcast.com.br/valeradiowebtv/valeradiowebtv/playlist.m3u8
-#EXTINF:-1 tvg-id="BANDRJ" tvg-name="TV Tribuna - PE" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/612e2820945a.png" group-title="TV ABERTA",TV Tribuna - PE
+#EXTINF:-1 tvg-id="h-tv-tribuna-pe" tvg-name="TV Tribuna - PE" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/612e2820945a.png" group-title="TV ABERTA",TV Tribuna - PE
 -
 #EXTINF:-1 tvg-id="h-band-brasilia-df" tvg-name="Band Brasília - DF" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/612e2820945a.png" group-title="TV ABERTA",Band Brasília - DF
 -
@@ -321,9 +321,9 @@ https://stmv8.samcast.com.br/valeradiowebtv/valeradiowebtv/playlist.m3u8
 -
 #EXTINF:-1 tvg-id="h-tv-pampa-rs" tvg-name="TV Pampa - RS" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/50d8febc9d32.png" group-title="TV ABERTA",TV Pampa - RS
 https://video04.logicahost.com.br/tvpampa/tvpampa/playlist.m3u8
-#EXTINF:-1 tvg-id="REDETVSP" tvg-name="RedeTV! Paraná - PR" tvg-logo="https://i.imgur.com/D8R0Af4.png" group-title="TV ABERTA",RedeTV! Paraná - PR
+#EXTINF:-1 tvg-id="h-redetv-parana-pr" tvg-name="RedeTV! Paraná - PR" tvg-logo="https://i.imgur.com/D8R0Af4.png" group-title="TV ABERTA",RedeTV! Paraná - PR
 https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
-#EXTINF:-1 tvg-id="REDETVSP" tvg-name="Rede TV Mais - PR" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/dd94939acb01.png" group-title="TV ABERTA",Rede TV Mais - PR
+#EXTINF:-1 tvg-id="h-rede-tv-mais-pr" tvg-name="Rede TV Mais - PR" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/dd94939acb01.png" group-title="TV ABERTA",Rede TV Mais - PR
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
 #EXTINF:-1 tvg-id="h-tv-sao-luis-ma" tvg-name="TV São Luís - MA" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/047336d3c1a1.png" group-title="TV ABERTA",TV São Luís - MA
 https://stmv1.srvif.com/tvsaoluis8/tvsaoluis8/playlist.m3u8
@@ -337,7 +337,7 @@ https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8
 https://5a2b083e9f360.streamlock.net/tvpantanal/tvpantanal.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="h-sgc-tv-ro" tvg-name="SGC TV - RO" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/33e89f38ff6e8d852ccdc0302ecf0a6e.webp" group-title="TV ABERTA",SGC TV - RO
 https://5b33b873179a2.streamlock.net:1443/canal17/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="REDETVSP" tvg-name="Rede TV - TO" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/1204068c3fe6.png" group-title="TV ABERTA",Rede TV - TO
+#EXTINF:-1 tvg-id="h-rede-tv-to" tvg-name="Rede TV - TO" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/1204068c3fe6.png" group-title="TV ABERTA",Rede TV - TO
 https://video10.logicahost.com.br/redetvto/redetvto/playlist.m3u8
 #EXTINF:-1 tvg-id="CULTURA" tvg-logo="https://i.imgur.com/zmheeSl.png" group-title="TV ABERTA",TV Cultura - SP
 https://player-tvcultura.stream.uol.com.br/live/tvcultura_lsd.m3u8
