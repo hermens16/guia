@@ -34,7 +34,7 @@ sp/tvvanguarda=h-tv-vanguarda-taubate-sp
 sp/eptv/campinas-e-regiao=h-eptv-campinas-sp
 sp/eptv/sao-carlos-regiao=h-eptv-central-sp
 sp/eptv/ribeirao-preto-franca=h-eptv-ribeirao-preto-sp
-rio=h-tv-globo-rj
+rio=h-tv-globo-rj h-globo
 rj/tvriosul=h-tv-rio-sul-rj
 rj/intertvrj=h-intertv-alto-litoral-rj
 rn/intertvrn/natal=h-intertv-cabugi-rn
@@ -52,7 +52,7 @@ sc/nsctv=h-nsc-tv-chapeco-sc h-nsc-tv-florianopolis-sc h-nsc-tv-criciuma-sc h-ns
 rs/rbstvrs=h-rbs-tv-porto-alegre-rs
 """
 BAND = """
-6790065de29d84a86b893aa8=h-band-sp
+6790065de29d84a86b893aa8=h-band-sp h-band
 6790030ce29d84a86b893a7c=h-band-campinas-sp h-band-mais-sp
 6734ed3d65652641b01d3938=h-band-vale-sp
 67900440e29d84a86b893a8c=h-band-rio-rj

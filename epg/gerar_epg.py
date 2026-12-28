@@ -7,6 +7,7 @@ from datetime import datetime, timedelta, timezone
 G = "https://raw.githubusercontent.com/"
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import titulos  # limpeza dos titulos
+import reforco  # evita buracos na grade
 
 FONTES = {
     "R": G + "rootcoder/epgtv/main/guide.xml.gz",
@@ -145,12 +146,12 @@ Fuel TV=L:fueltvbr_fuelbr_BR
 People Are Awesome=L:br-jukin_peopleareawesome_international_4
 Glory Kickboxing=L:br-glorykickboxing_glorykickboxing_1
 World Billiards TV=L:newid_003
-Runtime=L:runrt6000002967
-Runtime Romance=L:runrt6000006804
-Runtime Ação=L:runrt6000004675
-Runtime Comédia=L:runrt6000004677
-Runtime Crime=L:runrt6000006802
-Runtime Família=L:runrt6000006806
+Runtime=Y:66998d1f7888888799f31d27
+Runtime Romance=Y:6683f50ccd6f1d3940941145
+Runtime Ação=Y:6683f942cd6f1d3940941149
+Runtime Comédia=Y:6683f82dcd6f1d3940941147
+Runtime Crime=Y:6683f650702b9db9f8177250
+Runtime Família=Y:6683e1bccd6f1d3940941143
 Sony One Cinema=L:br-spt_sonyoneclassicas_1
 Xumo Filmes Grátis=L:99992307
 Dark Matter TV Brasil=L:99992147
@@ -164,7 +165,7 @@ The Chosen=L:thechosen_lgtcheng_BR
 Malhação Fast=L:malhao_mhlaco_BR
 Sony One Emoções=L:br-spt_sonyoneemocoes_1
 Heartland=L:heartland_amg00353c45_br
-FilmRise Séries Gratuitas=L:99992531
+FilmRise Séries Gratuitas=L:99992531 Y:65e9d0ad8fe4ef7053c3c86c
 Wedo TV Pele Selvagem=L:wedotvamorpielsalvajepor_wapispor_BR
 Misty=L:newid_233
 Romcom K-Drama=L:newid_232
@@ -610,6 +611,21 @@ def main(saida):
         nome, alvos = l.rsplit("=", 1)
         mapa[slug(nome)] = [x for x in re.split(r" (?=[A-Z]:)", alvos)]
 
+    # Plex: grade oficial, 3 dias a frente. LG: o arquivo cobre poucas horas, entao guarda o historico para achar os ciclos
+    try:
+        dados["Y"] = reforco.plex(sorted({x[2:] for v in mapa.values() for x in v if x[0] == "Y"}), AGORA)
+        print("fonte Y", sum(bool(g) for g in dados["Y"].values()), "canais")
+    except Exception as e:
+        dados["Y"] = {}
+        print("fonte Y FALHOU:", type(e).__name__, e)
+    try:
+        hist = reforco.historico({x for v in mapa.values() for x in v if x[0] in reforco.PAIS}, dados, AGORA,
+                                 os.path.join(os.path.dirname(saida) or ".", "historico.json.gz"))
+    except Exception as e:
+        hist = {}
+        print("historico FALHOU:", type(e).__name__, e)
+    ciclos = 0
+
     canais, semgrade, grupos, real, aviso = {}, {}, {}, 0, 0
     linhas = open("canais.m3u8", encoding="utf-8").read().splitlines()
     for l in linhas:
@@ -631,6 +647,13 @@ def main(saida):
                     for a, v in novos.items():
                         if all(v[0] <= i or a >= f for i, f in usados):
                             progs[a] = v
+            lg = next((hist[x] for x in mapa[slug(nome)] if hist.get(x)), None)
+            if lg:
+                previsto = reforco.ciclo(lg, AGORA)
+                so = None if previsto else reforco.unico({datetime.fromtimestamp(a, timezone.utc): (datetime.fromtimestamp(v[0], timezone.utc), [("title", v[1])]) for a, v in lg.items()})
+                if so:
+                    previsto = {AGORA + timedelta(hours=6 * i): (AGORA + timedelta(hours=6 * i + 6), [("title", so)]) for i in range(-1, 12)}
+                ciclos += bool(reforco.tapa(progs, previsto, AGORA))
         else:
             cid, progs = tid, dados["R"].get(tid, {}) if tid else {}
             if pluto and not progs:
@@ -759,14 +782,45 @@ def main(saida):
         canais[cid] = (nome, {a: (z, [c for c in campos if c[0] != "desc" or not PAIS.search(nome)]) for a, (z, campos) in g.items()})
         real, aviso = real + 1, aviso - 1
 
-    # depois do fim da grade (ou em buracos no momento atual), mostra o aviso em vez de nada
+    # fonte que falhou ou encolheu: o que ja estava no guia publicado e ainda vai passar tapa os buracos
+    fixo = lambda t: t.startswith("Programação ") or t.endswith(" - 24 Horas") or t in ("Imagens ao Vivo", "Programação Adulta")
+    try:
+        antes, n = baixar(G + "hermens16/guia/epg/guia.xml.gz"), 0
+    except Exception as e:
+        antes, n = {}, 0
+        print("guia anterior FALHOU:", type(e).__name__, e)
+    for cid, (nome, progs) in list(canais.items()):
+        so_aviso = all(fixo(c[0][1]) for _, c in progs.values())
+        velho = {a: (z, c + [("ok", "1")]) for a, (z, c) in antes.get(cid, {}).items() if not fixo(c[0][1]) and z > AGORA}
+        if velho:
+            g = {} if so_aviso else progs
+            if reforco.tapa(g, velho, AGORA):
+                n += 1
+                canais[cid] = (nome, g)
+                if so_aviso:
+                    real, aviso = real + 1, aviso - 1
+    print("ciclos:", ciclos, "canais | guia anterior completou", n, "canais")
+
+    # buracos e depois do fim da grade: canal de um programa so continua com o nome dele; os outros mostram o aviso
     for cid, (nome, progs) in canais.items():
-        fim = max(z for z, _ in progs.values())
-        if fim < AGORA + timedelta(hours=24):
+        ant = None
+        for a in sorted(progs):  # sobrepostos: o anterior termina quando o seguinte comeca
+            if ant and a < progs[ant][0]:
+                if a - ant < timedelta(minutes=5):
+                    del progs[a]
+                    continue
+                progs[ant] = (a, progs[ant][1])
+            ant = a
+        tit = reforco.unico(progs) or "Programação " + nome_bonito(nome)
+        ordem = sorted(progs)
+        fim = progs[ordem[0]][0]
+        for a in ordem[1:] + [max(AGORA + timedelta(hours=48), fim)]:
             ini = max(fim, AGORA - timedelta(hours=1))
-            for i in range(8):
-                a = ini + timedelta(hours=6 * i)
-                progs[a] = (a + timedelta(hours=6), [("title", "Programação " + nome_bonito(nome))])
+            while a - ini >= timedelta(minutes=5):
+                z = min(a, ini + timedelta(hours=6))
+                progs[ini] = (z, [("title", tit)])
+                ini = z
+            fim = max(fim, progs[a][0] if a in progs else a)
 
     # grupo EVENTOS: as posicoes sao fixas (h-evento-01...) e so o nome do jogo muda na lista
     ini = AGORA.astimezone(BR).replace(hour=0, minute=0, second=0, microsecond=0)
@@ -780,7 +834,7 @@ def main(saida):
         ET.SubElement(ET.SubElement(tv, "channel", id=cid), "display-name").text = nome_bonito(nome)
     conhecidas = set()
     for cid, (nome, progs) in canais.items():
-        conhecidas |= titulos.aprende(nome, grupos.get(cid, ""), [c[0][1] for _, c in progs.values()])
+        conhecidas |= titulos.aprende(nome, grupos.get(cid, ""), [c[0][1] for _, c in progs.values() if ("ok", "1") not in c])
     for cid, (nome, progs) in canais.items():
         fim = None
         for a in sorted(progs):
@@ -791,7 +845,12 @@ def main(saida):
             p = ET.SubElement(tv, "programme", start=a.astimezone(BR).strftime("%Y%m%d%H%M%S %z"),
                               stop=z.astimezone(BR).strftime("%Y%m%d%H%M%S %z"), channel=cid)
             tit = None
+            pronto = ("ok", "1") in campos
             for t, v in campos:
+                if pronto:  # veio do guia anterior, ja tratado
+                    if t != "ok":
+                        ET.SubElement(p, t, lang="pt").text = v
+                    continue
                 if t == "title":
                     v = tit = titulos.com_codigo(titulos.titulo(capitalizar(v), nome_bonito(nome)), v, dict(campos).get("sub-title"),
                                                  nome, grupos.get(cid, ""), conhecidas, a.astimezone(BR).timetuple().tm_yday)
