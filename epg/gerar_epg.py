@@ -1,6 +1,6 @@
 # Gera o guia (EPG) da lista canais.m3u8 juntando fontes gratuitas.
 # Publicado todo dia pela tarefa .github/workflows/epg.yml no ramo "epg".
-import gzip, html, io, json, lzma, os, re, sys, unicodedata, urllib.request
+import gzip, html, io, json, lzma, os, re, sys, time, unicodedata, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
@@ -590,7 +590,14 @@ def main(saida):
     dados = {}
     for k, url in FONTES.items():
         try:
-            dados[k] = baixar(url)
+            for vez in (1, 2, 3, 4):
+                try:
+                    dados[k] = baixar(url)
+                    break
+                except Exception:
+                    if vez == 4:
+                        raise
+                    time.sleep(vez * 10)
             print("fonte", k, len(dados[k]), "canais")
         except Exception as e:
             print("fonte", k, "FALHOU:", e)
