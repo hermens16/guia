@@ -67,7 +67,8 @@ BAND = """
 """
 # nomes que o site da emissora escreve de um jeito que nao ajuda
 TROCAS = [(r"^(Edição Especial|Reapresentação) - (.+)$", r"\2"), (r"^Tem Notícias$", "TEM Notícias"),
-          (r"^Jornalístico$", "Telejornal Local"), (r"\s+-\s+[Rr]eapresentação$", ""), (r"^Hora Um$", "Hora 1")]
+          (r"^Jornalístico$", "Telejornal Local"), (r"\s+-\s+[Rr]eapresentação$", ""), (r"^Hora Um$", "Hora 1"),
+          ("Regiâo", "Região"), (r"^(?i:PITV) ?1$", "Piauí TV 1"), (r"^Arte1\b", "Arte 1")]
 
 
 def pega(url):
@@ -81,7 +82,7 @@ def nome(t):
     t = re.sub(r"\s+", " ", t).strip()
     for a, b in TROCAS:
         t = re.sub(a, b, t)
-    return t
+    return re.sub(r"(?<=[^\W_] )(Na|No|Da|Do|De|Das|Dos|Com|E)(?= )", lambda m: m[0].lower(), t)
 
 
 def campo(k, s):
@@ -143,7 +144,13 @@ def ler(agora):
     def um(x):
         f, l = x
         try:
-            ids, g = f(l)
+            for vez in (1, 2, 3):
+                try:
+                    ids, g = f(l)
+                    break
+                except Exception:
+                    if vez == 3:
+                        raise
             return ids, ajusta(g) if sum(z > agora for z, _, _ in g.values()) > 15 else {}, l.split("=")[0]
         except Exception as e:
             return [], {}, "%s FALHOU: %s %s" % (l.split("=")[0], type(e).__name__, e)
