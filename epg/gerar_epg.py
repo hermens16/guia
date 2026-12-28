@@ -225,6 +225,14 @@ BOOMERANG=M:br#boomerang-hd
 ZOOMOO=M:br#zoomoo-hd
 TV FELIZ - RN=M:br#tv-feliz-hd
 GLOBO=M:TVGloboRiodeJaneiro.br@SD R:GLOBORJ
+TV OESTE - BA=M:TVBahia.br@HD M:br#tv-bahia-hd R:GLOBORJ
+TV SANTA CRUZ - BA=M:TVSantaCruz.br@SD M:TVBahia.br@HD R:GLOBORJ
+TV SUBAÉ - BA=M:TVBahia.br@HD M:br#tv-bahia-hd R:GLOBORJ
+TV SÃO FRANCISCO - BA=M:TVBahia.br@HD M:br#tv-bahia-hd R:GLOBORJ
+INTER TV DOS VALES - MG=M:InterTVGrandeMinas.br@SD R:GLOBORJ
+TV INTEGRAÇÃO JUIZ DE FORA - MG=M:br#globo-belo-horizonte R:GLOBORJ
+TV GAZETA VITÓRIA - ES=M:br#tv-gazeta-hd R:GLOBORJ
+TV GAZETA SUL - ES=M:br#tv-gazeta-sul M:br#tv-gazeta-hd R:GLOBORJ
 TV BAHIA - BA=M:TVBahia.br@HD M:br#tv-bahia-hd R:GLOBORJ
 TV GAZETA DE ALAGOAS - AL=M:br#tv-gazeta-de-alagoas M:br#tv-gazeta-alagoas-hd R:GLOBORJ
 TV VERDES MARES - CE=M:TVVerdesMares.br@SD R:GLOBORJ
@@ -255,7 +263,7 @@ TV FRONTEIRA PAULISTA - SP=M:br#tv-fronteira M:TVGloboSaoPaulo.br@SD R:GLOBORJ
 TV TEM SJRP - SP=M:TVGloboSaoPaulo.br@SD R:GLOBORJ
 EPTV CAMPINAS - SP=M:TVGloboSaoPaulo.br@SD R:GLOBORJ
 EPTV CENTRAL - SP=M:TVGloboSaoPaulo.br@SD R:GLOBORJ
-EPTV RIBEIRÃO PRETO - SP=M:EPTVSuldeMinas.br@SD R:GLOBORJ
+EPTV RIBEIRÃO PRETO - SP=M:TVGloboSaoPaulo.br@SD R:GLOBORJ
 TV GLOBO - RJ=M:TVGloboRiodeJaneiro.br@SD R:GLOBORJ
 TV RIO SUL - RJ=M:TVRioSul.br@SD R:GLOBORJ
 INTERTV ALTO LITORAL - RJ=M:InterTVAltoLitoral.br@SD R:GLOBORJ
@@ -283,9 +291,11 @@ RECORD BELÉM - PA=M:RecordTVBelem.br@SD R:RECORDRJ
 RECORD RIO - RJ=M:RecordTVRio.br@SD R:RECORDRJ
 TV GUAJARÁ - PA=M:SBTPara.br@SD R:SBTRJ
 TV PARAENSE - PA=M:SBTPara.br@SD R:SBTRJ
-SCC SBT - SC=V:lch3180 R:SBTRJ
+SCC SBT - SC=M:br#sbt-santa-catarina-hd V:lch3180 R:SBTRJ
 TV ANTENA 10 - PI=M:TVAntena10.br@SD M:br#tv-antena-10-hd V:lch3187 R:RECORDRJ
-TV CONQUISTA - MT=R:RECORDRJ
+TV CONQUISTA - MT=M:br#recordtv-cuiaba M:RecordTVCabralia.br@SD R:RECORDRJ
+TV VILA REAL - MT=M:br#recordtv-cuiaba M:RecordTVCabralia.br@SD R:RECORDRJ
+TV GUARARAPES - PE=M:TVClube.br@SD R:RECORDRJ
 REDE MEIO NORTE - PI=M:RedeMeioNorte.br@SD M:br#meio-norte-hd
 TV GAZETA - GO=M:TVGazeta.br@SD M:br#gazeta-hd
 TV GAZETA NORTE DE MINAS - MG=M:TVGazeta.br@SD M:br#gazeta-hd
@@ -293,12 +303,13 @@ RECORD - RS=M:RecordRS.br@SD M:br#record-tv-rs R:RECORDRJ
 RECORD LITORAL E VALE - SP=M:RecordTVPaulista.br@SD R:RECORDRJ
 TV THATHI CAMPINAS - SP=M:RecordTVPaulista.br@SD R:RECORDRJ
 TV PAJUÇARA - AL=M:TVPajucara.br@SD R:RECORDRJ
-TV TROPICAL - RN=R:RECORDRJ
+TV TROPICAL - RN=M:br#tv-tropical-1 M:br#tv-tropical-hd-1 R:RECORDRJ
 SIC TV - RO=M:br#sic-tv-hd M:SICTV.br@SD
 NDTV JOINVILLE - SC=M:br#record-florianopolis R:RECORDRJ
 SBT=M:SBTNacional.br@SD R:SBTSP R:SBTRJ
 SBT - SP=M:br#sbt-s-o-paulo R:SBTSP R:SBTRJ
 SBT INTERIOR - SP=M:br#sbt-s-o-paulo R:SBTRJ
+VTV - SP=M:br#sbt-s-o-paulo R:SBTSP
 SBT RIO - RJ=M:SBTRio.br@SD R:SBTRJ
 SBT - RS=M:br#sbt-rs R:SBTRJ
 SBT PARÁ - PA=M:SBTPara.br@SD R:SBTRJ
@@ -311,8 +322,8 @@ TV ARATU - BA=M:TVAratu.br@SD R:SBTRJ
 REDE MASSA - PR=M:RedeMassa.br@SD R:SBTRJ
 TV JORNAL - PE=M:TVJornalCaruaru.br@SD M:br#tv-jornal-hd R:SBTRJ
 TV JANGADEIRO - CE=M:TVJangadeiro.br@SD R:SBTRJ
-TV DIFUSORA SÃO LUÍS - MA=M:TVDifusoraSaoLuis.br@SD R:SBTRJ
-TV DIFUSORA SÃO LUÍS 2 - MA=M:TVDifusoraSaoLuis.br@SD R:SBTRJ
+TV DIFUSORA SÃO LUÍS - MA=M:br#rede-difusora-hd M:TVDifusoraSaoLuis.br@SD R:SBTRJ
+TV DIFUSORA SÃO LUÍS 2 - MA=M:br#rede-difusora-hd M:TVDifusoraSaoLuis.br@SD R:SBTRJ
 BAND=M:BandSaoPaulo.br@SD R:BANDSP R:BANDRJ
 BAND - SP=M:BandSaoPaulo.br@SD R:BANDSP R:BANDRJ
 BAND CAMPINAS - SP=M:br#band-campinas M:br#band-campinas-hd M:BandSaoPaulo.br@SD R:BANDRJ
@@ -321,12 +332,17 @@ BAND RIO - RJ=M:br#band-rio R:BANDRJ
 BAND MINAS - MG=M:br#band-minas R:BANDRJ
 BAND BAHIA - BA=M:BandBahia.br@SD R:BANDRJ
 BAND CEARÁ - CE=M:br#nordestv-hd R:BANDRJ
+TV TRIBUNA - PE=M:TVTribuna.br@SD M:br#tv-tribuna-hd-1 R:BANDRJ
 RBA TV - PA=M:RBATV.br@SD R:BANDRJ
 BAND BRASÍLIA - DF=M:br#band-brasilia R:BANDRJ
 BAND PARANÁ - PR=M:BandCuritiba.br@SD R:BANDRJ
 BAND - RS=M:br#band-porto-alegre R:BANDRJ
 BAND NATAL - RN=M:br#band-natal-hd R:BANDRJ
 BAND AMAZONAS - AM=M:BandAmazonas.br@SD
+SGC TV - RO=M:RedeTVRondonia.br@SD M:br#redetv-porto-velho R:REDETVSP
+REDETV! PARANÁ - PR=R:REDETVSP
+REDE TV MAIS - PR=R:REDETVSP
+REDE TV - TO=R:REDETVSP
 TV PAMPA - RS=M:br#rede-tv-pampa M:TVPampa.br@SD
 REDE MINAS - MG=M:RedeMinas.br@SD
 TV DIÁRIO - CE=M:TVDiario.br@SD
@@ -454,6 +470,17 @@ def hora(t):
     f = "%Y%m%d%H%M%S %z" if " " in t else "%Y%m%d%H%M%S"
     d = datetime.strptime(t, f)
     return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+
+
+def local(t, uf):
+    """Troca o nome do telejornal do Rio ou de Sao Paulo por um nome neutro nas outras pracas."""
+    for sigla, bomdia in (("RJ", "Rio"), ("SP", "SP|São Paulo")):
+        if uf != sigla:
+            t = re.sub(r"^(Boletim )?%s ?([12])\b.*$" % sigla, r"\1Telejornal Local \2ª Edição", t)
+            if not (sigla == "SP" and uf == "MG"):
+                t = re.sub(r"^(Bom Dia) (%s)$" % bomdia, "Telejornal Local da Manhã", t)
+            t = re.sub(r"^(Balanço Geral|Cidade Alerta|Globo Esporte|Brasil Urgente)( Manhã)? (- )?(%s|%s)\b" % (sigla, bomdia), r"\1\2", t)
+    return t
 
 
 def baixar(url, alvo=None):
@@ -649,13 +676,28 @@ def main(saida):
         lidas = {}
         print("sites_epg FALHOU:", type(e).__name__, e)
 
+    # Globo e Band: a grade oficial da praca vale mais que qualquer outra fonte
+    try:
+        import pracas
+        oficiais, avisos = pracas.ler(AGORA)
+        print("\n".join(avisos))
+        for cid, g in oficiais.items():
+            if cid in canais:
+                if semgrade.pop(cid, None):
+                    real, aviso = real + 1, aviso - 1
+                canais[cid] = (canais[cid][0], g)
+    except Exception as e:
+        print("pracas FALHOU:", type(e).__name__, e)
+
     # afiliadas: a grade da rede completa os horarios que a emissora nao informa
     rede = {"h-tv-ufg-go": "TVBRASIL", "h-tv-plan-mg": "TVBRASIL", "h-guia-tv-pb": "TVBRASIL", "h-tv-serra-do-mar-sp": "TVBRASIL", "h-foz-tv-pr": "TVBRASIL", "h-entorno-sul-tv-df": "TVBRASIL",
             "h-nossa-tv-rn": "CULTURA", "h-tv-mais-news-mt": "CULTURA", "h-tvc-concordia-ms": "CULTURA",
             "h-tv-beltrao-pr": "TVBRASIL", "h-tv-horizonte-mg": "CULTURA", "h-record-manaus-am": "h-record-sp",
-            "h-tv-vila-real-mt": "h-record-sp", "h-band-mais-sp": "h-band-sp",
+            "h-band-mais-sp": "h-band-sp",
             "6317ba014d4d040007227f72": "JPNEWS",
-            "h-imperial-tv-ma": "REDETVSP", "h-tv-guara-caxias-ma": "REDETVSP", "h-o-dia-tv-pi": "REDETVSP", "h-sgc-tv-ro": "REDETVSP"}
+            "h-imperial-tv-ma": "REDETVSP", "h-tv-guara-caxias-ma": "REDETVSP", "h-o-dia-tv-pi": "REDETVSP", "h-sgc-tv-ro": "REDETVSP",
+            "h-tve-ms": "TVBRASIL", "h-tv-brasil-oeste-mt": "REDEBRASIL",
+            "h-tv-brasil-central-go": "CULTURA", "h-tv-nova-nordeste-pe": "CULTURA"}
     for cid, mae in rede.items():
         if cid not in canais or mae not in canais:
             continue
@@ -667,6 +709,11 @@ def main(saida):
             if all(v[0] <= a or i >= z for i, v in g.items()):
                 g[a] = (z, campos)
         canais[cid] = (nome, g)
+    # quem usa a grade da cabeca de rede nao pode mostrar o telejornal de outro estado
+    for cid, (nome, g) in canais.items():
+        uf = re.search(r" - ([A-Z]{2})$", nome.strip())
+        if uf and grupos.get(cid) == "TV ABERTA":
+            canais[cid] = (nome, {a: (z, [(t, local(v, uf[1]) if t == "title" else v) for t, v in campos]) for a, (z, campos) in g.items()})
     # buracos no meio da grade dos sites: mostra o nome do canal em vez de nada
     for cid in lidas:
         if cid in canais and cid not in semgrade:
@@ -741,6 +788,8 @@ def main(saida):
                 if t == "title":
                     v = tit = titulos.com_codigo(titulos.titulo(capitalizar(v), nome_bonito(nome)), v, dict(campos).get("sub-title"),
                                                  nome, grupos.get(cid, ""), conhecidas, a.astimezone(BR).timetuple().tm_yday)
+                    if v == "Batv":
+                        v = "BATV"
                 elif t == "sub-title":
                     v = titulos.subtitulo(capitalizar(v))
                     if not v or v == tit:
