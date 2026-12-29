@@ -24,7 +24,7 @@
 "n-primer-tv-sc.png"
 ],
 "Nossa TV - RN": [
-"limpa",
+"escudo",
 "n-nossa-tv-rn.png"
 ],
 "InterTV Alto Litoral - RJ": [
@@ -48,11 +48,11 @@
 "n-tv-vila-real-mt.png"
 ],
 "TV Antena 10 - PI": [
-"limpa",
+"escudo",
 "n-tv-antena-10-pi.png"
 ],
 "TV Conquista - MT": [
-"limpa",
+"escudo",
 "n-tv-conquista-mt.png"
 ],
 "Rede Massa - PR": [
@@ -196,7 +196,7 @@
 "n-cinemonde.png"
 ],
 "Classique TV": [
-"limpa",
+"escudo",
 "n-classique-tv.png"
 ],
 "Darkflix": [
@@ -1448,7 +1448,7 @@
 "n-tv-santa-cruz.png"
 ],
 "TV Jampa Jovens - PB": [
-"limpa",
+"escudo",
 "n-tv-jampa-jovens-pb.png"
 ],
 "Catholic TV - EUA": [
@@ -1472,7 +1472,7 @@
 "n-tv-padre-pio-italia.png"
 ],
 "Medjugorje Italia TV - Itália": [
-"limpa",
+"escudo",
 "n-medjugorje-italia-tv-italia.png"
 ],
 "Tele Pace Trento - Itália": [
@@ -1484,7 +1484,7 @@
 "n-canal-orbe-21-argentina.png"
 ],
 "Canal Santa María - Argentina": [
-"limpa",
+"FALHOU HTTPError 415",
 "n-canal-santa-maria-argentina.png"
 ],
 "Cristovisión - Colômbia": [
@@ -1496,7 +1496,7 @@
 "n-la-voz-de-maria-republica-dominicana.png"
 ],
 "Televida - República Dominicana": [
-"limpa",
+"escudo",
 "n-televida-republica-dominicana.png"
 ],
 "Visión TV - Guatemala": [
@@ -1524,7 +1524,7 @@
 "n-rede-mundial.png"
 ],
 "IMPD TV Worldwide": [
-"limpa",
+"escudo",
 "n-impd-tv-worldwide.png"
 ],
 "Rádio Redentor - DF": [
@@ -1576,7 +1576,7 @@
 "n-top-mix-tv-gospel.png"
 ],
 "TV Adorador": [
-"limpa",
+"escudo",
 "n-tv-adorador.png"
 ],
 "TV Encanto Gospel": [
@@ -1604,7 +1604,7 @@
 "n-tbn-pacific-eua.png"
 ],
 "ATVSat - EUA": [
-"limpa",
+"escudo",
 "n-atvsat-eua.png"
 ],
 "Rahe Nejat TV - EUA": [
@@ -1648,15 +1648,15 @@
 "n-huda-tv-egito.png"
 ],
 "Madani Channel English - Paquistão": [
-"limpa",
+"escudo",
 "n-madani-channel-english-paquistao.png"
 ],
 "Madani Channel Urdu - Paquistão": [
-"limpa",
+"escudo",
 "n-madani-channel-urdu-paquistao.png"
 ],
 "Bethel TV - Peru": [
-"limpa",
+"escudo",
 "n-bethel-tv-peru.png"
 ],
 "Kuriakos TV - Portugal": [
@@ -1672,7 +1672,7 @@
 "n-kuriakos-kids-portugal.png"
 ],
 "BeitolAbbas TV Channel - Iraque": [
-"limpa",
+"escudo",
 "n-beitolabbas-tv-channel-iraque.png"
 ],
 "TV Al Bayane - Costa do Marfim": [
@@ -1684,7 +1684,7 @@
 "n-jaya-tv-sri-lanka.png"
 ],
 "TV Universal Uruguay - Uruguai": [
-"limpa",
+"escudo",
 "n-tv-universal-uruguay-uruguai.png"
 ],
 "Mahaasin TV - Tanzânia": [
@@ -1708,7 +1708,7 @@
 "n-aliman-tv-libano.png"
 ],
 "E!": [
-"escudo",
+"oficial",
 "n-e.png"
 ],
 "Fashion TV Brasil": [
@@ -1720,7 +1720,7 @@
 "n-receitas-fast.png"
 ],
 "Canal do Artesanato": [
-"limpa",
+"escudo",
 "n-canal-do-artesanato.png"
 ],
 "Cultne TV": [
@@ -1736,11 +1736,11 @@
 "n-canal-libras.png"
 ],
 "1001 Noites": [
-"limpa",
+"escudo",
 "n-1001-noites.png"
 ],
 "Rede SDP TV": [
-"limpa",
+"escudo",
 "n-rede-sdp-tv.png"
 ],
 "TV Folha do Campo": [
@@ -1748,11 +1748,11 @@
 "n-tv-folha-do-campo.png"
 ],
 "Unique TV": [
-"limpa",
+"escudo",
 "n-unique-tv.png"
 ],
 "Vivax": [
-"limpa",
+"escudo",
 "n-vivax.png"
 ],
 "GLN TV": [
@@ -1780,7 +1780,7 @@
 "n-tv-mogiana-sp.png"
 ],
 "D+ TV - SP": [
-"limpa",
+"escudo",
 "n-d-mais-tv-sp.png"
 ],
 "TV Itapê - SP": [
@@ -1800,7 +1800,7 @@
 "n-rede-premium-tv-sp.png"
 ],
 "Vintage TV - SP": [
-"limpa",
+"escudo",
 "n-vintage-tv-sp.png"
 ],
 "TV Canal Dez - SP": [
@@ -1832,7 +1832,7 @@
 "n-tv-aventura-sp.png"
 ],
 "TV Rio Preto - SP": [
-"limpa",
+"escudo",
 "n-tv-rio-preto-sp.png"
 ],
 "TV Altiora - SP": [
@@ -1844,7 +1844,7 @@
 "n-tv-onix-sp.png"
 ],
 "TV Cinec - SP": [
-"limpa",
+"escudo",
 "n-tv-cinec-sp.png"
 ],
 "TV Educadora Batatais - SP": [
@@ -1868,7 +1868,7 @@
 "n-tv-hortolandia-sp.png"
 ],
 "TV Opinião - SP": [
-"limpa",
+"escudo",
 "n-tv-opiniao-sp.png"
 ],
 "TVC Jaú - SP": [
@@ -1900,7 +1900,7 @@
 "n-bem-mais-tv-rj.png"
 ],
 "TV Carioca Internacional - RJ": [
-"limpa",
+"escudo",
 "n-tv-carioca-internacional-rj.png"
 ],
 "Giro TV News - RJ": [
@@ -1968,7 +1968,7 @@
 "n-tv-empire-mg.png"
 ],
 "TV Brasil Hits - PR": [
-"limpa",
+"escudo",
 "n-tv-brasil-hits-pr.png"
 ],
 "TVCI - PR": [
@@ -1984,7 +1984,7 @@
 "n-web-tv-parana-pr.png"
 ],
 "Tribuna Regional - PR": [
-"limpa",
+"escudo",
 "n-tribuna-regional-pr.png"
 ],
 "Bem Melhor - SC": [
@@ -2008,7 +2008,7 @@
 "n-sou-tv-rs.png"
 ],
 "TV Mon - RS": [
-"limpa",
+"escudo",
 "n-tv-mon-rs.png"
 ],
 "Conecta Mais TV - RS": [
@@ -2040,7 +2040,7 @@
 "n-poa-streaming-rs.png"
 ],
 "Studio TV - RS": [
-"limpa",
+"escudo",
 "n-studio-tv-rs.png"
 ],
 "TV Sul Bahia - BA": [
@@ -2072,7 +2072,7 @@
 "n-tv-padre-cicero-ce.png"
 ],
 "TV Aracati - CE": [
-"limpa",
+"escudo",
 "n-tv-aracati-ce.png"
 ],
 "TV Boqueirão - CE": [
@@ -2144,7 +2144,7 @@
 "n-tv-mar-al.png"
 ],
 "W1 WebTV - SE": [
-"limpa",
+"escudo",
 "n-w1-webtv-se.png"
 ],
 "TV Guará - MA": [
@@ -2160,7 +2160,7 @@
 "n-tv-sao-raimundo-pi.png"
 ],
 "TV Luzilândia - PI": [
-"limpa",
+"escudo",
 "n-tv-luzilandia-pi.png"
 ],
 "KTV Brasil - DF": [
@@ -2184,7 +2184,7 @@
 "n-agroplus-mt.png"
 ],
 "TV Amplitude Juína - MT": [
-"limpa",
+"escudo",
 "n-tv-amplitude-juina-mt.png"
 ],
 "TV Amplitude Juara - MT": [
