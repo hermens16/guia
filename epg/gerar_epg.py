@@ -846,10 +846,11 @@ def main(saida):
                               stop=z.astimezone(BR).strftime("%Y%m%d%H%M%S %z"), channel=cid)
             tit = None
             pronto = ("ok", "1") in campos
+            pecas = []
             for t, v in campos:
                 if pronto:  # veio do guia anterior, ja tratado
                     if t != "ok":
-                        ET.SubElement(p, t, lang="pt").text = v
+                        pecas.append([t, v])
                     continue
                 if t == "title":
                     v = tit = titulos.com_codigo(titulos.titulo(capitalizar(v), nome_bonito(nome)), v, dict(campos).get("sub-title"),
@@ -862,6 +863,12 @@ def main(saida):
                         continue
                 elif t != "desc":
                     v = capitalizar(v)
+                pecas.append([t, v])
+            sub = next((v for t, v in pecas if t == "sub-title"), "")
+            novo, resta = titulos.sem_canal(pecas[0][1], sub, nome_bonito(nome))
+            if novo != pecas[0][1]:
+                pecas = [["title", novo]] + [x for x in pecas[1:] if x[0] != "sub-title"]
+            for t, v in pecas:
                 ET.SubElement(p, t, lang="pt").text = v
     with gzip.open(saida, "wb") as f:
         ET.ElementTree(tv).write(f, encoding="utf-8", xml_declaration=True)

@@ -186,3 +186,41 @@ def com_codigo(novo, original, sub, canal, grupo, conhecidas, dia):
     if canal_de_serie(canal, grupo) or (n < 300 and (_SERIES.search(novo) or len(_serie(novo)) > 4 and _serie(novo) in conhecidas)):
         return novo + " - " + c
     return novo
+
+
+# ---- o nome do canal nao se repete no titulo ----
+_COD = re.compile(r"^(?:(.*?)\s*[-–:]\s*)?((?:T\d+)?(?:E\d+)+|T\d+)$")
+
+
+def _raso(t):
+    return re.sub(r"[^a-z0-9]+", "", unicodedata.normalize("NFD", t.lower()).encode("ascii", "ignore").decode())
+
+
+def sem_canal(tit, sub, canal):
+    """('A Feiticeira - T07E12', 'Poção Mágica', 'A Feiticeira') -> ('T07E12: Poção Mágica', ''). Sem mais nada no titulo, o nome fica."""
+    base = re.sub(r" - [^-]+$", "", canal) if not re.search(r" - [A-Z]{2}$", canal) else canal[:-5]
+    base = re.sub(r"(?: \d{1,2}| \(\d{4}\)| Fast)$", "", base, flags=re.I)
+    alvo = _raso(base)
+    if len(alvo) < 3:
+        return tit, sub
+    # corta logo depois do nome do canal, se ali o titulo acaba ou tem um separador
+    resto = None
+    for m in re.finditer(r"$|\s*[:|]\s+|\s+[-–—|]\s+", tit):
+        ini = tit[:m.start()]
+        if alvo in (_raso(ini), _raso(re.sub(r"\s+(?:LT|BR|UK|USA|HD)$", "", ini))):
+            resto = tit[m.end():].strip()
+            break
+    if resto is None:
+        return tit, sub
+    if _raso(sub) == alvo:
+        sub = ""
+    m = _COD.match(resto)
+    nome, cod = (m[1] or "", m[2]) if m else (resto, "")
+    if sub and _raso(sub) == _raso(nome):
+        nome = ""
+    if cod:
+        ep = sub or nome
+        novo = (nome + " - " if nome and sub else "") + cod + (": " + ep if ep else "")
+    else:
+        novo = ": ".join(x for x in (nome, sub) if x)
+    return (novo, "") if re.search(r"\w", novo) else (tit, sub)

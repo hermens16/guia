@@ -164,6 +164,8 @@ def unico(g):
         return None
     c = Counter()
     for a, (z, x) in g.items():
+        if ("ok", "1") in x:  # do guia anterior: o titulo ja vem sem o nome do canal
+            continue
         c[re.sub(r"\s*[-–:|]?\s*\b(T\d+[ :]*)?(E|(?i:ep\.?|episode|episódio|capítulo)) ?\d+\b.*$", "", dict(x)["title"])] += (z - a).total_seconds()
-    t, n = c.most_common(1)[0]
+    t, n = c.most_common(1)[0] if c else ("", 0)
     return t if t and n >= .9 * sum(c.values()) and not t.startswith("Programação ") else None
