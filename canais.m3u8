@@ -781,17 +781,17 @@ https://alpha.tv.online.tm/hls/ch007.m3u8
 https://bbstv.ug/hls/ch01/index.m3u8
 #EXTINF:-1 tvg-id="h-nostv-bonaire-2-bonaire" tvg-name="NosTV Bonaire 2 - Bonaire" tvg-logo="https://i.imgur.com/9pQdGw1.png" group-title="TV ABERTA",NosTV Bonaire 2 - Bonaire
 https://stream2.nostvbonaire.com/hls/0/stream.m3u8
-#EXTINF:-1 tvg-id="ESPN" tvg-name="ESPN" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/f4b9747f1ab9.png" group-title="ESPORTES",ESPN
+#EXTINF:-1 tvg-id="ESPN" tvg-name="ESPN" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-espn.png" group-title="ESPORTES",ESPN
 -
-#EXTINF:-1 tvg-id="ESPN2" tvg-name="ESPN 2" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/714fa2daab7c.png" group-title="ESPORTES",ESPN 2
+#EXTINF:-1 tvg-id="ESPN2" tvg-name="ESPN 2" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-espn-2.png" group-title="ESPORTES",ESPN 2
 -
-#EXTINF:-1 tvg-id="ESPN3" tvg-name="ESPN 3" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/dca669e37f16.png" group-title="ESPORTES",ESPN 3
+#EXTINF:-1 tvg-id="ESPN3" tvg-name="ESPN 3" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-espn-3.png" group-title="ESPORTES",ESPN 3
 -
-#EXTINF:-1 tvg-id="ESPN4" tvg-name="ESPN 4" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/ac72ab502429.png" group-title="ESPORTES",ESPN 4
+#EXTINF:-1 tvg-id="ESPN4" tvg-name="ESPN 4" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-espn-4.png" group-title="ESPORTES",ESPN 4
 -
-#EXTINF:-1 tvg-id="ESPN5" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/5dfdd89447dd.png" group-title="ESPORTES",ESPN 5
+#EXTINF:-1 tvg-id="ESPN5" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-espn-5.png" group-title="ESPORTES",ESPN 5
 -
-#EXTINF:-1 tvg-id="ESPN6" tvg-name="ESPN 6" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/e82f40fb4773.png" group-title="ESPORTES",ESPN 6
+#EXTINF:-1 tvg-id="ESPN6" tvg-name="ESPN 6" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-espn-6.png" group-title="ESPORTES",ESPN 6
 -
 #EXTINF:-1 tvg-id="SPORTV" tvg-name="SporTV" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/039746fe3bbf.png" group-title="ESPORTES",SporTV
 -
