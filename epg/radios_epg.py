@@ -100,12 +100,11 @@ def semana():
 def ebc(alvo):
     site, emissora = alvo.split("/")
     S = {}
+    pede = lambda x: json.loads(urllib.request.urlopen(urllib.request.Request("https://%s.ebc.com.br/++api++/%s" % (site, x), headers={"Accept": "application/json", "User-Agent": "Mozilla/5.0"}), timeout=30).read())
+    nomes = {x["token"]: x["title"] for x in pede("@programs-schedule")}
+    nome = lambda x: (x.get("titleOverride") or x.get("programTitle") or nomes.get(x.get("programId")) or (x.get("programId") or "-").replace("-", " ").title()).strip() or "-"
     for d in range(7):
-        r = urllib.request.Request("https://%s.ebc.com.br/++api++/@schedule?broadcaster=%s&week_day=%d" % (site, emissora, d),
-                                   headers={"Accept": "application/json", "User-Agent": "Mozilla/5.0"})
-        j = json.loads(urllib.request.urlopen(r, timeout=30).read())
-        S[d] = sorted({int(x["startTime"][:2]) * 60 + int(x["startTime"][3:5]): (x.get("titleOverride") or x["programTitle"]).strip()
-                       for x in j["schedule_data"] if x.get("programTitle") or x.get("titleOverride")}.items())
+        S[d] = sorted({int(x["startTime"][:2]) * 60 + int(x["startTime"][3:5]): nome(x) for x in pede("@schedule?broadcaster=%s&week_day=%d" % (emissora, d))["schedule_data"]}.items())
     return S if all(S.values()) else {}
 
 
