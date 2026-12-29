@@ -192,6 +192,11 @@ def com_codigo(novo, original, sub, canal, grupo, conhecidas, dia):
 _COD = re.compile(r"^(?:(.*?)\s*[-–:]\s*)?((?:T\d+)?(?:E\d+)+|T\d+)$")
 
 
+# o que sobra sem dizer nada sozinho: nesses casos o nome do canal fica
+_VAGO = re.compile(r"(?i)^(?:(?:.* - )?24 horas|\W*\d+\W*|(?:ao vivo|live|livestream|en vivo|en directo|directo|news|new|not[ií]cias|noticias|reprise|replay|especial|specials?|show|the series"
+                   r"|a s[ée]rie|la serie|best of|hd|highlights|maratona|marathon|compilation|extra|classics?|pluto tv|lt|us|uk|usa|br)\b.{0,3}|[^\w].*|.{1,2})$|^(?-i:[a-zà-ú])")
+
+
 def _raso(t):
     return re.sub(r"[^a-z0-9]+", "", unicodedata.normalize("NFD", t.lower()).encode("ascii", "ignore").decode())
 
@@ -223,4 +228,6 @@ def sem_canal(tit, sub, canal):
         novo = (nome + " - " if nome and sub else "") + cod + (": " + ep if ep else "")
     else:
         novo = ": ".join(x for x in (nome, sub) if x)
+        if _VAGO.match(novo):
+            return tit, sub
     return (novo, "") if re.search(r"\w", novo) else (tit, sub)

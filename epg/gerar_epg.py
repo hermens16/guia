@@ -783,7 +783,7 @@ def main(saida):
         real, aviso = real + 1, aviso - 1
 
     # fonte que falhou ou encolheu: o que ja estava no guia publicado e ainda vai passar tapa os buracos
-    fixo = lambda t: t.startswith("Programação ") or t.endswith(" - 24 Horas") or t in ("Imagens ao Vivo", "Programação Adulta")
+    fixo = lambda t: t.startswith("Programação ") or t.endswith(" - 24 Horas") or t in ("24 Horas", "Imagens ao Vivo", "Programação Adulta")
     try:
         antes, n = baixar(G + "hermens16/guia/epg/guia.xml.gz"), 0
     except Exception as e:
@@ -836,7 +836,7 @@ def main(saida):
     for cid, (nome, progs) in canais.items():
         conhecidas |= titulos.aprende(nome, grupos.get(cid, ""), [c[0][1] for _, c in progs.values() if ("ok", "1") not in c])
     for cid, (nome, progs) in canais.items():
-        fim = None
+        fim, fila = None, []
         for a in sorted(progs):
             z, campos = progs[a]
             if fim and a < fim:
@@ -865,8 +865,11 @@ def main(saida):
                     v = capitalizar(v)
                 pecas.append([t, v])
             sub = next((v for t, v in pecas if t == "sub-title"), "")
-            novo, resta = titulos.sem_canal(pecas[0][1], sub, nome_bonito(nome))
-            if novo != pecas[0][1]:
+            fila.append((p, pecas, titulos.sem_canal(pecas[0][1], sub, nome_bonito(nome))[0]))
+        # se sobraria sempre o mesmo texto no canal inteiro, o nome do canal continua
+        sobras = {novo for _, pecas, novo in fila if novo != pecas[0][1]}
+        for p, pecas, novo in fila:
+            if novo != pecas[0][1] and (len(sobras) > 1 or titulos.codigo(novo)):
                 pecas = [["title", novo]] + [x for x in pecas[1:] if x[0] != "sub-title"]
             for t, v in pecas:
                 ET.SubElement(p, t, lang="pt").text = v
