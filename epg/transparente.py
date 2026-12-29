@@ -107,6 +107,23 @@ def trata(im, ordem=""):
     return escudo(im, cor if lisa > .8 else None), "escudo"
 
 
+def contorno(im):
+    """Desenho escuro some em fundo preto: ganha um contorno claro."""
+    a = np.asarray(im).astype(float)
+    v = a[..., 3] > 128
+    luz = a[..., :3] @ [.3, .59, .11]
+    if not v.any() or (luz[v] < 85).mean() < .4:
+        return im
+    k = max(3, round(max(im.size) * .014))
+    g = Image.new("RGBA", (im.width + 4 * k, im.height + 4 * k), (255, 255, 255, 0))
+    g.paste(im, (2 * k, 2 * k))
+    d = ndimage.distance_transform_edt(np.asarray(g)[..., 3] < 110)
+    h = Image.new("RGBA", g.size, (255, 255, 255, 0))
+    h.putalpha(Image.fromarray((np.clip(k + .5 - d, 0, 1) * 255).astype("uint8")))
+    h.alpha_composite(g)
+    return h
+
+
 def arq(n):
     n = unicodedata.normalize("NFD", n.lower().replace("+", " mais ")).encode("ascii", "ignore").decode()
     return "n-" + re.sub(r"[^a-z0-9]+", "-", n).strip("-") + ".png"
@@ -139,6 +156,8 @@ if __name__ == "__main__":
                 if modo == "ja" and not oficial:
                     return n, "ja"
                 im.thumbnail((400, 400), Image.LANCZOS)
+                if modo != "escudo":
+                    im = contorno(im)
                 im.save(pasta + "/" + arq(n), optimize=True)
                 return n, "oficial" if oficial else modo
             except Exception as e:
