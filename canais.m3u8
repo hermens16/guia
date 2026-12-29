@@ -9945,6 +9945,446 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_SPAAC.a
 https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SPAAC.aac?dist=radios.com.br&1735919872327
 #EXTINF:-1 tvg-id="h-radio-cultura-do-para-pa" tvg-logo="https://i.imgur.com/vfYMS0k.png" group-title="RÁDIO",Rádio Cultura do Pará - PA
 https://www.portalcultura.com.br/playerhtml/funtelpa/radio_funtelpa/playlist.m3u8
+#EXTINF:-1 tvg-id="h-nativa-fm-95-3-sp" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-nativa-fm-95-3-sp.png" group-title="RÁDIO",Nativa FM 95.3 | SP
+https://playerservices.streamtheworld.com/api/livestream-redirect/NATIVA_SPAAC.aac
+#EXTINF:-1 tvg-id="h-alpha-fm-101-7-sp" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-alpha-fm-101-7-sp.png" group-title="RÁDIO",Alpha FM 101.7 | SP
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ALPHAFM_ADP.aac
+#EXTINF:-1 tvg-id="h-antena-1-94-7-fm-sp" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-antena-1-94-7-fm-sp.png" group-title="RÁDIO",Antena 1 94.7 FM | SP
+https://antenaone.crossradio.com.br/antena-1.mp3
+#EXTINF:-1 tvg-id="h-jovem-pan-fm-100-9-sp" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-jovem-pan-fm-100-9-sp.png" group-title="RÁDIO",Jovem Pan FM 100.9 | SP
+https://stream.zeno.fm/c45wbq2us3buv
+#EXTINF:-1 tvg-id="h-mix-fm-106-3-sp" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-mix-fm-106-3-sp.png" group-title="RÁDIO",Mix FM 106.3 | SP
+https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_SAOPAULOAAC.aac
+#EXTINF:-1 tvg-id="h-89-a-radio-rock-89-1-fm-sp" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-89-a-radio-rock-89-1-fm-sp.png" group-title="RÁDIO",89 A Rádio Rock 89.1 FM | SP
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_89FM_ADP.aac
+#EXTINF:-1 tvg-id="h-kiss-fm-92-5-sp" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-kiss-fm-92-5-sp.png" group-title="RÁDIO",Kiss FM 92.5 | SP
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KISSFM_ADP.aac
+#EXTINF:-1 tvg-id="h-transamerica-100-1-fm-sp" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-transamerica-100-1-fm-sp.png" group-title="RÁDIO",Transamérica 100.1 FM | SP
+https://playerservices.streamtheworld.com/api/livestream-redirect/RT_SPAAC.aac
+#EXTINF:-1 tvg-id="h-metropolitana-98-5-fm-sp" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-metropolitana-98-5-fm-sp.png" group-title="RÁDIO",Metropolitana 98.5 FM | SP
+https://ice.fabricahost.com.br/metropolitana985sp
+#EXTINF:-1 tvg-id="h-radio-disney-91-3-fm-sp" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-disney-91-3-fm-sp.png" group-title="RÁDIO",Rádio Disney 91.3 FM | SP
+https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_BRA_SP_ADP.aac
+#EXTINF:-1 tvg-id="h-massa-fm-92-9-sp" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-massa-fm-92-9-sp.png" group-title="RÁDIO",Massa FM 92.9 | SP
+https://stm01.virtualcast.com.br:8000/massasaopaulo
+#EXTINF:-1 tvg-id="h-energia-97-7-fm-sp" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-energia-97-7-fm-sp.png" group-title="RÁDIO",Energia 97.7 FM | SP
+https://playerservices.streamtheworld.com/api/livestream-redirect/ENERGIA_97_FM.mp3
+#EXTINF:-1 tvg-id="h-top-fm-104-1-sp" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-top-fm-104-1-sp.png" group-title="RÁDIO",Top FM 104.1 | SP
+https://ice.fabricahost.com.br/topfm1041sp
+#EXTINF:-1 tvg-id="h-nova-brasil-89-7-fm-sp" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-nova-brasil-89-7-fm-sp.png" group-title="RÁDIO",Nova Brasil 89.7 FM | SP
+https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_SPAAC.aac
+#EXTINF:-1 tvg-id="h-radio-eldorado-107-9-fm-sp" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-eldorado-107-9-fm-sp.png" group-title="RÁDIO",Rádio Eldorado 107.9 FM | SP
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ELDORADOAAC.aac
+#EXTINF:-1 tvg-id="h-cbn-90-5-fm-sp" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-cbn-90-5-fm-sp.png" group-title="RÁDIO",CBN 90.5 FM | SP
+https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC.aac
+#EXTINF:-1 tvg-id="h-jovem-pan-news-sp" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-jovem-pan-news-sp.png" group-title="RÁDIO",Jovem Pan News | SP
+https://stream.zeno.fm/vlcraijc6yiuv
+#EXTINF:-1 tvg-id="h-radio-bandeirantes-90-9-fm-sp" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-bandeirantes-90-9-fm-sp.png" group-title="RÁDIO",Rádio Bandeirantes 90.9 FM | SP
+https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC.aac
+#EXTINF:-1 tvg-id="h-cultura-fm-103-3-sp" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-cultura-fm-103-3-sp.png" group-title="RÁDIO",Cultura FM 103.3 | SP
+https://player-culturafm.stream.uol.com.br/live/culturafm.m3u8
+#EXTINF:-1 tvg-id="h-cultura-brasil-sp" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-cultura-brasil-sp.png" group-title="RÁDIO",Cultura Brasil | SP
+https://player-culturaam.stream.uol.com.br/live/culturaam.m3u8
+#EXTINF:-1 tvg-id="h-radio-usp-93-7-fm-sp" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-usp-93-7-fm-sp.png" group-title="RÁDIO",Rádio USP 93.7 FM | SP
+https://flow.emm.usp.br:8008/radiousp-128.mp3
+#EXTINF:-1 tvg-id="h-radio-imprensa-fm-sp" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-imprensa-fm-sp.png" group-title="RÁDIO",Rádio Imprensa FM | SP
+https://cloud1.cdnseguro.com:20024/stream
+#EXTINF:-1 tvg-id="h-radio-novo-tempo-sp" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-novo-tempo-sp.png" group-title="RÁDIO",Rádio Novo Tempo | SP
+https://streamradio.novotempo.com/CDN-RADIO-PT/smil:radionovotempo.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="h-105-fm-jundiai-sp" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-105-fm-jundiai-sp.png" group-title="RÁDIO",105 FM | Jundiaí - SP
+https://rrdns-rcr.webnow.com.br/radio105.aac
+#EXTINF:-1 tvg-id="h-fm-o-dia-100-5-rio-de-janeiro-rj" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-fm-o-dia-100-5-rio-de-janeiro-rj.png" group-title="RÁDIO",FM O Dia 100.5 | Rio de Janeiro - RJ
+https://streaming.livespanel.com:20000/live
+#EXTINF:-1 tvg-id="h-jb-fm-99-9-rio-de-janeiro-rj" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-jb-fm-99-9-rio-de-janeiro-rj.png" group-title="RÁDIO",JB FM 99.9 | Rio de Janeiro - RJ
+https://playerservices.streamtheworld.com/api/livestream-redirect/JBFMAAC1.aac
+#EXTINF:-1 tvg-id="h-melodia-97-5-fm-rio-de-janeiro-rj" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-melodia-97-5-fm-rio-de-janeiro-rj.png" group-title="RÁDIO",Melodia 97.5 FM | Rio de Janeiro - RJ
+https://playerservices.streamtheworld.com/api/livestream-redirect/MELODIAFMAAC.aac
+#EXTINF:-1 tvg-id="h-super-radio-tupi-96-5-fm-rio-de-janeiro-rj" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-super-radio-tupi-96-5-fm-rio-de-janeiro-rj.png" group-title="RÁDIO",Super Rádio Tupi 96.5 FM | Rio de Janeiro - RJ
+https://8923.brasilstream.com.br/stream
+#EXTINF:-1 tvg-id="h-radio-globo-98-1-fm-rio-de-janeiro-rj" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-globo-98-1-fm-rio-de-janeiro-rj.png" group-title="RÁDIO",Rádio Globo 98.1 FM | Rio de Janeiro - RJ
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_GLOBO_RJAAC.aac
+#EXTINF:-1 tvg-id="h-mix-fm-102-1-rio-de-janeiro-rj" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-mix-fm-102-1-rio-de-janeiro-rj.png" group-title="RÁDIO",Mix FM 102.1 | Rio de Janeiro - RJ
+https://playerservices.streamtheworld.com/api/livestream-redirect/MIXRIOAAC.aac
+#EXTINF:-1 tvg-id="h-93-fm-rio-de-janeiro-rj" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-93-fm-rio-de-janeiro-rj.png" group-title="RÁDIO",93 FM | Rio de Janeiro - RJ
+https://playerservices.streamtheworld.com/api/livestream-redirect/FM93AAC.aac
+#EXTINF:-1 tvg-id="h-band-fm-rio-de-janeiro-rj" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-band-fm-rio-de-janeiro-rj.png" group-title="RÁDIO",Band FM | Rio de Janeiro - RJ
+https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_RJAAC.aac
+#EXTINF:-1 tvg-id="h-nova-brasil-89-5-fm-rio-de-janeiro-rj" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-nova-brasil-89-5-fm-rio-de-janeiro-rj.png" group-title="RÁDIO",Nova Brasil 89.5 FM | Rio de Janeiro - RJ
+https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_RIOAAC.aac
+#EXTINF:-1 tvg-id="h-radio-cidade-102-9-fm-rio-de-janeiro-rj" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-cidade-102-9-fm-rio-de-janeiro-rj.png" group-title="RÁDIO",Rádio Cidade 102.9 FM | Rio de Janeiro - RJ
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOCIDADEAAC.aac
+#EXTINF:-1 tvg-id="h-cbn-92-5-fm-rio-de-janeiro-rj" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-cbn-92-5-fm-rio-de-janeiro-rj.png" group-title="RÁDIO",CBN 92.5 FM | Rio de Janeiro - RJ
+https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_RJAAC.aac
+#EXTINF:-1 tvg-id="h-bandnews-fm-90-3-rio-de-janeiro-rj" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-bandnews-fm-90-3-rio-de-janeiro-rj.png" group-title="RÁDIO",BandNews FM 90.3 | Rio de Janeiro - RJ
+https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_RJAAC.aac
+#EXTINF:-1 tvg-id="h-mec-fm-99-3-rio-de-janeiro-rj" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-mec-fm-99-3-rio-de-janeiro-rj.png" group-title="RÁDIO",MEC FM 99.3 | Rio de Janeiro - RJ
+https://radiomecfm-stream.ebc.com.br/ebc/radiomecfm/playlist.m3u8
+#EXTINF:-1 tvg-id="h-radio-mec-am-rio-de-janeiro-rj" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-mec-am-rio-de-janeiro-rj.png" group-title="RÁDIO",Rádio MEC AM | Rio de Janeiro - RJ
+https://radiomec-stream.ebc.com.br/ebc/radiomec/playlist.m3u8
+#EXTINF:-1 tvg-id="h-radio-nacional-rio-de-janeiro-rj" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-nacional-rio-de-janeiro-rj.png" group-title="RÁDIO",Rádio Nacional | Rio de Janeiro - RJ
+https://radionacionalrio-stream.ebc.com.br/ebc/radionacionalriodejaneiro/playlist.m3u8
+#EXTINF:-1 tvg-id="h-itatiaia-95-7-fm-belo-horizonte-mg" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-itatiaia-95-7-fm-belo-horizonte-mg.png" group-title="RÁDIO",Itatiaia 95.7 FM | Belo Horizonte - MG
+https://8903.brasilstream.com.br/stream
+#EXTINF:-1 tvg-id="h-bh-fm-102-1-belo-horizonte-mg" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-bh-fm-102-1-belo-horizonte-mg.png" group-title="RÁDIO",BH FM 102.1 | Belo Horizonte - MG
+https://playerservices.streamtheworld.com/api/livestream-redirect/BHFMAAC.aac
+#EXTINF:-1 tvg-id="h-liberdade-92-9-fm-belo-horizonte-mg" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-liberdade-92-9-fm-belo-horizonte-mg.png" group-title="RÁDIO",Liberdade 92.9 FM | Belo Horizonte - MG
+https://8335.brasilstream.com.br/stream
+#EXTINF:-1 tvg-id="h-98-fm-belo-horizonte-mg" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-98-fm-belo-horizonte-mg.png" group-title="RÁDIO",98 FM | Belo Horizonte - MG
+https://9554.brasilstream.com.br/stream
+#EXTINF:-1 tvg-id="h-jovem-pan-fm-99-1-belo-horizonte-mg" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-jovem-pan-fm-99-1-belo-horizonte-mg.png" group-title="RÁDIO",Jovem Pan FM 99.1 | Belo Horizonte - MG
+https://8062.brasilstream.com.br/stream
+#EXTINF:-1 tvg-id="h-alvorada-94-9-fm-belo-horizonte-mg" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-alvorada-94-9-fm-belo-horizonte-mg.png" group-title="RÁDIO",Alvorada 94.9 FM | Belo Horizonte - MG
+https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ALVORADAAAC.aac
+#EXTINF:-1 tvg-id="h-clube-fm-96-5-belo-horizonte-mg" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-clube-fm-96-5-belo-horizonte-mg.png" group-title="RÁDIO",Clube FM 96.5 | Belo Horizonte - MG
+https://8112.brasilstream.com.br/stream
+#EXTINF:-1 tvg-id="h-light-fm-103-9-belo-horizonte-mg" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-light-fm-103-9-belo-horizonte-mg.png" group-title="RÁDIO",Light FM 103.9 | Belo Horizonte - MG
+https://8231.brasilstream.com.br/stream
+#EXTINF:-1 tvg-id="h-inconfidencia-100-9-fm-belo-horizonte-mg" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-inconfidencia-100-9-fm-belo-horizonte-mg.png" group-title="RÁDIO",Inconfidência 100.9 FM | Belo Horizonte - MG
+https://ssl.zoeweb.net/proxy/inconfidencia?mp=/stream
+#EXTINF:-1 tvg-id="h-cbn-106-1-fm-belo-horizonte-mg" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-cbn-106-1-fm-belo-horizonte-mg.png" group-title="RÁDIO",CBN 106.1 FM | Belo Horizonte - MG
+https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_BHAAC.aac
+#EXTINF:-1 tvg-id="h-bandnews-fm-89-5-belo-horizonte-mg" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-bandnews-fm-89-5-belo-horizonte-mg.png" group-title="RÁDIO",BandNews FM 89.5 | Belo Horizonte - MG
+https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_BHAAC.aac
+#EXTINF:-1 tvg-id="h-gaucha-93-7-fm-porto-alegre-rs" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-gaucha-93-7-fm-porto-alegre-rs.png" group-title="RÁDIO",Gaúcha 93.7 FM | Porto Alegre - RS
+https://liverdgaupoa.rbsdirect.com.br/primary/gaucha_rbs.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="h-atlantida-94-3-fm-porto-alegre-rs" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-atlantida-94-3-fm-porto-alegre-rs.png" group-title="RÁDIO",Atlântida 94.3 FM | Porto Alegre - RS
+https://playerservices.streamtheworld.com/api/livestream-redirect/RBS_RADIOSAAC.m3u8
+#EXTINF:-1 tvg-id="h-92-fm-porto-alegre-rs" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-92-fm-porto-alegre-rs.png" group-title="RÁDIO",92 FM | Porto Alegre - RS
+https://1592747t.ha.azioncdn.net/primary/92fm.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="h-104-fm-porto-alegre-rs" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-104-fm-porto-alegre-rs.png" group-title="RÁDIO",104 FM | Porto Alegre - RS
+https://cast4.audiostream.com.br:2651/mp3
+#EXTINF:-1 tvg-id="h-radio-grenal-95-9-fm-porto-alegre-rs" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-grenal-95-9-fm-porto-alegre-rs.png" group-title="RÁDIO",Rádio Grenal 95.9 FM | Porto Alegre - RS
+https://grenal.audiostream.com.br:20000/aac
+#EXTINF:-1 tvg-id="h-caicara-96-7-fm-porto-alegre-rs" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-caicara-96-7-fm-porto-alegre-rs.png" group-title="RÁDIO",Caiçara 96.7 FM | Porto Alegre - RS
+https://cast4.audiostream.com.br:2654/mp3
+#EXTINF:-1 tvg-id="h-guaiba-101-3-fm-porto-alegre-rs" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-guaiba-101-3-fm-porto-alegre-rs.png" group-title="RÁDIO",Guaíba 101.3 FM | Porto Alegre - RS
+https://radio.saopaulo01.com.br:10827/stream
+#EXTINF:-1 tvg-id="h-102-3-fm-porto-alegre-rs" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-102-3-fm-porto-alegre-rs.png" group-title="RÁDIO",102.3 FM | Porto Alegre - RS
+https://liverd102fm.rbsdirect.com.br/primary/ita_poa.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="h-fm-cultura-107-7-porto-alegre-rs" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-fm-cultura-107-7-porto-alegre-rs.png" group-title="RÁDIO",FM Cultura 107.7 | Porto Alegre - RS
+https://streaming.procergs.com.br:8443/fmcultura/sfmcultura/playlist.m3u8
+#EXTINF:-1 tvg-id="h-bandnews-fm-porto-alegre-rs" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-bandnews-fm-porto-alegre-rs.png" group-title="RÁDIO",BandNews FM | Porto Alegre - RS
+https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_POAAAC.aac
+#EXTINF:-1 tvg-id="h-alegria-fm-novo-hamburgo-rs" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-alegria-fm-novo-hamburgo-rs.png" group-title="RÁDIO",Alegria FM | Novo Hamburgo - RS
+https://superaudio.radio.br/stream/alegrianh
+#EXTINF:-1 tvg-id="h-massa-fm-97-7-curitiba-pr" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-massa-fm-97-7-curitiba-pr.png" group-title="RÁDIO",Massa FM 97.7 | Curitiba - PR
+https://live.virtualcast.com.br/massacuritiba
+#EXTINF:-1 tvg-id="h-jovem-pan-fm-103-9-curitiba-pr" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-jovem-pan-fm-103-9-curitiba-pr.png" group-title="RÁDIO",Jovem Pan FM 103.9 | Curitiba - PR
+https://ice.fabricahost.com.br/jpcuritiba
+#EXTINF:-1 tvg-id="h-banda-b-curitiba-pr" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-banda-b-curitiba-pr.png" group-title="RÁDIO",Banda B | Curitiba - PR
+https://ice.fabricahost.com.br/bandabctb
+#EXTINF:-1 tvg-id="h-98-fm-curitiba-pr" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-98-fm-curitiba-pr.png" group-title="RÁDIO",98 FM | Curitiba - PR
+https://playerservices.streamtheworld.com/api/livestream-redirect/98FM_CWBAAC.aac
+#EXTINF:-1 tvg-id="h-ouro-verde-105-5-fm-curitiba-pr" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-ouro-verde-105-5-fm-curitiba-pr.png" group-title="RÁDIO",Ouro Verde 105.5 FM | Curitiba - PR
+https://8522.brasilstream.com.br/stream
+#EXTINF:-1 tvg-id="h-mundo-livre-fm-curitiba-pr" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-mundo-livre-fm-curitiba-pr.png" group-title="RÁDIO",Mundo Livre FM | Curitiba - PR
+https://playerservices.streamtheworld.com/api/livestream-redirect/MUNDOLIVRE_CWBAAC_64.aac
+#EXTINF:-1 tvg-id="h-clube-fm-101-5-curitiba-pr" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-clube-fm-101-5-curitiba-pr.png" group-title="RÁDIO",Clube FM 101.5 | Curitiba - PR
+https://df1.cdnsimba.com.br/bpk-tv/Df1_fm_1015/hls/master.m3u8
+#EXTINF:-1 tvg-id="h-cbn-curitiba-pr" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-cbn-curitiba-pr.png" group-title="RÁDIO",CBN | Curitiba - PR
+https://ice.fabricahost.com.br/cbncuritiba
+#EXTINF:-1 tvg-id="h-radio-t-fm-pr" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-t-fm-pr.png" group-title="RÁDIO",Rádio T FM | PR
+https://ice.fabricahost.com.br/radiotweb
+#EXTINF:-1 tvg-id="h-atlantida-100-9-fm-florianopolis-sc" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-atlantida-100-9-fm-florianopolis-sc.png" group-title="RÁDIO",Atlântida 100.9 FM | Florianópolis - SC
+https://playerservices.streamtheworld.com/api/livestream-redirect/ATL_FLO.mp3
+#EXTINF:-1 tvg-id="h-jovem-pan-fm-101-7-florianopolis-sc" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-jovem-pan-fm-101-7-florianopolis-sc.png" group-title="RÁDIO",Jovem Pan FM 101.7 | Florianópolis - SC
+https://live.paineldj.com.br/proxy/jfloripa?mp=/stream
+#EXTINF:-1 tvg-id="h-itapema-93-7-fm-florianopolis-sc" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-itapema-93-7-fm-florianopolis-sc.png" group-title="RÁDIO",Itapema 93.7 FM | Florianópolis - SC
+https://playerservices.streamtheworld.com/api/livestream-redirect/ITA_FLO.mp3
+#EXTINF:-1 tvg-id="h-alpha-fm-florianopolis-sc" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-alpha-fm-florianopolis-sc.png" group-title="RÁDIO",Alpha FM | Florianópolis - SC
+https://radio01.zas.media/8006/stream
+#EXTINF:-1 tvg-id="h-cbn-florianopolis-sc" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-cbn-florianopolis-sc.png" group-title="RÁDIO",CBN | Florianópolis - SC
+https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_FLOAAC.aac
+#EXTINF:-1 tvg-id="h-atlantida-104-3-fm-joinville-sc" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-atlantida-104-3-fm-joinville-sc.png" group-title="RÁDIO",Atlântida 104.3 FM | Joinville - SC
+https://playerservices.streamtheworld.com/api/livestream-redirect/ATL_JOIAAC.aac
+#EXTINF:-1 tvg-id="h-piata-fm-94-3-salvador-ba" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-piata-fm-94-3-salvador-ba.png" group-title="RÁDIO",Piatã FM 94.3 | Salvador - BA
+https://streaming.livespanel.com:9430/stream
+#EXTINF:-1 tvg-id="h-bahia-fm-88-7-salvador-ba" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-bahia-fm-88-7-salvador-ba.png" group-title="RÁDIO",Bahia FM 88.7 | Salvador - BA
+https://ice.fabricahost.com.br/radiobahiafm
+#EXTINF:-1 tvg-id="h-gfm-90-1-salvador-ba" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-gfm-90-1-salvador-ba.png" group-title="RÁDIO",GFM 90.1 | Salvador - BA
+https://ice.fabricahost.com.br/radiogfm
+#EXTINF:-1 tvg-id="h-radio-metropole-101-3-fm-salvador-ba" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-metropole-101-3-fm-salvador-ba.png" group-title="RÁDIO",Rádio Metrópole 101.3 FM | Salvador - BA
+https://listen.radioking.com/radio/268642/stream/313975
+#EXTINF:-1 tvg-id="h-educadora-107-5-fm-salvador-ba" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-educadora-107-5-fm-salvador-ba.png" group-title="RÁDIO",Educadora 107.5 FM | Salvador - BA
+https://streaming.educadorafm.ba.gov.br/stream-01
+#EXTINF:-1 tvg-id="h-jovem-pan-fm-91-3-salvador-ba" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-jovem-pan-fm-91-3-salvador-ba.png" group-title="RÁDIO",Jovem Pan FM 91.3 | Salvador - BA
+https://ice.fabricahost.com.br/jpsalvador
+#EXTINF:-1 tvg-id="h-nova-brasil-104-7-fm-salvador-ba" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-nova-brasil-104-7-fm-salvador-ba.png" group-title="RÁDIO",Nova Brasil 104.7 FM | Salvador - BA
+https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_SSAAAC.aac
+#EXTINF:-1 tvg-id="h-bandnews-fm-99-1-salvador-ba" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-bandnews-fm-99-1-salvador-ba.png" group-title="RÁDIO",BandNews FM 99.1 | Salvador - BA
+https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SALAAC.aac
+#EXTINF:-1 tvg-id="h-cbn-100-7-fm-salvador-ba" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-cbn-100-7-fm-salvador-ba.png" group-title="RÁDIO",CBN 100.7 FM | Salvador - BA
+https://sv1.audiostream.com.br/radio/8030/stream
+#EXTINF:-1 tvg-id="h-nordeste-fm-95-3-feira-de-santana-ba" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-nordeste-fm-95-3-feira-de-santana-ba.png" group-title="RÁDIO",Nordeste FM 95.3 | Feira de Santana - BA
+https://cast.radiu.live:9988/stream
+#EXTINF:-1 tvg-id="h-princesa-fm-96-9-feira-de-santana-ba" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-princesa-fm-96-9-feira-de-santana-ba.png" group-title="RÁDIO",Princesa FM 96.9 | Feira de Santana - BA
+https://virtues.live:8178/stream
+#EXTINF:-1 tvg-id="h-sociedade-news-102-1-fm-feira-de-santana-ba" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-sociedade-news-102-1-fm-feira-de-santana-ba.png" group-title="RÁDIO",Sociedade News 102.1 FM | Feira de Santana - BA
+https://virtues.live:8288/stream
+#EXTINF:-1 tvg-id="h-jovem-pan-fm-100-9-feira-de-santana-ba" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-jovem-pan-fm-100-9-feira-de-santana-ba.png" group-title="RÁDIO",Jovem Pan FM 100.9 | Feira de Santana - BA
+https://8046.brasilstream.com.br/stream
+#EXTINF:-1 tvg-id="h-bahia-fm-sul-102-1-itabuna-ba" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-bahia-fm-sul-102-1-itabuna-ba.png" group-title="RÁDIO",Bahia FM Sul 102.1 | Itabuna - BA
+https://ice.fabricahost.com.br/bahiafmsul
+#EXTINF:-1 tvg-id="h-clube-fm-99-1-recife-pe" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-clube-fm-99-1-recife-pe.png" group-title="RÁDIO",Clube FM 99.1 | Recife - PE
+https://radio.saopaulo01.com.br/8016/stream
+#EXTINF:-1 tvg-id="h-recife-fm-97-5-recife-pe" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-recife-fm-97-5-recife-pe.png" group-title="RÁDIO",Recife FM 97.5 | Recife - PE
+https://ssl.zoeweb.net/proxy/recifefm?mp=/stream
+#EXTINF:-1 tvg-id="h-jovem-pan-fm-95-9-recife-pe" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-jovem-pan-fm-95-9-recife-pe.png" group-title="RÁDIO",Jovem Pan FM 95.9 | Recife - PE
+https://cast4.audiostream.com.br:20004/jp95
+#EXTINF:-1 tvg-id="h-tribuna-fm-recife-pe" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-tribuna-fm-recife-pe.png" group-title="RÁDIO",Tribuna FM | Recife - PE
+https://servidor25-4.brlogic.com:7010/live
+#EXTINF:-1 tvg-id="h-nova-brasil-94-3-fm-recife-pe" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-nova-brasil-94-3-fm-recife-pe.png" group-title="RÁDIO",Nova Brasil 94.3 FM | Recife - PE
+https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_RECAAC.aac
+#EXTINF:-1 tvg-id="h-cbn-105-7-fm-recife-pe" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-cbn-105-7-fm-recife-pe.png" group-title="RÁDIO",CBN 105.7 FM | Recife - PE
+https://video09.logicahost.com.br/cbnrecife/cbnrecife/playlist.m3u8
+#EXTINF:-1 tvg-id="h-frei-caneca-101-5-fm-recife-pe" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-frei-caneca-101-5-fm-recife-pe.png" group-title="RÁDIO",Frei Caneca 101.5 FM | Recife - PE
+https://centova3.transmissaodigital.com/proxy/freicaneca/stream
+#EXTINF:-1 tvg-id="h-radio-jornal-caruaru-pe" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-jornal-caruaru-pe.png" group-title="RÁDIO",Rádio Jornal | Caruaru - PE
+https://player-ne10-radiojornal-caruaru-audio-web.stream.uol.com.br/live/radiojornalcaruaruaudio_lsd.m3u8
+#EXTINF:-1 tvg-id="h-jangadeiro-fm-88-9-fortaleza-ce" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-jangadeiro-fm-88-9-fortaleza-ce.png" group-title="RÁDIO",Jangadeiro FM 88.9 | Fortaleza - CE
+https://stream.zeno.fm/xuh02vfzurhvv
+#EXTINF:-1 tvg-id="h-jovem-pan-fm-94-7-fortaleza-ce" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-jovem-pan-fm-94-7-fortaleza-ce.png" group-title="RÁDIO",Jovem Pan FM 94.7 | Fortaleza - CE
+https://streaming.livespanel.com:8060/stream
+#EXTINF:-1 tvg-id="h-tempo-fm-103-9-fortaleza-ce" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-tempo-fm-103-9-fortaleza-ce.png" group-title="RÁDIO",Tempo FM 103.9 | Fortaleza - CE
+https://radio.webfrequencia.com.br:8110/tempofm
+#EXTINF:-1 tvg-id="h-nova-brasil-106-5-fm-fortaleza-ce" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-nova-brasil-106-5-fm-fortaleza-ce.png" group-title="RÁDIO",Nova Brasil 106.5 FM | Fortaleza - CE
+https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_FORAAC.aac
+#EXTINF:-1 tvg-id="h-o-povo-cbn-95-5-fm-fortaleza-ce" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-o-povo-cbn-95-5-fm-fortaleza-ce.png" group-title="RÁDIO",O Povo CBN 95.5 FM | Fortaleza - CE
+https://ice.fabricahost.com.br/cbnfortaleza
+#EXTINF:-1 tvg-id="h-clube-fm-105-5-brasilia-df" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-clube-fm-105-5-brasilia-df.png" group-title="RÁDIO",Clube FM 105.5 | Brasília - DF
+https://8157.brasilstream.com.br/stream
+#EXTINF:-1 tvg-id="h-nacional-fm-96-1-brasilia-df" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-nacional-fm-96-1-brasilia-df.png" group-title="RÁDIO",Nacional FM 96.1 | Brasília - DF
+https://radionacionalfm-stream.ebc.com.br/ebc/radionacionalfm/playlist.m3u8
+#EXTINF:-1 tvg-id="h-atividade-fm-107-1-brasilia-df" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-atividade-fm-107-1-brasilia-df.png" group-title="RÁDIO",Atividade FM 107.1 | Brasília - DF
+https://streaming.livespanel.com:21071/radioatividade
+#EXTINF:-1 tvg-id="h-nova-brasil-97-5-fm-brasilia-df" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-nova-brasil-97-5-fm-brasilia-df.png" group-title="RÁDIO",Nova Brasil 97.5 FM | Brasília - DF
+https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_BSBAAC.aac
+#EXTINF:-1 tvg-id="h-cbn-95-3-fm-brasilia-df" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-cbn-95-3-fm-brasilia-df.png" group-title="RÁDIO",CBN 95.3 FM | Brasília - DF
+https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_BSBAAC.aac
+#EXTINF:-1 tvg-id="h-bandnews-fm-brasilia-df" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-bandnews-fm-brasilia-df.png" group-title="RÁDIO",BandNews FM | Brasília - DF
+https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_BSBAAC.aac
+#EXTINF:-1 tvg-id="h-radio-nacional-am-brasilia-df" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-nacional-am-brasilia-df.png" group-title="RÁDIO",Rádio Nacional AM | Brasília - DF
+https://radionacionalbrasilia-stream.ebc.com.br/index.m3u8
+#EXTINF:-1 tvg-id="h-radio-nacional-da-amazonia-df" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-nacional-da-amazonia-df.png" group-title="RÁDIO",Rádio Nacional da Amazônia | DF
+https://radionacionalamazonia-stream.ebc.com.br/ebc/radionacionalamazonia/playlist.m3u8
+#EXTINF:-1 tvg-id="h-89-a-radio-rock-goiania-go" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-89-a-radio-rock-goiania-go.png" group-title="RÁDIO",89 A Rádio Rock | Goiânia - GO
+https://ice.fabricahost.com.br/89aradiorockgo
+#EXTINF:-1 tvg-id="h-jovem-pan-fm-100-1-vitoria-es" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-jovem-pan-fm-100-1-vitoria-es.png" group-title="RÁDIO",Jovem Pan FM 100.1 | Vitória - ES
+https://shout25.crossradio.com.br:18022/1
+#EXTINF:-1 tvg-id="h-litoral-fm-vitoria-es" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-litoral-fm-vitoria-es.png" group-title="RÁDIO",Litoral FM | Vitória - ES
+https://playerservices.streamtheworld.com/api/livestream-redirect/LITORAL_VITORIAAAC.aac
+#EXTINF:-1 tvg-id="h-gazeta-fm-es" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-gazeta-fm-es.png" group-title="RÁDIO",Gazeta FM | ES
+https://playerservices.streamtheworld.com/api/livestream-redirect/GAZETA_VITORIAAAC.aac
+#EXTINF:-1 tvg-id="h-liberal-fm-97-5-belem-pa" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-liberal-fm-97-5-belem-pa.png" group-title="RÁDIO",Liberal FM 97.5 | Belém - PA
+https://s09.maxcast.com.br:8122/live
+#EXTINF:-1 tvg-id="h-rauland-fm-95-1-belem-pa" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-rauland-fm-95-1-belem-pa.png" group-title="RÁDIO",Rauland FM 95.1 | Belém - PA
+https://stm1.srvif.com:6672/stream/1/
+#EXTINF:-1 tvg-id="h-clube-do-para-belem-pa" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-clube-do-para-belem-pa.png" group-title="RÁDIO",Clube do Pará | Belém - PA
+https://carajas2.jmvstream.com/live
+#EXTINF:-1 tvg-id="h-jovem-pan-fm-107-5-belem-pa" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-jovem-pan-fm-107-5-belem-pa.png" group-title="RÁDIO",Jovem Pan FM 107.5 | Belém - PA
+https://radio01.zas.media/8038/stream
+#EXTINF:-1 tvg-id="h-mix-fm-100-7-manaus-am" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-mix-fm-100-7-manaus-am.png" group-title="RÁDIO",Mix FM 100.7 | Manaus - AM
+https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_MANAUSAAC.aac
+#EXTINF:-1 tvg-id="h-mirante-fm-96-1-sao-luis-ma" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-mirante-fm-96-1-sao-luis-ma.png" group-title="RÁDIO",Mirante FM 96.1 | São Luís - MA
+https://mirante2.jmvstream.com/stream
+#EXTINF:-1 tvg-id="h-jovem-pan-fm-102-5-sao-luis-ma" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-jovem-pan-fm-102-5-sao-luis-ma.png" group-title="RÁDIO",Jovem Pan FM 102.5 | São Luís - MA
+https://radio02.zas.media/proxy/jovempansaoluis/stream
+#EXTINF:-1 tvg-id="h-mix-fm-103-9-natal-rn" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-mix-fm-103-9-natal-rn.png" group-title="RÁDIO",Mix FM 103.9 | Natal - RN
+https://radio.saopaulo01.com.br/9324/stream
+#EXTINF:-1 tvg-id="h-94-fm-natal-rn" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-94-fm-natal-rn.png" group-title="RÁDIO",94 FM | Natal - RN
+https://cidadedosolaac.jmvstream.com/stream
+#EXTINF:-1 tvg-id="h-arapuan-fm-95-3-joao-pessoa-pb" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-arapuan-fm-95-3-joao-pessoa-pb.png" group-title="RÁDIO",Arapuan FM 95.3 | João Pessoa - PB
+https://streaming.engelhosting.com.br:10026/stream
+#EXTINF:-1 tvg-id="h-pajucara-fm-103-7-maceio-al" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-pajucara-fm-103-7-maceio-al.png" group-title="RÁDIO",Pajuçara FM 103.7 | Maceió - AL
+https://cast3.hoost.com.br:8679/stream
+#EXTINF:-1 tvg-id="h-radio-jornal-91-3-fm-aracaju-se" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-jornal-91-3-fm-aracaju-se.png" group-title="RÁDIO",Rádio Jornal 91.3 FM | Aracaju - SE
+https://str1.streamhostpg.com.br:8124/stream
+#EXTINF:-1 tvg-id="h-nova-brasil-93-5-fm-aracaju-se" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-nova-brasil-93-5-fm-aracaju-se.png" group-title="RÁDIO",Nova Brasil 93.5 FM | Aracaju - SE
+https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_ARACAJUAAC.aac
+#EXTINF:-1 tvg-id="h-jovem-pan-fm-88-7-aracaju-se" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-jovem-pan-fm-88-7-aracaju-se.png" group-title="RÁDIO",Jovem Pan FM 88.7 | Aracaju - SE
+https://8060.brasilstream.com.br/stream
+#EXTINF:-1 tvg-id="h-clube-fm-99-1-teresina-pi" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-clube-fm-99-1-teresina-pi.png" group-title="RÁDIO",Clube FM 99.1 | Teresina - PI
+https://stm4.xcast.com.br:8938/stream
+#EXTINF:-1 tvg-id="h-mix-fm-teresina-pi" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-mix-fm-teresina-pi.png" group-title="RÁDIO",Mix FM | Teresina - PI
+https://webradio.amsolution.com.br/radio/8080/mix
+#EXTINF:-1 tvg-id="h-centro-america-fm-rondonopolis-mt" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-centro-america-fm-rondonopolis-mt.png" group-title="RÁDIO",Centro América FM | Rondonópolis - MT
+https://centova.svdns.com.br:20111/stream
+#EXTINF:-1 tvg-id="h-jovem-pan-fm-102-9-rondonopolis-mt" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-jovem-pan-fm-102-9-rondonopolis-mt.png" group-title="RÁDIO",Jovem Pan FM 102.9 | Rondonópolis - MT
+https://paineldj5.com.br:20030/stream
+#EXTINF:-1 tvg-id="h-blink-102-fm-campo-grande-ms" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-blink-102-fm-campo-grande-ms.png" group-title="RÁDIO",Blink 102 FM | Campo Grande - MS
+https://playerservices.streamtheworld.com/api/livestream-redirect/BLINK102FMAAC.aac
+#EXTINF:-1 tvg-id="h-capital-95-fm-campo-grande-ms" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-capital-95-fm-campo-grande-ms.png" group-title="RÁDIO",Capital 95 FM | Campo Grande - MS
+https://stm1.srvif.com:7908/stream
+#EXTINF:-1 tvg-id="h-play-mix-fm-rio-branco-ac" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-play-mix-fm-rio-branco-ac.png" group-title="RÁDIO",Play Mix FM | Rio Branco - AC
+https://tgaurl.com.br/playmixfm
+#EXTINF:-1 tvg-id="h-hunter-fm-sertanejo" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-sertanejo.png" group-title="RÁDIO",Hunter.FM Sertanejo
+https://live.hunter.fm/sertanejo_high
+#EXTINF:-1 tvg-id="h-hunter-fm-pop" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-pop.png" group-title="RÁDIO",Hunter.FM Pop
+https://live.hunter.fm/pop_high
+#EXTINF:-1 tvg-id="h-hunter-fm-pagode" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-pagode.png" group-title="RÁDIO",Hunter.FM Pagode
+https://live.hunter.fm/pagode_high
+#EXTINF:-1 tvg-id="h-hunter-fm-rock" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-rock.png" group-title="RÁDIO",Hunter.FM Rock
+https://live.hunter.fm/rock_high
+#EXTINF:-1 tvg-id="h-hunter-fm-hits-brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-hits-brasil.png" group-title="RÁDIO",Hunter.FM Hits Brasil
+https://live.hunter.fm/hitsbrasil_high
+#EXTINF:-1 tvg-id="h-hunter-fm-moda-sertaneja" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-moda-sertaneja.png" group-title="RÁDIO",Hunter.FM Moda Sertaneja
+https://live.hunter.fm/modasertaneja_high
+#EXTINF:-1 tvg-id="h-hunter-fm-mpb" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-mpb.png" group-title="RÁDIO",Hunter.FM MPB
+https://live.hunter.fm/mpb_high
+#EXTINF:-1 tvg-id="h-hunter-fm-gospel" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-gospel.png" group-title="RÁDIO",Hunter.FM Gospel
+https://live.hunter.fm/gospel_high
+#EXTINF:-1 tvg-id="h-hunter-fm-pisadinha" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-pisadinha.png" group-title="RÁDIO",Hunter.FM Pisadinha
+https://live.hunter.fm/pisadinha_high
+#EXTINF:-1 tvg-id="h-hunter-fm-anos-80" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-anos-80.png" group-title="RÁDIO",Hunter.FM Anos 80
+https://live.hunter.fm/80s_high
+#EXTINF:-1 tvg-id="h-hunter-fm-pop-2000" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-pop-2000.png" group-title="RÁDIO",Hunter.FM Pop 2000
+https://live.hunter.fm/pop2k_high
+#EXTINF:-1 tvg-id="h-hunter-fm-tropical" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-tropical.png" group-title="RÁDIO",Hunter.FM Tropical
+https://live.hunter.fm/tropical_high
+#EXTINF:-1 tvg-id="h-hunter-fm-lo-fi" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-lo-fi.png" group-title="RÁDIO",Hunter.FM Lo-Fi
+https://live.hunter.fm/lofi_normal
+#EXTINF:-1 tvg-id="h-hunter-fm-k-pop" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-k-pop.png" group-title="RÁDIO",Hunter.FM K-Pop
+https://live.hunter.fm/kpop_high
+#EXTINF:-1 tvg-id="h-hunter-fm-master" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-master.png" group-title="RÁDIO",Hunter.FM Master
+https://live.hunter.fm/master_high
+#EXTINF:-1 tvg-id="h-beats-fm-sertanejo" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-sertanejo.png" group-title="RÁDIO",Beats FM Sertanejo
+https://stm3.xcast.com.br:8178/stream
+#EXTINF:-1 tvg-id="h-beats-fm-pagode-e-samba" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-pagode-e-samba.png" group-title="RÁDIO",Beats FM Pagode e Samba
+https://stm20.xcast.com.br:7102/stream
+#EXTINF:-1 tvg-id="h-beats-fm-forro-e-piseiro" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-forro-e-piseiro.png" group-title="RÁDIO",Beats FM Forró e Piseiro
+https://stm30.xcast.com.br:10668/stream
+#EXTINF:-1 tvg-id="h-beats-fm-modao-e-viola" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-modao-e-viola.png" group-title="RÁDIO",Beats FM Modão e Viola
+https://stm30.xcast.com.br:11906/stream
+#EXTINF:-1 tvg-id="h-beats-fm-pop-brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-pop-brasil.png" group-title="RÁDIO",Beats FM Pop Brasil
+https://stm30.xcast.com.br:11908/stream
+#EXTINF:-1 tvg-id="h-beats-fm-funk-brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-funk-brasil.png" group-title="RÁDIO",Beats FM Funk Brasil
+https://stm30.xcast.com.br:7606/stream
+#EXTINF:-1 tvg-id="h-beats-fm-axe-e-carnaval" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-axe-e-carnaval.png" group-title="RÁDIO",Beats FM Axé e Carnaval
+https://stm30.xcast.com.br:12744/stream
+#EXTINF:-1 tvg-id="h-beats-fm-romanticas" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-romanticas.png" group-title="RÁDIO",Beats FM Românticas
+https://stm30.xcast.com.br:11934/stream
+#EXTINF:-1 tvg-id="h-beats-fm-rock" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-rock.png" group-title="RÁDIO",Beats FM Rock
+https://stm30.xcast.com.br:11962/stream
+#EXTINF:-1 tvg-id="h-beats-fm-anos-60" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-anos-60.png" group-title="RÁDIO",Beats FM Anos 60
+https://stm30.xcast.com.br:12760/stream
+#EXTINF:-1 tvg-id="h-beats-fm-anos-70" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-anos-70.png" group-title="RÁDIO",Beats FM Anos 70
+https://stm30.xcast.com.br:9880/stream
+#EXTINF:-1 tvg-id="h-beats-fm-anos-80" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-anos-80.png" group-title="RÁDIO",Beats FM Anos 80
+https://stm30.xcast.com.br:11914/stream
+#EXTINF:-1 tvg-id="h-beats-fm-anos-90" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-anos-90.png" group-title="RÁDIO",Beats FM Anos 90
+https://stm30.xcast.com.br:11912/stream
+#EXTINF:-1 tvg-id="h-beats-fm-anos-2000" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-anos-2000.png" group-title="RÁDIO",Beats FM Anos 2000
+https://stm7.xcast.com.br:11022/stream
+#EXTINF:-1 tvg-id="h-beats-fm-anos-2010" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-anos-2010.png" group-title="RÁDIO",Beats FM Anos 2010
+https://stm30.xcast.com.br:12740/stream
+#EXTINF:-1 tvg-id="h-beats-fm-dance-e-house" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-dance-e-house.png" group-title="RÁDIO",Beats FM Dance e House
+https://stm30.xcast.com.br:11950/stream
+#EXTINF:-1 tvg-id="h-beats-fm-rap-e-trap" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-rap-e-trap.png" group-title="RÁDIO",Beats FM Rap e Trap
+https://stm30.xcast.com.br:11964/stream
+#EXTINF:-1 tvg-id="h-beats-fm-reggae" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-reggae.png" group-title="RÁDIO",Beats FM Reggae
+https://stm30.xcast.com.br:12750/stream
+#EXTINF:-1 tvg-id="h-beats-fm-bossa-e-jazz" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-bossa-e-jazz.png" group-title="RÁDIO",Beats FM Bossa e Jazz
+https://stm30.xcast.com.br:12756/stream
+#EXTINF:-1 tvg-id="h-beats-fm-acustico" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-acustico.png" group-title="RÁDIO",Beats FM Acústico
+https://stm30.xcast.com.br:11924/stream
+#EXTINF:-1 tvg-id="h-beats-fm-latino" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-latino.png" group-title="RÁDIO",Beats FM Latino
+https://stm30.xcast.com.br:12754/stream
+#EXTINF:-1 tvg-id="h-beats-fm-louvor-em-ingles" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-louvor-em-ingles.png" group-title="RÁDIO",Beats FM Louvor em Inglês
+https://stm9.xcast.com.br:9602/stream
+#EXTINF:-1 tvg-id="h-beats-fm-lo-fi-instrumental" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-lo-fi-instrumental.png" group-title="RÁDIO",Beats FM Lo-Fi Instrumental
+https://stm30.xcast.com.br:11932/stream
+#EXTINF:-1 tvg-id="h-beats-fm-k-pop" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-k-pop.png" group-title="RÁDIO",Beats FM K-Pop
+https://stm30.xcast.com.br:11966/stream
+#EXTINF:-1 tvg-id="h-radio-cidade-classic-rock" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-cidade-classic-rock.png" group-title="RÁDIO",Rádio Cidade Classic Rock
+https://playerservices.streamtheworld.com/api/livestream-redirect/CLASSICROCK_S01AAC_64.aac
+#EXTINF:-1 tvg-id="h-radio-cidade-drop-80" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-cidade-drop-80.png" group-title="RÁDIO",Rádio Cidade Drop 80
+https://playerservices.streamtheworld.com/api/livestream-redirect/DROP80_S01AAC.aac
+#EXTINF:-1 tvg-id="h-radio-cidade-stereo-zero" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-cidade-stereo-zero.png" group-title="RÁDIO",Rádio Cidade Stereo Zero
+https://playerservices.streamtheworld.com/api/livestream-redirect/STEREOZERO_S01AAC.aac
+#EXTINF:-1 tvg-id="h-classic-pan" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-classic-pan.png" group-title="RÁDIO",Classic Pan
+https://stream.zeno.fm/rtk4pzcome3vv
+#EXTINF:-1 tvg-id="h-alpha-mpb" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-alpha-mpb.png" group-title="RÁDIO",Alpha MPB
+https://playerservices.streamtheworld.com/api/livestream-redirect/ALPHAMPBAAC.aac
+#EXTINF:-1 tvg-id="h-metropolitana-pop" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-metropolitana-pop.png" group-title="RÁDIO",Metropolitana Pop
+https://ice.fabricahost.com.br/metrosppop
+#EXTINF:-1 tvg-id="h-metropolitana-light" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-metropolitana-light.png" group-title="RÁDIO",Metropolitana Light
+https://ice.fabricahost.com.br/metropolitanasplight
+#EXTINF:-1 tvg-id="h-metropolitana-mpb" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-metropolitana-mpb.png" group-title="RÁDIO",Metropolitana MPB
+https://ice.fabricahost.com.br/metropolitanampb
+#EXTINF:-1 tvg-id="h-metropolitana-sertanejo" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-metropolitana-sertanejo.png" group-title="RÁDIO",Metropolitana Sertanejo
+https://ice.fabricahost.com.br/metrospsertanejo
+#EXTINF:-1 tvg-id="h-sertaneja-106-7" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-sertaneja-106-7.png" group-title="RÁDIO",Sertaneja 106.7
+https://sc4s.cdn.upx.com:8067/stream
+#EXTINF:-1 tvg-id="h-radio-modao-de-viola" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-modao-de-viola.png" group-title="RÁDIO",Rádio Modão de Viola
+https://stm12.xcast.com.br:9256/stream
+#EXTINF:-1 tvg-id="h-radio-cafe-viola" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-cafe-viola.png" group-title="RÁDIO",Rádio Café Viola
+https://stm6.xcast.com.br:9328/
+#EXTINF:-1 tvg-id="h-viola-viva-caipira" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-viola-viva-caipira.png" group-title="RÁDIO",Viola Viva Caipira
+https://centova.euroti.com.br:20055/stream
+#EXTINF:-1 tvg-id="h-radio-buteco-sertanejo" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-buteco-sertanejo.png" group-title="RÁDIO",Rádio Buteco Sertanejo
+https://stream.zeno.fm/6kumndewqbruv
+#EXTINF:-1 tvg-id="h-liga-samba" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-liga-samba.png" group-title="RÁDIO",Liga Samba
+https://srv1.braudio.com.br:7308/
+#EXTINF:-1 tvg-id="h-geracao-samba-e-pagode" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-geracao-samba-e-pagode.png" group-title="RÁDIO",Geração Samba e Pagode
+https://stream.geracaoradios.com.br/listen/samba/radio
+#EXTINF:-1 tvg-id="h-radio-brasil-forro" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-brasil-forro.png" group-title="RÁDIO",Rádio Brasil Forró
+https://stm10.xcast.com.br:9296/stream
+#EXTINF:-1 tvg-id="h-radio-forro-brega" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-forro-brega.png" group-title="RÁDIO",Rádio Forró Brega
+https://stream.zeno.fm/38zc8xggntzuv
+#EXTINF:-1 tvg-id="h-axe-bahia" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-axe-bahia.png" group-title="RÁDIO",Axé Bahia
+https://stream.zenolive.com/6w9t0g80g3quv
+#EXTINF:-1 tvg-id="h-radio-batuta-mpb" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-batuta-mpb.png" group-title="RÁDIO",Rádio Batuta MPB
+https://radioims.out.airtime.pro:8000/radioims_a
+#EXTINF:-1 tvg-id="h-bossa-jazz-brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-bossa-jazz-brasil.png" group-title="RÁDIO",Bossa Jazz Brasil
+https://centova5.transmissaodigital.com:20104/live
+#EXTINF:-1 tvg-id="h-radio-roberto-carlos" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-roberto-carlos.png" group-title="RÁDIO",Rádio Roberto Carlos
+https://stream.zeno.fm/erbpkq1cz55vv
+#EXTINF:-1 tvg-id="h-80-hits-brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-80-hits-brasil.png" group-title="RÁDIO",80 Hits Brasil
+https://stm5.painelcast.com:7662/stream
+#EXTINF:-1 tvg-id="h-radio-studio-flashback" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-studio-flashback.png" group-title="RÁDIO",Rádio Studio Flashback
+https://stream.zeno.fm/6gv76f1xruquv
+#EXTINF:-1 tvg-id="h-flash-hits" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-flash-hits.png" group-title="RÁDIO",Flash Hits
+https://radio.flashhits.com.br/mp3
+#EXTINF:-1 tvg-id="h-adoro-flashback" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-adoro-flashback.png" group-title="RÁDIO",Adoro Flashback
+https://server01.ouvir.radio.br:8018/stream
+#EXTINF:-1 tvg-id="h-bons-tempos-fm" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-bons-tempos-fm.png" group-title="RÁDIO",Bons Tempos FM
+https://server02.ouvir.radio.br:8050/stream
+#EXTINF:-1 tvg-id="h-maquina-do-tempo-internacional" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-maquina-do-tempo-internacional.png" group-title="RÁDIO",Máquina do Tempo Internacional
+https://servidor28.brlogic.com:8212/live
+#EXTINF:-1 tvg-id="h-maquina-do-tempo-mpb-brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-maquina-do-tempo-mpb-brasil.png" group-title="RÁDIO",Máquina do Tempo MPB Brasil
+https://servidor28.brlogic.com:8032/live
+#EXTINF:-1 tvg-id="h-lovetimes-romanticas" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-lovetimes-romanticas.png" group-title="RÁDIO",Lovetimes - Românticas
+https://c15.radioboss.fm:8152/stream
+#EXTINF:-1 tvg-id="h-radio-dance-anos-90" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-dance-anos-90.png" group-title="RÁDIO",Rádio Dance Anos 90
+https://stream.zeno.fm/zx9h2b61u8quv
+#EXTINF:-1 tvg-id="h-eurodance-90-s-best" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-eurodance-90-s-best.png" group-title="RÁDIO",Eurodance 90's Best
+https://stream.zeno.fm/pdgmg8eu8k0uv
+#EXTINF:-1 tvg-id="h-radio-dance-anos-2000" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-dance-anos-2000.png" group-title="RÁDIO",Rádio Dance Anos 2000
+https://cloud1.cdnseguro.com:2190/
+#EXTINF:-1 tvg-id="h-top-funk" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-top-funk.png" group-title="RÁDIO",Top Funk
+https://stream.zeno.fm/k9gy85cgwy8uv
+#EXTINF:-1 tvg-id="h-radio-rap-brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-rap-brasil.png" group-title="RÁDIO",Rádio Rap Brasil
+https://stream.zeno.fm/7c83b37e32quv
+#EXTINF:-1 tvg-id="h-br-the-classic-rock" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-br-the-classic-rock.png" group-title="RÁDIO",BR The Classic Rock
+https://stream.zeno.fm/nbq1aq62gd0uv
+#EXTINF:-1 tvg-id="h-radio-rock-light" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-rock-light.png" group-title="RÁDIO",Rádio Rock Light
+https://stm1.stmsrv.com:8292/stream
+#EXTINF:-1 tvg-id="h-metal-zone-radio" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-metal-zone-radio.png" group-title="RÁDIO",Metal Zone Radio
+https://srv8.ipstm.net:32224/stream
+#EXTINF:-1 tvg-id="h-planeta-reggae" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-planeta-reggae.png" group-title="RÁDIO",Planeta Reggae
+https://stream3.svrdedicado.org:8302/stream
+#EXTINF:-1 tvg-id="h-radio-reggae-brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-reggae-brasil.png" group-title="RÁDIO",Rádio Reggae Brasil
+https://casthttps.suaradionanet.net/13805/stream
+#EXTINF:-1 tvg-id="h-smooth-jazz-lounge" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-smooth-jazz-lounge.png" group-title="RÁDIO",Smooth Jazz Lounge
+https://radio4.vip-radios.fm:18060/stream-128kmp3-SmoothJazzLounge
+#EXTINF:-1 tvg-id="h-smooth-jazz-brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-smooth-jazz-brasil.png" group-title="RÁDIO",Smooth Jazz Brasil
+https://sc4s.cdn.upx.com:8176/stream
+#EXTINF:-1 tvg-id="h-gold-classic" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-gold-classic.png" group-title="RÁDIO",Gold Classic
+https://centova2.svdns.com.br:20009/stream
+#EXTINF:-1 tvg-id="h-gold-instrumental" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-gold-instrumental.png" group-title="RÁDIO",Gold Instrumental
+https://centova2.svdns.com.br:20038/stream
+#EXTINF:-1 tvg-id="h-radio-gospel-kids" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-gospel-kids.png" group-title="RÁDIO",Rádio Gospel Kids
+https://radiosnet.site/stream/radiogospelkids
 #EXTINF:-1 tvg-id="h-foz-do-iguacu-ponte-da-amizade-pr" tvg-name="Foz do Iguaçu: Ponte da Amizade - PR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d9.png" group-title="CÂMERAS AO VIVO",Foz do Iguaçu: Ponte da Amizade - PR
 https://5b33b873179a2.streamlock.net:1443/camerapontefoz/camerapontefoz.stream/chunklist.m3u8
 #EXTINF:-1 tvg-id="h-catve-avenida-ao-vivo-pr" tvg-name="Catve: Avenida ao Vivo - PR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d9.png" group-title="CÂMERAS AO VIVO",Catve: Avenida ao Vivo - PR
