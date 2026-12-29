@@ -1,0 +1,2266 @@
+{
+"TV Brasil Internacional": [
+"limpa",
+"n-tv-brasil-internacional.png"
+],
+"Rede Meio Norte - PI": [
+"escudo",
+"n-rede-meio-norte-pi.png"
+],
+"Rede Minas - MG": [
+"escudo",
+"n-rede-minas-mg.png"
+],
+"Amazon Sat - AM": [
+"escudo",
+"n-amazon-sat-am.png"
+],
+"Astral TV - SP": [
+"escudo",
+"n-astral-tv-sp.png"
+],
+"Primer TV - SC": [
+"limpa",
+"n-primer-tv-sc.png"
+],
+"Nossa TV - RN": [
+"limpa",
+"n-nossa-tv-rn.png"
+],
+"InterTV Alto Litoral - RJ": [
+"oficial",
+"n-intertv-alto-litoral-rj.png"
+],
+"InterTV Cabugi - RN": [
+"oficial",
+"n-intertv-cabugi-rn.png"
+],
+"Inter TV Grande Minas - MG": [
+"oficial",
+"n-inter-tv-grande-minas-mg.png"
+],
+"Inter TV dos Vales - MG": [
+"oficial",
+"n-inter-tv-dos-vales-mg.png"
+],
+"TV Vila Real - MT": [
+"escudo",
+"n-tv-vila-real-mt.png"
+],
+"TV Antena 10 - PI": [
+"limpa",
+"n-tv-antena-10-pi.png"
+],
+"TV Conquista - MT": [
+"limpa",
+"n-tv-conquista-mt.png"
+],
+"Rede Massa - PR": [
+"limpa",
+"n-rede-massa-pr.png"
+],
+"TV Alterosa - MG": [
+"limpa",
+"n-tv-alterosa-mg.png"
+],
+"VTV - SP": [
+"escudo",
+"n-vtv-sp.png"
+],
+"TV Guajará - PA": [
+"limpa",
+"n-tv-guajara-pa.png"
+],
+"TV Paraense - PA": [
+"escudo",
+"n-tv-paraense-pa.png"
+],
+"SCC SBT - SC": [
+"escudo",
+"n-scc-sbt-sc.png"
+],
+"RedeTV! Paraná - PR": [
+"escudo",
+"n-redetv-parana-pr.png"
+],
+"TV Guará Caxias - MA": [
+"limpa",
+"n-tv-guara-caxias-ma.png"
+],
+"SGC TV - RO": [
+"escudo",
+"n-sgc-tv-ro.png"
+],
+"Catve - PR": [
+"escudo",
+"n-catve-pr.png"
+],
+"TVC Panorama - SC": [
+"escudo",
+"n-tvc-panorama-sc.png"
+],
+"TV Brasil Central - GO": [
+"escudo",
+"n-tv-brasil-central-go.png"
+],
+"TV Mais News - MT": [
+"escudo",
+"n-tv-mais-news-mt.png"
+],
+"TVC Concórdia - MS": [
+"escudo",
+"n-tvc-concordia-ms.png"
+],
+"TV Plan - MG": [
+"escudo",
+"n-tv-plan-mg.png"
+],
+"Entorno Sul TV - DF": [
+"limpa",
+"n-entorno-sul-tv-df.png"
+],
+"Guia TV - PB": [
+"limpa",
+"n-guia-tv-pb.png"
+],
+"TV UFG - GO": [
+"limpa",
+"n-tv-ufg-go.png"
+],
+"TV Serra do Mar - SP": [
+"escudo",
+"n-tv-serra-do-mar-sp.png"
+],
+"Foz TV - PR": [
+"limpa",
+"n-foz-tv-pr.png"
+],
+"TV Brasil | TVE - RS": [
+"limpa",
+"n-tv-brasil-tve-rs.png"
+],
+"TVE - MS": [
+"escudo",
+"n-tve-ms.png"
+],
+"TV Brasil Oeste - MT": [
+"escudo",
+"n-tv-brasil-oeste-mt.png"
+],
+"TV Gazeta - GO": [
+"escudo",
+"n-tv-gazeta-go.png"
+],
+"TV Gazeta Norte de Minas - MG": [
+"escudo",
+"n-tv-gazeta-norte-de-minas-mg.png"
+],
+"DAZN 4": [
+"oficial",
+"n-dazn-4.png"
+],
+"Atitude New - SP": [
+"limpa",
+"n-atitude-new-sp.png"
+],
+"Motorvision 1": [
+"oficial",
+"n-motorvision-1.png"
+],
+"Motorvision 2": [
+"oficial",
+"n-motorvision-2.png"
+],
+"AMC": [
+"oficial",
+"n-amc.png"
+],
+"Eurochannel": [
+"oficial",
+"n-eurochannel.png"
+],
+"Warner Channel": [
+"oficial",
+"n-warner-channel.png"
+],
+"Urban Retro": [
+"escudo",
+"n-urban-retro.png"
+],
+"MyTime Movie Network": [
+"escudo",
+"n-mytime-movie-network.png"
+],
+"Cinemonde": [
+"escudo",
+"n-cinemonde.png"
+],
+"Classique TV": [
+"limpa",
+"n-classique-tv.png"
+],
+"Darkflix": [
+"escudo",
+"n-darkflix.png"
+],
+"Soul Cine Clube": [
+"escudo",
+"n-soul-cine-clube.png"
+],
+"Film Plus TV": [
+"escudo",
+"n-film-plus-tv.png"
+],
+"Grjngo Brasil": [
+"escudo",
+"n-grjngo-brasil.png"
+],
+"Western Bound": [
+"escudo",
+"n-western-bound.png"
+],
+"24 Horas": [
+"oficial",
+"n-24-horas.png"
+],
+"A Culpa É do Cabral": [
+"oficial",
+"n-a-culpa-e-do-cabral.png"
+],
+"A Diarista": [
+"oficial",
+"n-a-diarista.png"
+],
+"A Família Addams (1964)": [
+"escudo",
+"n-a-familia-addams-1964.png"
+],
+"A Grande Família": [
+"oficial",
+"n-a-grande-familia.png"
+],
+"A Rocha Encantada": [
+"oficial",
+"n-a-rocha-encantada.png"
+],
+"A Rocha Encantada: De Volta à Caverna": [
+"oficial",
+"n-a-rocha-encantada-de-volta-a-caverna.png"
+],
+"Agentes da S.H.I.E.L.D. da Marvel": [
+"oficial",
+"n-agentes-da-s-h-i-e-l-d-da-marvel.png"
+],
+"Alf, o ETeimoso": [
+"oficial",
+"n-alf-o-eteimoso.png"
+],
+"Anos Incríveis": [
+"oficial",
+"n-anos-incriveis.png"
+],
+"As Visões da Raven": [
+"oficial",
+"n-as-visoes-da-raven.png"
+],
+"Big Bang: A Teoria": [
+"oficial",
+"n-big-bang-a-teoria.png"
+],
+"Breaking Bad": [
+"oficial",
+"n-breaking-bad.png"
+],
+"Brooklyn Nine-Nine: Lei e Desordem": [
+"oficial",
+"n-brooklyn-nine-nine-lei-e-desordem.png"
+],
+"Castelo Rá-Tim-Bum": [
+"oficial",
+"n-castelo-ra-tim-bum.png"
+],
+"Cavaleiro da Lua": [
+"oficial",
+"n-cavaleiro-da-lua.png"
+],
+"Chapolin Colorado": [
+"oficial",
+"n-chapolin-colorado.png"
+],
+"Chaves": [
+"oficial",
+"n-chaves.png"
+],
+"Chefs de Alto Nível com Gordon Ramsay": [
+"oficial",
+"n-chefs-de-alto-nivel-com-gordon-ramsay.png"
+],
+"CSI: Cyber": [
+"oficial",
+"n-csi-cyber.png"
+],
+"CSI: Investigação Criminal": [
+"oficial",
+"n-csi-investigacao-criminal.png"
+],
+"CSI: Miami": [
+"oficial",
+"n-csi-miami.png"
+],
+"CSI: Nova York": [
+"oficial",
+"n-csi-nova-york.png"
+],
+"CSI: Vegas": [
+"oficial",
+"n-csi-vegas.png"
+],
+"De Férias com o Ex Brasil": [
+"oficial",
+"n-de-ferias-com-o-ex-brasil.png"
+],
+"Demolidor": [
+"oficial",
+"n-demolidor.png"
+],
+"Dois Homens e Meio": [
+"oficial",
+"n-dois-homens-e-meio.png"
+],
+"Dr. House": [
+"oficial",
+"n-dr-house.png"
+],
+"Drake e Josh": [
+"oficial",
+"n-drake-e-josh.png"
+],
+"Eu, a Patroa e as Crianças": [
+"oficial",
+"n-eu-a-patroa-e-as-criancas.png"
+],
+"Falcão e o Soldado Invernal": [
+"oficial",
+"n-falcao-e-o-soldado-invernal.png"
+],
+"Família Dinossauros": [
+"oficial",
+"n-familia-dinossauros.png"
+],
+"Friends": [
+"oficial",
+"n-friends.png"
+],
+"Game of Thrones": [
+"oficial",
+"n-game-of-thrones.png"
+],
+"Hannah Montana": [
+"oficial",
+"n-hannah-montana.png"
+],
+"iCarly": [
+"oficial",
+"n-icarly.png"
+],
+"Invasão Secreta": [
+"oficial",
+"n-invasao-secreta.png"
+],
+"Kenan e Kel": [
+"oficial",
+"n-kenan-e-kel.png"
+],
+"Lady Night": [
+"escudo",
+"n-lady-night.png"
+],
+"Largados e Pelados": [
+"oficial",
+"n-largados-e-pelados.png"
+],
+"Largados e Pelados: A Tribo": [
+"oficial",
+"n-largados-e-pelados-a-tribo.png"
+],
+"Largados e Pelados: Latinos": [
+"oficial",
+"n-largados-e-pelados-latinos.png"
+],
+"Linha Direta": [
+"oficial",
+"n-linha-direta.png"
+],
+"Lista Negra": [
+"oficial",
+"n-lista-negra.png"
+],
+"Lista Negra: Redenção": [
+"oficial",
+"n-lista-negra-redencao.png"
+],
+"Loki": [
+"oficial",
+"n-loki.png"
+],
+"Lost": [
+"oficial",
+"n-lost.png"
+],
+"MacGyver": [
+"oficial",
+"n-macgyver.png"
+],
+"MacGyver - Profissão: Perigo": [
+"oficial",
+"n-macgyver-profissao-perigo.png"
+],
+"Marvel - Agente Carter": [
+"oficial",
+"n-marvel-agente-carter.png"
+],
+"Marvel - Jessica Jones": [
+"oficial",
+"n-marvel-jessica-jones.png"
+],
+"Marvel - Luke Cage": [
+"oficial",
+"n-marvel-luke-cage.png"
+],
+"Marvel - O Justiceiro": [
+"oficial",
+"n-marvel-o-justiceiro.png"
+],
+"Marvel - Os Defensores": [
+"oficial",
+"n-marvel-os-defensores.png"
+],
+"Marvel - Punho de Ferro": [
+"oficial",
+"n-marvel-punho-de-ferro.png"
+],
+"MasterChef": [
+"oficial",
+"n-masterchef.png"
+],
+"MasterChef Confeitaria": [
+"oficial",
+"n-masterchef-confeitaria.png"
+],
+"MasterChef Júnior": [
+"oficial",
+"n-masterchef-junior.png"
+],
+"Meu Papai (Ainda) É Noel": [
+"oficial",
+"n-meu-papai-ainda-e-noel.png"
+],
+"Monk: Um Detetive Diferente": [
+"oficial",
+"n-monk-um-detetive-diferente.png"
+],
+"Mr. Bean": [
+"oficial",
+"n-mr-bean.png"
+],
+"Ms. Marvel": [
+"oficial",
+"n-ms-marvel.png"
+],
+"Mulher-Hulk: Defensora de Heróis": [
+"oficial",
+"n-mulher-hulk-defensora-de-herois.png"
+],
+"Mundo da Lua": [
+"oficial",
+"n-mundo-da-lua.png"
+],
+"Muppet Show": [
+"oficial",
+"n-muppet-show.png"
+],
+"NCIS Havaí: Investigações Criminais": [
+"oficial",
+"n-ncis-havai-investigacoes-criminais.png"
+],
+"NCIS: Investigação Naval": [
+"oficial",
+"n-ncis-investigacao-naval.png"
+],
+"NCIS: Los Angeles": [
+"oficial",
+"n-ncis-los-angeles.png"
+],
+"NCIS: Nova Orleans": [
+"oficial",
+"n-ncis-nova-orleans.png"
+],
+"O Mentalista": [
+"oficial",
+"n-o-mentalista.png"
+],
+"Os Normais": [
+"oficial",
+"n-os-normais.png"
+],
+"Os Suburbanos": [
+"escudo",
+"n-os-suburbanos.png"
+],
+"Os Trapalhões": [
+"oficial",
+"n-os-trapalhoes.png"
+],
+"Peaky Blinders: Sangue, Apostas e Navalhas": [
+"oficial",
+"n-peaky-blinders-sangue-apostas-e-navalhas.png"
+],
+"Pesadelo na Cozinha": [
+"oficial",
+"n-pesadelo-na-cozinha.png"
+],
+"Pessoa de Interesse": [
+"oficial",
+"n-pessoa-de-interesse.png"
+],
+"Ponto Cego": [
+"oficial",
+"n-ponto-cego.png"
+],
+"Rio Shore": [
+"oficial",
+"n-rio-shore.png"
+],
+"Round 6": [
+"oficial",
+"n-round-6.png"
+],
+"Round 6: O Desafio": [
+"oficial",
+"n-round-6-o-desafio.png"
+],
+"Sai de Baixo": [
+"oficial",
+"n-sai-de-baixo.png"
+],
+"Seinfeld": [
+"oficial",
+"n-seinfeld.png"
+],
+"Sexo e a Cidade": [
+"oficial",
+"n-sexo-e-a-cidade.png"
+],
+"Shark Tank Brasil: Negociando com Tubarões": [
+"oficial",
+"n-shark-tank-brasil-negociando-com-tubaroes.png"
+],
+"Sítio do Pica-Pau Amarelo": [
+"oficial",
+"n-sitio-do-pica-pau-amarelo.png"
+],
+"Sob Pressão": [
+"oficial",
+"n-sob-pressao.png"
+],
+"Soltos": [
+"oficial",
+"n-soltos.png"
+],
+"Stranger Things": [
+"oficial",
+"n-stranger-things.png"
+],
+"Supergirl": [
+"oficial",
+"n-supergirl.png"
+],
+"The Boys": [
+"oficial",
+"n-the-boys.png"
+],
+"The Good Doctor: O Bom Doutor": [
+"oficial",
+"n-the-good-doctor-o-bom-doutor.png"
+],
+"The Office": [
+"oficial",
+"n-the-office.png"
+],
+"Todo Mundo Odeia o Chris": [
+"oficial",
+"n-todo-mundo-odeia-o-chris.png"
+],
+"Toma Lá, Dá Cá": [
+"oficial",
+"n-toma-la-da-ca.png"
+],
+"Três É Demais": [
+"oficial",
+"n-tres-e-demais.png"
+],
+"Turma da Mônica - A Série": [
+"oficial",
+"n-turma-da-monica-a-serie.png"
+],
+"Um Maluco no Pedaço": [
+"oficial",
+"n-um-maluco-no-pedaco.png"
+],
+"Vai que Cola": [
+"oficial",
+"n-vai-que-cola.png"
+],
+"WandaVision": [
+"oficial",
+"n-wandavision.png"
+],
+"Xena: A Princesa Guerreira": [
+"oficial",
+"n-xena-a-princesa-guerreira.png"
+],
+"Zorro": [
+"oficial",
+"n-zorro.png"
+],
+"Prime Box Brazil": [
+"oficial",
+"n-prime-box-brazil.png"
+],
+"Reis": [
+"escudo",
+"n-reis.png"
+],
+"Pequenas Grandes Mulheres: LA": [
+"escudo",
+"n-pequenas-grandes-mulheres-la.png"
+],
+"Wedo TV Pele Selvagem": [
+"escudo",
+"n-wedo-tv-pele-selvagem.png"
+],
+"HGTV": [
+"oficial",
+"n-hgtv.png"
+],
+"TLC": [
+"limpa",
+"n-tlc.png"
+],
+"Arte 1": [
+"escudo",
+"n-arte-1.png"
+],
+"Canal Educação": [
+"escudo",
+"n-canal-educacao.png"
+],
+"Curta!": [
+"limpa",
+"n-curta.png"
+],
+"TV Paraná Turismo - PR": [
+"limpa",
+"n-tv-parana-turismo-pr.png"
+],
+"Royalworld": [
+"escudo",
+"n-royalworld.png"
+],
+"Ocean Vibes": [
+"escudo",
+"n-ocean-vibes.png"
+],
+"A Beleza Secreta dos Animais": [
+"oficial",
+"n-a-beleza-secreta-dos-animais.png"
+],
+"Aeroporto: Área Restrita": [
+"oficial",
+"n-aeroporto-area-restrita.png"
+],
+"Aeroporto: Estados Unidos": [
+"oficial",
+"n-aeroporto-estados-unidos.png"
+],
+"Alienígenas do Passado": [
+"oficial",
+"n-alienigenas-do-passado.png"
+],
+"Febre do Ouro": [
+"oficial",
+"n-febre-do-ouro.png"
+],
+"Operação Fronteira Brasil": [
+"oficial",
+"n-operacao-fronteira-brasil.png"
+],
+"Operação Fronteira: América do Sul": [
+"oficial",
+"n-operacao-fronteira-america-do-sul.png"
+],
+"Operação Fronteira: Itália": [
+"oficial",
+"n-operacao-fronteira-italia.png"
+],
+"Operação Fronteira: Suécia": [
+"escudo",
+"n-operacao-fronteira-suecia.png"
+],
+"60 Dias Infiltrados na Prisão": [
+"escudo",
+"n-60-dias-infiltrados-na-prisao.png"
+],
+"Anime TV": [
+"limpa",
+"n-anime-tv.png"
+],
+"Beyblade": [
+"oficial",
+"n-beyblade.png"
+],
+"Beyblade: Metal Fusion": [
+"oficial",
+"n-beyblade-metal-fusion.png"
+],
+"Boruto: Naruto Next Generations": [
+"oficial",
+"n-boruto-naruto-next-generations.png"
+],
+"Boruto: Naruto Next Generations 2": [
+"oficial",
+"n-boruto-naruto-next-generations-2.png"
+],
+"Digimon": [
+"oficial",
+"n-digimon.png"
+],
+"Dragon Ball GT": [
+"limpa",
+"n-dragon-ball-gt.png"
+],
+"Dragon Ball Z": [
+"limpa",
+"n-dragon-ball-z.png"
+],
+"Medabots": [
+"oficial",
+"n-medabots.png"
+],
+"O Fantástico Jaspion": [
+"oficial",
+"n-o-fantastico-jaspion.png"
+],
+"One Piece": [
+"oficial",
+"n-one-piece.png"
+],
+"Os Cavaleiros do Zodíaco: A Saga de Hades": [
+"oficial",
+"n-os-cavaleiros-do-zodiaco-a-saga-de-hades.png"
+],
+"Os Cavaleiros do Zodíaco - Saga do Santuário": [
+"escudo",
+"n-os-cavaleiros-do-zodiaco-saga-do-santuario.png"
+],
+"Pokémon": [
+"oficial",
+"n-pokemon.png"
+],
+"Samurai Warriors - Sengoku Musou [L]": [
+"escudo",
+"n-samurai-warriors-sengoku-musou-l.png"
+],
+"Shaman King": [
+"oficial",
+"n-shaman-king.png"
+],
+"Street Fighter II: Victory": [
+"oficial",
+"n-street-fighter-ii-victory.png"
+],
+"Yu-Gi-Oh!": [
+"oficial",
+"n-yu-gi-oh.png"
+],
+"2 Cachorros Bobos": [
+"oficial",
+"n-2-cachorros-bobos.png"
+],
+"3 Palavrinhas": [
+"escudo",
+"n-3-palavrinhas.png"
+],
+"44 Gatos": [
+"oficial",
+"n-44-gatos.png"
+],
+"A Casa do Mickey Mouse": [
+"oficial",
+"n-a-casa-do-mickey-mouse.png"
+],
+"A Casa Mágica da Gabby": [
+"oficial",
+"n-a-casa-magica-da-gabby.png"
+],
+"A Corrida Maluca": [
+"oficial",
+"n-a-corrida-maluca.png"
+],
+"A Formiga Atômica": [
+"oficial",
+"n-a-formiga-atomica.png"
+],
+"A Guarda do Leão": [
+"oficial",
+"n-a-guarda-do-leao.png"
+],
+"A Lenda de Korra": [
+"oficial",
+"n-a-lenda-de-korra.png"
+],
+"A Nova Pantera Cor-de-Rosa": [
+"escudo",
+"n-a-nova-pantera-cor-de-rosa.png"
+],
+"A Pedra dos Sonhos": [
+"oficial",
+"n-a-pedra-dos-sonhos.png"
+],
+"A Pequena Sereia": [
+"oficial",
+"n-a-pequena-sereia.png"
+],
+"A Vaca e o Frango": [
+"oficial",
+"n-a-vaca-e-o-frango.png"
+],
+"American Dad!": [
+"oficial",
+"n-american-dad.png"
+],
+"Ana Pimentinha": [
+"oficial",
+"n-ana-pimentinha.png"
+],
+"Andy Panda (1939)": [
+"escudo",
+"n-andy-panda-1939.png"
+],
+"Angry Birds: A Ilha Misteriosa": [
+"oficial",
+"n-angry-birds-a-ilha-misteriosa.png"
+],
+"Angry Birds: Loucuras de Verão": [
+"oficial",
+"n-angry-birds-loucuras-de-verao.png"
+],
+"Animaniacs": [
+"oficial",
+"n-animaniacs.png"
+],
+"Apenas um Show": [
+"oficial",
+"n-apenas-um-show.png"
+],
+"As Aventuras de Blinky Bill": [
+"escudo",
+"n-as-aventuras-de-blinky-bill.png"
+],
+"As Aventuras de Jackie Chan": [
+"oficial",
+"n-as-aventuras-de-jackie-chan.png"
+],
+"As Aventuras de Tintim": [
+"oficial",
+"n-as-aventuras-de-tintim.png"
+],
+"As Aventuras de Tom e Jerry": [
+"oficial",
+"n-as-aventuras-de-tom-e-jerry.png"
+],
+"As Aventuras do Batman": [
+"oficial",
+"n-as-aventuras-do-batman.png"
+],
+"As Meninas Superpoderosas": [
+"oficial",
+"n-as-meninas-superpoderosas.png"
+],
+"As Meninas Superpoderosas (1998)": [
+"escudo",
+"n-as-meninas-superpoderosas-1998.png"
+],
+"As Novas Aventuras de Gasparzinho": [
+"oficial",
+"n-as-novas-aventuras-de-gasparzinho.png"
+],
+"As Tartarugas Ninjas": [
+"oficial",
+"n-as-tartarugas-ninjas.png"
+],
+"As Terríveis Aventuras de Billy e Mandy": [
+"oficial",
+"n-as-terriveis-aventuras-de-billy-e-mandy.png"
+],
+"As Trapalhadas de Flapjack": [
+"oficial",
+"n-as-trapalhadas-de-flapjack.png"
+],
+"Avatar: A Lenda de Aang": [
+"oficial",
+"n-avatar-a-lenda-de-aang.png"
+],
+"Baby": [
+"escudo",
+"n-baby.png"
+],
+"Barbie: Dreamhouse Adventures": [
+"oficial",
+"n-barbie-dreamhouse-adventures.png"
+],
+"Batman do Futuro": [
+"oficial",
+"n-batman-do-futuro.png"
+],
+"Batman: A Série Animada": [
+"oficial",
+"n-batman-a-serie-animada.png"
+],
+"Ben 10": [
+"oficial",
+"n-ben-10.png"
+],
+"Ben 10: Força Alienígena": [
+"oficial",
+"n-ben-10-forca-alienigena.png"
+],
+"Ben 10: Omniverse": [
+"oficial",
+"n-ben-10-omniverse.png"
+],
+"Ben 10: Supremacia Alienígena": [
+"oficial",
+"n-ben-10-supremacia-alienigena.png"
+],
+"Big Mouth": [
+"oficial",
+"n-big-mouth.png"
+],
+"Bluey": [
+"oficial",
+"n-bluey.png"
+],
+"Bob Esponja Calça Quadrada": [
+"oficial",
+"n-bob-esponja-calca-quadrada.png"
+],
+"BoJack Horseman": [
+"oficial",
+"n-bojack-horseman.png"
+],
+"Caillou": [
+"oficial",
+"n-caillou.png"
+],
+"Carrossel": [
+"oficial",
+"n-carrossel.png"
+],
+"Caverna do Dragão": [
+"oficial",
+"n-caverna-do-dragao.png"
+],
+"Coragem, o Cão Covarde": [
+"oficial",
+"n-coragem-o-cao-covarde.png"
+],
+"Corrida Maluca": [
+"oficial",
+"n-corrida-maluca.png"
+],
+"D.P.A. - Detetives do Prédio Azul": [
+"oficial",
+"n-d-p-a-detetives-do-predio-azul.png"
+],
+"Daniel Tigre": [
+"oficial",
+"n-daniel-tigre.png"
+],
+"Danny Phantom": [
+"oficial",
+"n-danny-phantom.png"
+],
+"Darkwing Duck": [
+"oficial",
+"n-darkwing-duck.png"
+],
+"Dennis, o Pimentinha": [
+"escudo",
+"n-dennis-o-pimentinha.png"
+],
+"Desenhos Bíblicos": [
+"oficial",
+"n-desenhos-biblicos.png"
+],
+"Dom Pixote": [
+"oficial",
+"n-dom-pixote.png"
+],
+"Dora, a Aventureira": [
+"oficial",
+"n-dora-a-aventureira.png"
+],
+"Doug": [
+"oficial",
+"n-doug.png"
+],
+"Du, Dudu e Edu": [
+"oficial",
+"n-du-dudu-e-edu.png"
+],
+"DuckTales: Os Caçadores de Aventuras": [
+"oficial",
+"n-ducktales-os-cacadores-de-aventuras.png"
+],
+"Ei Arnold!": [
+"oficial",
+"n-ei-arnold.png"
+],
+"Esquadrilha Parafuso": [
+"oficial",
+"n-esquadrilha-parafuso.png"
+],
+"Eu Sou Groot": [
+"oficial",
+"n-eu-sou-groot.png"
+],
+"Freakazoid: Alto Forte e Maluco": [
+"oficial",
+"n-freakazoid-alto-forte-e-maluco.png"
+],
+"Futurama": [
+"oficial",
+"n-futurama.png"
+],
+"George, o Curioso": [
+"oficial",
+"n-george-o-curioso.png"
+],
+"Gravity Falls: Um Verão de Mistérios": [
+"oficial",
+"n-gravity-falls-um-verao-de-misterios.png"
+],
+"Gus: O Pequeno Cavaleiro": [
+"oficial",
+"n-gus-o-pequeno-cavaleiro.png"
+],
+"He-Man e os Defensores do Universo": [
+"oficial",
+"n-he-man-e-os-defensores-do-universo.png"
+],
+"Homem de Ferro e Seus Amigos Incríveis": [
+"oficial",
+"n-homem-de-ferro-e-seus-amigos-incriveis.png"
+],
+"Hora de Aventura": [
+"oficial",
+"n-hora-de-aventura.png"
+],
+"Hora do Recreio": [
+"oficial",
+"n-hora-do-recreio.png"
+],
+"Irmão do Jorel": [
+"oficial",
+"n-irmao-do-jorel.png"
+],
+"Johnny Test": [
+"oficial",
+"n-johnny-test.png"
+],
+"Josie e as Gatinhas no Espaço": [
+"oficial",
+"n-josie-e-as-gatinhas-no-espaco.png"
+],
+"Kick Buttowski: Um Projeto de Dublê": [
+"oficial",
+"n-kick-buttowski-um-projeto-de-duble.png"
+],
+"Kid vs. Kat": [
+"oficial",
+"n-kid-vs-kat.png"
+],
+"Kung Fu Panda: Lendas do Dragão Guerreiro": [
+"oficial",
+"n-kung-fu-panda-lendas-do-dragao-guerreiro.png"
+],
+"Kung Fu Panda: O Cavaleiro Dragão": [
+"oficial",
+"n-kung-fu-panda-o-cavaleiro-dragao.png"
+],
+"Larva: Ilhados": [
+"oficial",
+"n-larva-ilhados.png"
+],
+"Liga da Justiça": [
+"oficial",
+"n-liga-da-justica.png"
+],
+"Liga da Justiça sem Limites": [
+"oficial",
+"n-liga-da-justica-sem-limites.png"
+],
+"Lilo e Stitch: A Série": [
+"oficial",
+"n-lilo-e-stitch-a-serie.png"
+],
+"Loopy de Loop": [
+"escudo",
+"n-loopy-de-loop.png"
+],
+"Luluzinha": [
+"oficial",
+"n-luluzinha.png"
+],
+"Madagascar: Pequenos Selvagens": [
+"oficial",
+"n-madagascar-pequenos-selvagens.png"
+],
+"Maguila, o Gorila": [
+"oficial",
+"n-maguila-o-gorila.png"
+],
+"Manda-Chuva": [
+"oficial",
+"n-manda-chuva.png"
+],
+"Marvel: Homem-Aranha": [
+"oficial",
+"n-marvel-homem-aranha.png"
+],
+"Masha e o Urso": [
+"oficial",
+"n-masha-e-o-urso.png"
+],
+"Miraculous: As Aventuras de Ladybug": [
+"oficial",
+"n-miraculous-as-aventuras-de-ladybug.png"
+],
+"Mucha Lucha": [
+"oficial",
+"n-mucha-lucha.png"
+],
+"O Incrível Mundo de Gumball": [
+"oficial",
+"n-o-incrivel-mundo-de-gumball.png"
+],
+"O Laboratório de Dexter": [
+"oficial",
+"n-o-laboratorio-de-dexter.png"
+],
+"O Marinheiro Popeye": [
+"oficial",
+"n-o-marinheiro-popeye.png"
+],
+"O Novo Pica-Pau": [
+"oficial",
+"n-o-novo-pica-pau.png"
+],
+"O Pequeno Urso": [
+"oficial",
+"n-o-pequeno-urso.png"
+],
+"O Scooby-Doo e Bionicão Show": [
+"oficial",
+"n-o-scooby-doo-e-bionicao-show.png"
+],
+"O Show da Luna": [
+"oficial",
+"n-o-show-da-luna.png"
+],
+"O Show de Tom e Jerry": [
+"oficial",
+"n-o-show-de-tom-e-jerry.png"
+],
+"O Show dos Looney Tunes": [
+"oficial",
+"n-o-show-dos-looney-tunes.png"
+],
+"Os Flintstones": [
+"oficial",
+"n-os-flintstones.png"
+],
+"Os Jetsons": [
+"oficial",
+"n-os-jetsons.png"
+],
+"Os Jovens Titãs": [
+"oficial",
+"n-os-jovens-titas.png"
+],
+"Os Mistérios de Frajola e Piu-Piu": [
+"oficial",
+"n-os-misterios-de-frajola-e-piu-piu.png"
+],
+"Os Padrinhos Mágicos": [
+"oficial",
+"n-os-padrinhos-magicos.png"
+],
+"Os Pinguins de Madagascar": [
+"oficial",
+"n-os-pinguins-de-madagascar.png"
+],
+"Os Simpsons": [
+"oficial",
+"n-os-simpsons.png"
+],
+"Os Smurfs": [
+"oficial",
+"n-os-smurfs.png"
+],
+"Patrulha Canina": [
+"oficial",
+"n-patrulha-canina.png"
+],
+"Peixonauta": [
+"oficial",
+"n-peixonauta.png"
+],
+"Peppa Pig": [
+"oficial",
+"n-peppa-pig.png"
+],
+"Pestinha e Feroz": [
+"escudo",
+"n-pestinha-e-feroz.png"
+],
+"Phineas e Ferb": [
+"oficial",
+"n-phineas-e-ferb.png"
+],
+"Pinky e o Cérebro": [
+"oficial",
+"n-pinky-e-o-cerebro.png"
+],
+"Pocoyo": [
+"oficial",
+"n-pocoyo.png"
+],
+"Rick e Morty": [
+"oficial",
+"n-rick-e-morty.png"
+],
+"Rocket Power": [
+"oficial",
+"n-rocket-power.png"
+],
+"Salsicha e Scooby Atrás das Pistas": [
+"oficial",
+"n-salsicha-e-scooby-atras-das-pistas.png"
+],
+"She-Ra e as Princesas do Poder": [
+"oficial",
+"n-she-ra-e-as-princesas-do-poder.png"
+],
+"Sonic Boom": [
+"oficial",
+"n-sonic-boom.png"
+],
+"South Park": [
+"oficial",
+"n-south-park.png"
+],
+"Space Ghost de Costa a Costa": [
+"oficial",
+"n-space-ghost-de-costa-a-costa.png"
+],
+"Star Wars: A Guerra dos Clones": [
+"oficial",
+"n-star-wars-a-guerra-dos-clones.png"
+],
+"Steven Universo": [
+"oficial",
+"n-steven-universo.png"
+],
+"Super Choque": [
+"oficial",
+"n-super-choque.png"
+],
+"Superman: A Série Animada": [
+"oficial",
+"n-superman-a-serie-animada.png"
+],
+"ThunderCats": [
+"oficial",
+"n-thundercats.png"
+],
+"ThunderCats Roar": [
+"oficial",
+"n-thundercats-roar.png"
+],
+"Tico e Teco: Defensores da Lei": [
+"oficial",
+"n-tico-e-teco-defensores-da-lei.png"
+],
+"Timão e Pumba": [
+"oficial",
+"n-timao-e-pumba.png"
+],
+"Três Espiãs Demais!": [
+"oficial",
+"n-tres-espias-demais.png"
+],
+"Turma da Mônica Jovem": [
+"oficial",
+"n-turma-da-monica-jovem.png"
+],
+"TV Quack": [
+"oficial",
+"n-tv-quack.png"
+],
+"Ultimate Homem-Aranha": [
+"oficial",
+"n-ultimate-homem-aranha.png"
+],
+"Uma Família da Pesada": [
+"oficial",
+"n-uma-familia-da-pesada.png"
+],
+"Ursinhos Carinhosos e Seus Primos": [
+"oficial",
+"n-ursinhos-carinhosos-e-seus-primos.png"
+],
+"What If...?": [
+"oficial",
+"n-what-if.png"
+],
+"X-Men": [
+"oficial",
+"n-x-men.png"
+],
+"X-Men '97": [
+"oficial",
+"n-x-men-97.png"
+],
+"X-Men: Evolution": [
+"oficial",
+"n-x-men-evolution.png"
+],
+"Mr. Bean Animado": [
+"escudo",
+"n-mr-bean-animado.png"
+],
+"Boomerang": [
+"oficial",
+"n-boomerang.png"
+],
+"KidsMais": [
+"limpa",
+"n-kidsmais.png"
+],
+"Cocoricó": [
+"oficial",
+"n-cocorico.png"
+],
+"Teletubbies": [
+"oficial",
+"n-teletubbies.png"
+],
+"Blits TV - SP": [
+"limpa",
+"n-blits-tv-sp.png"
+],
+"Canal Woohoo": [
+"escudo",
+"n-canal-woohoo.png"
+],
+"Trace Brasil": [
+"oficial",
+"n-trace-brasil.png"
+],
+"Bloomberg": [
+"oficial",
+"n-bloomberg.png"
+],
+"Metrópoles TV": [
+"limpa",
+"n-metropoles-tv.png"
+],
+"Oeste TV": [
+"escudo",
+"n-oeste-tv.png"
+],
+"Notícias Agrícolas - SP": [
+"limpa",
+"n-noticias-agricolas-sp.png"
+],
+"Canal Solo Fértil": [
+"escudo",
+"n-canal-solo-fertil.png"
+],
+"TV Justiça": [
+"limpa",
+"n-tv-justica.png"
+],
+"TV Alego - GO": [
+"escudo",
+"n-tv-alego-go.png"
+],
+"TV Assembleia - AL": [
+"limpa",
+"n-tv-assembleia-al.png"
+],
+"TV Assembleia - RN": [
+"escudo",
+"n-tv-assembleia-rn.png"
+],
+"TV Assembleia - MT": [
+"escudo",
+"n-tv-assembleia-mt.png"
+],
+"TV Alese - SE": [
+"escudo",
+"n-tv-alese-se.png"
+],
+"TV Câmara Campinas - SP": [
+"escudo",
+"n-tv-camara-campinas-sp.png"
+],
+"TV Câmara Mogi das Cruzes - SP": [
+"escudo",
+"n-tv-camara-mogi-das-cruzes-sp.png"
+],
+"TV Aparecida": [
+"oficial",
+"n-tv-aparecida.png"
+],
+"TV Pai Eterno": [
+"oficial",
+"n-tv-pai-eterno.png"
+],
+"TV Novo Milênio - BA": [
+"limpa",
+"n-tv-novo-milenio-ba.png"
+],
+"TV Santa Cruz": [
+"limpa",
+"n-tv-santa-cruz.png"
+],
+"TV Jampa Jovens - PB": [
+"limpa",
+"n-tv-jampa-jovens-pb.png"
+],
+"Catholic TV - EUA": [
+"limpa",
+"n-catholic-tv-eua.png"
+],
+"Madha TV - Índia": [
+"limpa",
+"n-madha-tv-india.png"
+],
+"KTO - França": [
+"oficial",
+"n-kto-franca.png"
+],
+"Vaticano News - Itália": [
+"limpa",
+"n-vaticano-news-italia.png"
+],
+"TV Padre Pio - Itália": [
+"oficial",
+"n-tv-padre-pio-italia.png"
+],
+"Medjugorje Italia TV - Itália": [
+"limpa",
+"n-medjugorje-italia-tv-italia.png"
+],
+"Tele Pace Trento - Itália": [
+"limpa",
+"n-tele-pace-trento-italia.png"
+],
+"Canal Orbe 21 - Argentina": [
+"escudo",
+"n-canal-orbe-21-argentina.png"
+],
+"Canal Santa María - Argentina": [
+"limpa",
+"n-canal-santa-maria-argentina.png"
+],
+"Cristovisión - Colômbia": [
+"limpa",
+"n-cristovision-colombia.png"
+],
+"La Voz de Maria - República Dominicana": [
+"limpa",
+"n-la-voz-de-maria-republica-dominicana.png"
+],
+"Televida - República Dominicana": [
+"limpa",
+"n-televida-republica-dominicana.png"
+],
+"Visión TV - Guatemala": [
+"limpa",
+"n-vision-tv-guatemala.png"
+],
+"NourSAT - Líbano": [
+"limpa",
+"n-noursat-libano.png"
+],
+"Noursat English - Líbano": [
+"limpa",
+"n-noursat-english-libano.png"
+],
+"Nour Al Koddas - Líbano": [
+"limpa",
+"n-nour-al-koddas-libano.png"
+],
+"Nour Al Sharq - Líbano": [
+"limpa",
+"n-nour-al-sharq-libano.png"
+],
+"Rede Mundial": [
+"escudo",
+"n-rede-mundial.png"
+],
+"IMPD TV Worldwide": [
+"limpa",
+"n-impd-tv-worldwide.png"
+],
+"Rádio Redentor - DF": [
+"escudo",
+"n-radio-redentor-df.png"
+],
+"Rede Impacto Gospel TV": [
+"escudo",
+"n-rede-impacto-gospel-tv.png"
+],
+"TV Life América": [
+"escudo",
+"n-tv-life-america.png"
+],
+"Gospel Movie": [
+"escudo",
+"n-gospel-movie.png"
+],
+"Gospel Music": [
+"escudo",
+"n-gospel-music.png"
+],
+"Fonte TV - GO": [
+"escudo",
+"n-fonte-tv-go.png"
+],
+"TV Feliz - RN": [
+"escudo",
+"n-tv-feliz-rn.png"
+],
+"TV Aliança - RS": [
+"escudo",
+"n-tv-alianca-rs.png"
+],
+"Rede Alfa - SP": [
+"limpa",
+"n-rede-alfa-sp.png"
+],
+"TV Sepiol - ES": [
+"escudo",
+"n-tv-sepiol-es.png"
+],
+"TV Liberdade Betel - PE": [
+"escudo",
+"n-tv-liberdade-betel-pe.png"
+],
+"Top Mix TV Gospel": [
+"limpa",
+"n-top-mix-tv-gospel.png"
+],
+"TV Adorador": [
+"limpa",
+"n-tv-adorador.png"
+],
+"TV Encanto Gospel": [
+"escudo",
+"n-tv-encanto-gospel.png"
+],
+"Maná Portugal": [
+"escudo",
+"n-mana-portugal.png"
+],
+"Maná 2 - Portugal": [
+"escudo",
+"n-mana-2-portugal.png"
+],
+"Way TV - Portugal": [
+"escudo",
+"n-way-tv-portugal.png"
+],
+"Maná Moçambique": [
+"escudo",
+"n-mana-mocambique.png"
+],
+"TBN Pacific - EUA": [
+"limpa",
+"n-tbn-pacific-eua.png"
+],
+"ATVSat - EUA": [
+"limpa",
+"n-atvsat-eua.png"
+],
+"Rahe Nejat TV - EUA": [
+"escudo",
+"n-rahe-nejat-tv-eua.png"
+],
+"Erfan Halgheh TV - Canadá": [
+"limpa",
+"n-erfan-halgheh-tv-canada.png"
+],
+"DG:TV - Austrália": [
+"escudo",
+"n-dg-tv-australia.png"
+],
+"Sercem TV - Turquia": [
+"limpa",
+"n-sercem-tv-turquia.png"
+],
+"Al-Iman TV - Indonésia": [
+"limpa",
+"n-al-iman-tv-indonesia.png"
+],
+"Swamiji TV European - Áustria": [
+"limpa",
+"n-swamiji-tv-european-austria.png"
+],
+"Canal Cine Dios - Colômbia": [
+"escudo",
+"n-canal-cine-dios-colombia.png"
+],
+"Canal Oración Con Son - Colômbia": [
+"limpa",
+"n-canal-oracion-con-son-colombia.png"
+],
+"Aghapy TV - Egito": [
+"escudo",
+"n-aghapy-tv-egito.png"
+],
+"Huda TV - Egito": [
+"escudo",
+"n-huda-tv-egito.png"
+],
+"Madani Channel English - Paquistão": [
+"limpa",
+"n-madani-channel-english-paquistao.png"
+],
+"Madani Channel Urdu - Paquistão": [
+"limpa",
+"n-madani-channel-urdu-paquistao.png"
+],
+"Bethel TV - Peru": [
+"limpa",
+"n-bethel-tv-peru.png"
+],
+"Kuriakos TV - Portugal": [
+"limpa",
+"n-kuriakos-tv-portugal.png"
+],
+"Kuriakos Music - Portugal": [
+"escudo",
+"n-kuriakos-music-portugal.png"
+],
+"Kuriakos Kids - Portugal": [
+"limpa",
+"n-kuriakos-kids-portugal.png"
+],
+"BeitolAbbas TV Channel - Iraque": [
+"limpa",
+"n-beitolabbas-tv-channel-iraque.png"
+],
+"TV Al Bayane - Costa do Marfim": [
+"limpa",
+"n-tv-al-bayane-costa-do-marfim.png"
+],
+"Jaya TV - Sri Lanka": [
+"limpa",
+"n-jaya-tv-sri-lanka.png"
+],
+"TV Universal Uruguay - Uruguai": [
+"limpa",
+"n-tv-universal-uruguay-uruguai.png"
+],
+"Mahaasin TV - Tanzânia": [
+"limpa",
+"n-mahaasin-tv-tanzania.png"
+],
+"Life TV Estonia - Estônia": [
+"limpa",
+"n-life-tv-estonia-estonia.png"
+],
+"Life TV - Estônia": [
+"limpa",
+"n-life-tv-estonia.png"
+],
+"TV CRET - El Salvador": [
+"limpa",
+"n-tv-cret-el-salvador.png"
+],
+"Aliman TV - Líbano": [
+"escudo",
+"n-aliman-tv-libano.png"
+],
+"E!": [
+"escudo",
+"n-e.png"
+],
+"Fashion TV Brasil": [
+"escudo",
+"n-fashion-tv-brasil.png"
+],
+"Receitas Fast": [
+"escudo",
+"n-receitas-fast.png"
+],
+"Canal do Artesanato": [
+"limpa",
+"n-canal-do-artesanato.png"
+],
+"Cultne TV": [
+"escudo",
+"n-cultne-tv.png"
+],
+"Hollywire": [
+"limpa",
+"n-hollywire.png"
+],
+"Canal Libras": [
+"escudo",
+"n-canal-libras.png"
+],
+"1001 Noites": [
+"limpa",
+"n-1001-noites.png"
+],
+"Rede SDP TV": [
+"limpa",
+"n-rede-sdp-tv.png"
+],
+"TV Folha do Campo": [
+"escudo",
+"n-tv-folha-do-campo.png"
+],
+"Unique TV": [
+"limpa",
+"n-unique-tv.png"
+],
+"Vivax": [
+"limpa",
+"n-vivax.png"
+],
+"GLN TV": [
+"escudo",
+"n-gln-tv.png"
+],
+"TV Estilo": [
+"limpa",
+"n-tv-estilo.png"
+],
+"40 GTV": [
+"escudo",
+"n-40-gtv.png"
+],
+"BR Global Station": [
+"escudo",
+"n-br-global-station.png"
+],
+"Caraguá TV - SP": [
+"limpa",
+"n-caragua-tv-sp.png"
+],
+"TV Mogiana - SP": [
+"limpa",
+"n-tv-mogiana-sp.png"
+],
+"D+ TV - SP": [
+"limpa",
+"n-d-mais-tv-sp.png"
+],
+"TV Itapê - SP": [
+"limpa",
+"n-tv-itape-sp.png"
+],
+"TV América - SP": [
+"escudo",
+"n-tv-america-sp.png"
+],
+"TV Curuçá - SP": [
+"limpa",
+"n-tv-curuca-sp.png"
+],
+"Rede Premium TV - SP": [
+"escudo",
+"n-rede-premium-tv-sp.png"
+],
+"Vintage TV - SP": [
+"limpa",
+"n-vintage-tv-sp.png"
+],
+"TV Canal Dez - SP": [
+"escudo",
+"n-tv-canal-dez-sp.png"
+],
+"TV Mega Brejo - SP": [
+"escudo",
+"n-tv-mega-brejo-sp.png"
+],
+"Rede Live TV - SP": [
+"escudo",
+"n-rede-live-tv-sp.png"
+],
+"Alpha Channel - SP": [
+"limpa",
+"n-alpha-channel-sp.png"
+],
+"RTN TV - SP": [
+"escudo",
+"n-rtn-tv-sp.png"
+],
+"TV Regional Paulista - SP": [
+"escudo",
+"n-tv-regional-paulista-sp.png"
+],
+"TV Aventura - SP": [
+"limpa",
+"n-tv-aventura-sp.png"
+],
+"TV Rio Preto - SP": [
+"limpa",
+"n-tv-rio-preto-sp.png"
+],
+"TV Altiora - SP": [
+"limpa",
+"n-tv-altiora-sp.png"
+],
+"TV Onix - SP": [
+"escudo",
+"n-tv-onix-sp.png"
+],
+"TV Cinec - SP": [
+"limpa",
+"n-tv-cinec-sp.png"
+],
+"TV Educadora Batatais - SP": [
+"escudo",
+"n-tv-educadora-batatais-sp.png"
+],
+"Top TV On - SP": [
+"escudo",
+"n-top-tv-on-sp.png"
+],
+"Chroma TV - SP": [
+"limpa",
+"n-chroma-tv-sp.png"
+],
+"TV Cidade Catanduva - SP": [
+"escudo",
+"n-tv-cidade-catanduva-sp.png"
+],
+"TV Hortolândia - SP": [
+"escudo",
+"n-tv-hortolandia-sp.png"
+],
+"TV Opinião - SP": [
+"limpa",
+"n-tv-opiniao-sp.png"
+],
+"TVC Jaú - SP": [
+"limpa",
+"n-tvc-jau-sp.png"
+],
+"TV Judaica - SP": [
+"escudo",
+"n-tv-judaica-sp.png"
+],
+"Ribeirão Web News - SP": [
+"escudo",
+"n-ribeirao-web-news-sp.png"
+],
+"CNU - SP": [
+"limpa",
+"n-cnu-sp.png"
+],
+"TVC Rio - RJ": [
+"limpa",
+"n-tvc-rio-rj.png"
+],
+"TV Zoom - RJ": [
+"escudo",
+"n-tv-zoom-rj.png"
+],
+"Bem Mais TV - RJ": [
+"limpa",
+"n-bem-mais-tv-rj.png"
+],
+"TV Carioca Internacional - RJ": [
+"limpa",
+"n-tv-carioca-internacional-rj.png"
+],
+"Giro TV News - RJ": [
+"limpa",
+"n-giro-tv-news-rj.png"
+],
+"TV Cidade - RJ": [
+"escudo",
+"n-tv-cidade-rj.png"
+],
+"TV Rádio Litoral - RJ": [
+"escudo",
+"n-tv-radio-litoral-rj.png"
+],
+"TV Cidade Petrópolis - RJ": [
+"limpa",
+"n-tv-cidade-petropolis-rj.png"
+],
+"TV Itaipuaçu - RJ": [
+"escudo",
+"n-tv-itaipuacu-rj.png"
+],
+"TV Oitava - RJ": [
+"escudo",
+"n-tv-oitava-rj.png"
+],
+"TV Cidade Canal 9 - RJ": [
+"escudo",
+"n-tv-cidade-canal-9-rj.png"
+],
+"Terê TV - RJ": [
+"escudo",
+"n-tere-tv-rj.png"
+],
+"TV WTJ - MG": [
+"limpa",
+"n-tv-wtj-mg.png"
+],
+"Conexão TV - MG": [
+"escudo",
+"n-conexao-tv-mg.png"
+],
+"TV Poços - MG": [
+"limpa",
+"n-tv-pocos-mg.png"
+],
+"TV Montanhesa - MG": [
+"escudo",
+"n-tv-montanhesa-mg.png"
+],
+"Rede Universo TV - MG": [
+"escudo",
+"n-rede-universo-tv-mg.png"
+],
+"TV Alfenas - MG": [
+"escudo",
+"n-tv-alfenas-mg.png"
+],
+"Web TV Triângulo - MG": [
+"escudo",
+"n-web-tv-triangulo-mg.png"
+],
+"TV Empire - MG": [
+"escudo",
+"n-tv-empire-mg.png"
+],
+"TV Brasil Hits - PR": [
+"limpa",
+"n-tv-brasil-hits-pr.png"
+],
+"TVCI - PR": [
+"limpa",
+"n-tvci-pr.png"
+],
+"TV Cacique - PR": [
+"escudo",
+"n-tv-cacique-pr.png"
+],
+"Web TV Paraná - PR": [
+"limpa",
+"n-web-tv-parana-pr.png"
+],
+"Tribuna Regional - PR": [
+"limpa",
+"n-tribuna-regional-pr.png"
+],
+"Bem Melhor - SC": [
+"escudo",
+"n-bem-melhor-sc.png"
+],
+"Drive Channel - SC": [
+"escudo",
+"n-drive-channel-sc.png"
+],
+"TV da Cidade Joinville - SC": [
+"escudo",
+"n-tv-da-cidade-joinville-sc.png"
+],
+"Oriundi TV - SC": [
+"escudo",
+"n-oriundi-tv-sc.png"
+],
+"Sou TV - RS": [
+"limpa",
+"n-sou-tv-rs.png"
+],
+"TV Mon - RS": [
+"limpa",
+"n-tv-mon-rs.png"
+],
+"Conecta Mais TV - RS": [
+"escudo",
+"n-conecta-mais-tv-rs.png"
+],
+"TV Clube Web - RS": [
+"limpa",
+"n-tv-clube-web-rs.png"
+],
+"RS Play TV - RS": [
+"limpa",
+"n-rs-play-tv-rs.png"
+],
+"TV Show de Bola - RS": [
+"limpa",
+"n-tv-show-de-bola-rs.png"
+],
+"TV Gaúcha - RS": [
+"escudo",
+"n-tv-gaucha-rs.png"
+],
+"UNISC TV - RS": [
+"limpa",
+"n-unisc-tv-rs.png"
+],
+"POA Streaming - RS": [
+"escudo",
+"n-poa-streaming-rs.png"
+],
+"Studio TV - RS": [
+"limpa",
+"n-studio-tv-rs.png"
+],
+"TV Sul Bahia - BA": [
+"limpa",
+"n-tv-sul-bahia-ba.png"
+],
+"Baiana TV - BA": [
+"limpa",
+"n-baiana-tv-ba.png"
+],
+"Rede Sempre TV - BA": [
+"escudo",
+"n-rede-sempre-tv-ba.png"
+],
+"TV Sertão Petrolina - PE": [
+"escudo",
+"n-tv-sertao-petrolina-pe.png"
+],
+"TV Caruaru - PE": [
+"limpa",
+"n-tv-caruaru-pe.png"
+],
+"TV Caruara - PE": [
+"escudo",
+"n-tv-caruara-pe.png"
+],
+"TV Padre Cícero - CE": [
+"escudo",
+"n-tv-padre-cicero-ce.png"
+],
+"TV Aracati - CE": [
+"limpa",
+"n-tv-aracati-ce.png"
+],
+"TV Boqueirão - CE": [
+"limpa",
+"n-tv-boqueirao-ce.png"
+],
+"TV Centro Sul - CE": [
+"escudo",
+"n-tv-centro-sul-ce.png"
+],
+"TV Plug - CE": [
+"escudo",
+"n-tv-plug-ce.png"
+],
+"TV Otimista - CE": [
+"escudo",
+"n-tv-otimista-ce.png"
+],
+"TV Diário do Sertão - PB": [
+"escudo",
+"n-tv-diario-do-sertao-pb.png"
+],
+"TV Nordestina - PB": [
+"escudo",
+"n-tv-nordestina-pb.png"
+],
+"MJR TV - PB": [
+"escudo",
+"n-mjr-tv-pb.png"
+],
+"Cariri TV - PB": [
+"limpa",
+"n-cariri-tv-pb.png"
+],
+"TV Nova Juarez - PB": [
+"escudo",
+"n-tv-nova-juarez-pb.png"
+],
+"Araruna TV - PB": [
+"limpa",
+"n-araruna-tv-pb.png"
+],
+"TV Master - PB": [
+"limpa",
+"n-tv-master-pb.png"
+],
+"Creative TV - PB": [
+"escudo",
+"n-creative-tv-pb.png"
+],
+"TV Extremo Oriental - PB": [
+"limpa",
+"n-tv-extremo-oriental-pb.png"
+],
+"TCM 10 - RN": [
+"escudo",
+"n-tcm-10-rn.png"
+],
+"Livre TV - RN": [
+"limpa",
+"n-livre-tv-rn.png"
+],
+"TV Sonora - RN": [
+"escudo",
+"n-tv-sonora-rn.png"
+],
+"TV Mar - AL": [
+"escudo",
+"n-tv-mar-al.png"
+],
+"W1 WebTV - SE": [
+"limpa",
+"n-w1-webtv-se.png"
+],
+"TV Guará - MA": [
+"limpa",
+"n-tv-guara-ma.png"
+],
+"TV UFMA - MA": [
+"escudo",
+"n-tv-ufma-ma.png"
+],
+"TV São Raimundo - PI": [
+"limpa",
+"n-tv-sao-raimundo-pi.png"
+],
+"TV Luzilândia - PI": [
+"limpa",
+"n-tv-luzilandia-pi.png"
+],
+"KTV Brasil - DF": [
+"limpa",
+"n-ktv-brasil-df.png"
+],
+"Rádio Esportes Brasília - DF": [
+"escudo",
+"n-radio-esportes-brasilia-df.png"
+],
+"UnBTV - DF": [
+"escudo",
+"n-unbtv-df.png"
+],
+"TV Café Viola - GO": [
+"limpa",
+"n-tv-cafe-viola-go.png"
+],
+"Agroplus - MT": [
+"limpa",
+"n-agroplus-mt.png"
+],
+"TV Amplitude Juína - MT": [
+"limpa",
+"n-tv-amplitude-juina-mt.png"
+],
+"TV Amplitude Juara - MT": [
+"escudo",
+"n-tv-amplitude-juara-mt.png"
+],
+"BDCTV - AM": [
+"escudo",
+"n-bdctv-am.png"
+],
+"Clouding TV - PA": [
+"escudo",
+"n-clouding-tv-pa.png"
+],
+"TVM Pará - PA": [
+"escudo",
+"n-tvm-para-pa.png"
+],
+"TVC Pará - PA": [
+"escudo",
+"n-tvc-para-pa.png"
+],
+"TV do Povo - RO": [
+"escudo",
+"n-tv-do-povo-ro.png"
+],
+"TV Rio Madeira - RO": [
+"escudo",
+"n-tv-rio-madeira-ro.png"
+],
+"TV Diário Macapá - AP": [
+"limpa",
+"n-tv-diario-macapa-ap.png"
+],
+"Roraima TV - RR": [
+"limpa",
+"n-roraima-tv-rr.png"
+],
+"Jequié 89.7 FM | Jequié - BA": [
+"escudo",
+"n-jequie-89-7-fm-jequie-ba.png"
+],
+"93 FM | Jequié - BA": [
+"escudo",
+"n-93-fm-jequie-ba.png"
+],
+"95 FM | Jequié - BA": [
+"escudo",
+"n-95-fm-jequie-ba.png"
+],
+"Povo 96,3 FM | Jequié - BA": [
+"limpa",
+"n-povo-96-3-fm-jequie-ba.png"
+],
+"Cidade 104.9 FM | Jequié - BA": [
+"escudo",
+"n-cidade-104-9-fm-jequie-ba.png"
+],
+"UESB 106.1 FM | Jequié - BA": [
+"escudo",
+"n-uesb-106-1-fm-jequie-ba.png"
+],
+"Aparecida 104.3 FM | SP": [
+"limpa",
+"n-aparecida-104-3-fm-sp.png"
+],
+"Canção Nova 89.1 FM | SP": [
+"limpa",
+"n-cancao-nova-89-1-fm-sp.png"
+],
+"Itapoan 97.5 FM | Salvador - BA": [
+"escudo",
+"n-itapoan-97-5-fm-salvador-ba.png"
+],
+"Band FM | SP": [
+"escudo",
+"n-band-fm-sp.png"
+]
+}
