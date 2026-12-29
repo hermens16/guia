@@ -124,6 +124,40 @@ def contorno(im):
     return h
 
 
+def selo(nome):
+    """Radio sem logo: escudo redondo com o nome."""
+    from PIL import ImageFont
+    fonte = "/tmp/letra.ttf"
+    if not os.path.exists(fonte):
+        b = urllib.request.urlopen("https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/Poppins-Bold.ttf", timeout=30).read()
+        open(fonte, "wb").write(b)
+    pal = re.sub(r" - [A-Z]{2}$", "", nome.split(" | ")[0]).split()
+    cores = ["#c62828", "#1565c0", "#2e7d32", "#6a1b9a", "#ef6c00", "#00838f", "#ad1457", "#37474f"]
+    im = Image.new("RGBA", (800, 800), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.ellipse((8, 8, 791, 791), fill="white")
+    d.ellipse((32, 32, 767, 767), fill=cores[sum(map(ord, nome)) % 8])
+    melhor = 0, [], None
+    for q in range(1, min(len(pal), 4) + 1):
+        alvo, lin = len(" ".join(pal)) / q, [""]
+        for w in pal:
+            if lin[-1] and len(lin) < q and len(lin[-1]) + len(w) / 2 > alvo:
+                lin.append("")
+            lin[-1] = (lin[-1] + " " + w).strip()
+        t = 260
+        while t > 40:
+            f = ImageFont.truetype(fonte, t)
+            if all((d.textlength(x, f) / 2) ** 2 + ((abs(i - (len(lin) - 1) / 2) + .5) * t * 1.05) ** 2 < 335 ** 2 for i, x in enumerate(lin)):
+                break
+            t -= 6
+        if t > melhor[0]:
+            melhor = t, lin, f
+    t, lin, f = melhor
+    for i, x in enumerate(lin):
+        d.text((400, 400 + (i - (len(lin) - 1) / 2) * t * 1.05), x, fill="white", font=f, anchor="mm")
+    return im.resize((400, 400), Image.LANCZOS)
+
+
 def arq(n):
     n = unicodedata.normalize("NFD", n.lower().replace("+", " mais ")).encode("ascii", "ignore").decode()
     return "n-" + re.sub(r"[^a-z0-9]+", "-", n).strip("-") + ".png"
@@ -142,17 +176,30 @@ if __name__ == "__main__":
             u = re.search('tvg-logo="(http[^"]+)"', l)
             if u and "/guia/logos/n-" not in u[1]:
                 C.setdefault(l[l.rindex('",') + 2:].strip(), u[1])
+    # radios.txt: nome;link;logo ("T" = escudo com o nome). So faz as que ainda nao tem arquivo.
+    RAD = {}
+    if os.path.exists(aqui + "/radios.txt"):
+        for l in open(aqui + "/radios.txt", encoding="utf-8"):
+            if l.count(";") >= 2:
+                n, u = l.strip().split(";", 1)
+                RAD[n] = u.rsplit(";", 1)[1]
+    C.update({n: u for n, u in RAD.items() if not os.path.exists(pasta + "/" + arq(n))})
 
     def um(x):
         n, u = x
+        if u == "T":
+            selo(n).save(pasta + "/" + arq(n), optimize=True)
+            return n, "selo"
         o = J.get(n, "")
         if o == "-":
             return n, "ja"
-        oficial = o.startswith("http")
+        oficial = o.startswith("http") or n in RAD
         r = n, "?"
         for t in range(3):
             try:
-                im, modo = trata(baixa(o if oficial else u), "" if oficial else o)
+                im, modo = trata(baixa(o or u if oficial else u), "" if oficial else o)
+                if n in RAD and max(im.size) < 60:
+                    raise ValueError("pequena")
                 if modo == "ja" and not oficial:
                     return n, "ja"
                 im.thumbnail((400, 400), Image.LANCZOS)
@@ -162,8 +209,15 @@ if __name__ == "__main__":
                 return n, "oficial" if oficial else modo
             except Exception as e:
                 r = n, "FALHOU %s %s" % (type(e).__name__, getattr(e, "code", ""))
+        if n in RAD:
+            selo(n).save(pasta + "/" + arq(n), optimize=True)
+            return n, "selo no lugar: " + r[1]
         return r
+    if RAD:
+        selo("a")
     with ThreadPoolExecutor(8) as ex:
         R = dict(ex.map(um, C.items()))
-    json.dump({n: [m, arq(n)] for n, m in R.items() if m != "ja"}, open(pasta + "/n-registro.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    antes = json.load(open(pasta + "/n-registro.json", encoding="utf-8")) if os.path.exists(pasta + "/n-registro.json") else {}
+    antes.update({n: [m, arq(n)] for n, m in R.items() if m != "ja"})
+    json.dump(antes, open(pasta + "/n-registro.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     print({m: sum(v == m for v in R.values()) for m in set(R.values())})

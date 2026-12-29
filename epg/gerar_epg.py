@@ -675,6 +675,8 @@ def main(saida):
             titulo = "Programação Adulta"
         elif grupo == "CÂMERAS AO VIVO":
             titulo = "Imagens ao Vivo"
+        elif grupo == "RÁDIO" and "|" not in nome and not re.search(" - [A-Z]{2}$", nome):
+            titulo = bonito + " - Música 24 Horas"
         else:
             titulo = "Programação " + bonito
         ini = AGORA.astimezone(BR).replace(hour=0, minute=0, second=0, microsecond=0)

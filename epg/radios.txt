@@ -1,0 +1,220 @@
+Nativa FM 95.3 | SP;https://playerservices.streamtheworld.com/api/livestream-redirect/NATIVA_SPAAC.aac;T
+Alpha FM 101.7 | SP;https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ALPHAFM_ADP.aac;T
+Antena 1 94.7 FM | SP;https://antenaone.crossradio.com.br/antena-1.mp3;https://www.antena1.com.br/apple-touch-icon.png
+Jovem Pan FM 100.9 | SP;https://stream.zeno.fm/c45wbq2us3buv;https://jovempan.com.br/wp-content/uploads/sites/2/2026/06/cropped-favicon.png
+Mix FM 106.3 | SP;https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_SAOPAULOAAC.aac;https://img.radios.com.br/radio/lg/radio13955_1720711597.png
+89 A Rádio Rock 89.1 FM | SP;https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_89FM_ADP.aac;https://www.radiorock.com.br/wp-content/themes/89FM/static/img/logo89.png
+Kiss FM 92.5 | SP;https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_KISSFM_ADP.aac;https://kissfm.com.br/wp-content/uploads/2024/05/KISSFMSP.svg
+Transamérica 100.1 FM | SP;https://playerservices.streamtheworld.com/api/livestream-redirect/RT_SPAAC.aac;https://img.radios.com.br/radio/lg/radio8803_1578516680.png
+Metropolitana 98.5 FM | SP;https://ice.fabricahost.com.br/metropolitana985sp;T
+Rádio Disney 91.3 FM | SP;https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_BRA_SP_ADP.aac;https://ar.radiodisney.com/_next/image?url=%2F_next%2Fstatic%2Fmedia%2FLogoPlayer.94eccc39.jpg&w=320&q=75
+Massa FM 92.9 | SP;https://stm01.virtualcast.com.br:8000/massasaopaulo;https://cdn.massa.com.br/uploads/2024/11/favicon-414x414.png
+Energia 97.7 FM | SP;https://playerservices.streamtheworld.com/api/livestream-redirect/ENERGIA_97_FM.mp3;https://www.97fm.com.br/imagens/layout/topo-logotipo.png
+Top FM 104.1 | SP;https://ice.fabricahost.com.br/topfm1041sp;T
+Nova Brasil 89.7 FM | SP;https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_SPAAC.aac;https://novabrasilfm.com.br/app/uploads/2025/03/cropped-favicon-1-180x180.png
+Rádio Eldorado 107.9 FM | SP;https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ELDORADOAAC.aac;T
+CBN 90.5 FM | SP;https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC.aac;T
+Jovem Pan News | SP;https://stream.zeno.fm/vlcraijc6yiuv;https://cdn.onlineradiobox.com/img/l/0/133430.v8.png
+Rádio Bandeirantes 90.9 FM | SP;https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC.aac;https://img.radios.com.br/radio/lg/radio10410_1722854885.png
+Cultura FM 103.3 | SP;https://player-culturafm.stream.uol.com.br/live/culturafm.m3u8;T
+Cultura Brasil | SP;https://player-culturaam.stream.uol.com.br/live/culturaam.m3u8;T
+Rádio USP 93.7 FM | SP;https://flow.emm.usp.br:8008/radiousp-128.mp3;https://img.radios.com.br/radio/lg/radio18857_1676304399.png
+Rádio Imprensa FM | SP;https://cloud1.cdnseguro.com:20024/stream;T
+Rádio Novo Tempo | SP;https://streamradio.novotempo.com/CDN-RADIO-PT/smil:radionovotempo.smil/playlist.m3u8;https://ntplay.com/home/img/radiont.jpg
+105 FM | Jundiaí - SP;https://rrdns-rcr.webnow.com.br/radio105.aac;https://img.radios.com.br/radio/lg/radio142153_1587118918.jpg
+FM O Dia 100.5 | Rio de Janeiro - RJ;https://streaming.livespanel.com:20000/live;https://img.radios.com.br/radio/lg/radio229211_1706128532.jpeg
+JB FM 99.9 | Rio de Janeiro - RJ;https://playerservices.streamtheworld.com/api/livestream-redirect/JBFMAAC1.aac;https://jb.fm/static-images/logo-jb.png
+Melodia 97.5 FM | Rio de Janeiro - RJ;https://playerservices.streamtheworld.com/api/livestream-redirect/MELODIAFMAAC.aac;https://img.radios.com.br/radio/lg/radio13848_1439401456.jpg
+Super Rádio Tupi 96.5 FM | Rio de Janeiro - RJ;https://8923.brasilstream.com.br/stream;T
+Rádio Globo 98.1 FM | Rio de Janeiro - RJ;https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_GLOBO_RJAAC.aac;https://radioglobo.globo.com/estaticos/img/favicons/apple-touch-icon.png
+Mix FM 102.1 | Rio de Janeiro - RJ;https://playerservices.streamtheworld.com/api/livestream-redirect/MIXRIOAAC.aac;https://img.radios.com.br/radio/lg/radio13955_1720711597.png
+93 FM | Rio de Janeiro - RJ;https://playerservices.streamtheworld.com/api/livestream-redirect/FM93AAC.aac;https://radio93.com.br/wp-content/themes/radio93/assets/images/logoPlayer.png
+Band FM | Rio de Janeiro - RJ;https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_RJAAC.aac;T
+Nova Brasil 89.5 FM | Rio de Janeiro - RJ;https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_RIOAAC.aac;https://novabrasilfm.com.br/app/uploads/2025/03/cropped-favicon-1-180x180.png
+Rádio Cidade 102.9 FM | Rio de Janeiro - RJ;https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOCIDADEAAC.aac;T
+CBN 92.5 FM | Rio de Janeiro - RJ;https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_RJAAC.aac;T
+BandNews FM 90.3 | Rio de Janeiro - RJ;https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_RJAAC.aac;https://img.band.com.br/image/2026/06/25/logo-bandnews-fm-10043.png
+MEC FM 99.3 | Rio de Janeiro - RJ;https://radiomecfm-stream.ebc.com.br/ebc/radiomecfm/playlist.m3u8;T
+Rádio MEC AM | Rio de Janeiro - RJ;https://radiomec-stream.ebc.com.br/ebc/radiomec/playlist.m3u8;T
+Rádio Nacional | Rio de Janeiro - RJ;https://radionacionalrio-stream.ebc.com.br/ebc/radionacionalriodejaneiro/playlist.m3u8;https://yt3.googleusercontent.com/9M9Ulf03D2Ms6haBGOclxqov778KbJdPgh7HlLjMrJOlvaQ4wf_3kqFb6armS5M1kn4ZvLdJmeE=
+Itatiaia 95.7 FM | Belo Horizonte - MG;https://8903.brasilstream.com.br/stream;https://img.radios.com.br/radio/lg/radio14_1646746883.jpeg
+BH FM 102.1 | Belo Horizonte - MG;https://playerservices.streamtheworld.com/api/livestream-redirect/BHFMAAC.aac;https://i.postimg.cc/ncT9hqH6/04008003142.png
+Liberdade 92.9 FM | Belo Horizonte - MG;https://8335.brasilstream.com.br/stream;https://img.radios.com.br/radio/md/radio13590_1661519400.jpeg
+98 FM | Belo Horizonte - MG;https://9554.brasilstream.com.br/stream;https://img.radios.com.br/radio/lg/radio18495_1565281774.png
+Jovem Pan FM 99.1 | Belo Horizonte - MG;https://8062.brasilstream.com.br/stream;https://jovempan.com.br/wp-content/uploads/sites/2/2026/06/cropped-favicon.png
+Alvorada 94.9 FM | Belo Horizonte - MG;https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_ALVORADAAAC.aac;T
+Clube FM 96.5 | Belo Horizonte - MG;https://8112.brasilstream.com.br/stream;https://i.postimg.cc/CxFCvF1V/04008017011.jpg
+Light FM 103.9 | Belo Horizonte - MG;https://8231.brasilstream.com.br/stream;https://lightfm1039.com.br/wp-content/uploads/2022/09/cropped-favicon-180x180.png
+Inconfidência 100.9 FM | Belo Horizonte - MG;https://ssl.zoeweb.net/proxy/inconfidencia?mp=/stream;https://www.inconfidencia.com.br/wp-content/uploads/2022/10/RadioInconfidenciaAMFM.png
+CBN 106.1 FM | Belo Horizonte - MG;https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_BHAAC.aac;T
+BandNews FM 89.5 | Belo Horizonte - MG;https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_BHAAC.aac;https://img.band.com.br/image/2026/06/25/logo-bandnews-fm-10043.png
+Gaúcha 93.7 FM | Porto Alegre - RS;https://liverdgaupoa.rbsdirect.com.br/primary/gaucha_rbs.sdp/playlist.m3u8;https://img.radios.com.br/radio/lg/radio13176_1628168105.png
+Atlântida 94.3 FM | Porto Alegre - RS;https://playerservices.streamtheworld.com/api/livestream-redirect/RBS_RADIOSAAC.m3u8;http://atl.clicrbs.com.br/wp-content/themes/atlantida-wp-theme/img/icons/icon120.png
+92 FM | Porto Alegre - RS;https://1592747t.ha.azioncdn.net/primary/92fm.sdp/playlist.m3u8;https://92radio.clicrbs.com.br/wp-content/uploads/2019/09/92_2-150x150.png
+104 FM | Porto Alegre - RS;https://cast4.audiostream.com.br:2651/mp3;https://i.imgur.com/aCWaX6x.png
+Rádio Grenal 95.9 FM | Porto Alegre - RS;https://grenal.audiostream.com.br:20000/aac;https://img.radios.com.br/radio/lg/radio14075_1506599378.png
+Caiçara 96.7 FM | Porto Alegre - RS;https://cast4.audiostream.com.br:2654/mp3;T
+Guaíba 101.3 FM | Porto Alegre - RS;https://radio.saopaulo01.com.br:10827/stream;https://guaiba.com.br/wp-content/uploads//2025/03/svgviewer-output.svg
+102.3 FM | Porto Alegre - RS;https://liverd102fm.rbsdirect.com.br/primary/ita_poa.sdp/playlist.m3u8;T
+FM Cultura 107.7 | Porto Alegre - RS;https://streaming.procergs.com.br:8443/fmcultura/sfmcultura/playlist.m3u8;T
+BandNews FM | Porto Alegre - RS;https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_POAAAC.aac;https://img.band.com.br/image/2026/06/25/logo-bandnews-fm-10043.png
+Alegria FM | Novo Hamburgo - RS;https://superaudio.radio.br/stream/alegrianh;T
+Massa FM 97.7 | Curitiba - PR;https://live.virtualcast.com.br/massacuritiba;https://cdn.massa.com.br/uploads/2024/11/favicon-414x414.png
+Jovem Pan FM 103.9 | Curitiba - PR;https://ice.fabricahost.com.br/jpcuritiba;https://jovempan.com.br/wp-content/uploads/sites/2/2026/06/cropped-favicon.png
+Banda B | Curitiba - PR;https://ice.fabricahost.com.br/bandabctb;https://www.bandab.com.br/wp-content/themes/bandab/assets/img/icons/apple-touch-icon.png
+98 FM | Curitiba - PR;https://playerservices.streamtheworld.com/api/livestream-redirect/98FM_CWBAAC.aac;T
+Ouro Verde 105.5 FM | Curitiba - PR;https://8522.brasilstream.com.br/stream;https://ouroverdefm.com.br/wp-content/uploads/2022/11/favicon-150x150.png
+Mundo Livre FM | Curitiba - PR;https://playerservices.streamtheworld.com/api/livestream-redirect/MUNDOLIVRE_CWBAAC_64.aac;https://mundolivrefm.com.br/wp-content/uploads/2021/10/27122403/cropped-mundo-livre-logo-180x180.jpg
+Clube FM 101.5 | Curitiba - PR;https://df1.cdnsimba.com.br/bpk-tv/Df1_fm_1015/hls/master.m3u8;https://clubefm.com/wp-content/themes/clubefm/assets/img/home/favicon.png
+CBN | Curitiba - PR;https://ice.fabricahost.com.br/cbncuritiba;T
+Rádio T FM | PR;https://ice.fabricahost.com.br/radiotweb;https://i.postimg.cc/RZS816rb/Logo-T-2.jpg
+Atlântida 100.9 FM | Florianópolis - SC;https://playerservices.streamtheworld.com/api/livestream-redirect/ATL_FLO.mp3;http://atl.clicrbs.com.br/wp-content/themes/atlantida-wp-theme/img/icons/icon120.png
+Jovem Pan FM 101.7 | Florianópolis - SC;https://live.paineldj.com.br/proxy/jfloripa?mp=/stream;https://jovempan.com.br/wp-content/uploads/sites/2/2026/06/cropped-favicon.png
+Itapema 93.7 FM | Florianópolis - SC;https://playerservices.streamtheworld.com/api/livestream-redirect/ITA_FLO.mp3;T
+Alpha FM | Florianópolis - SC;https://radio01.zas.media/8006/stream;T
+CBN | Florianópolis - SC;https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_FLOAAC.aac;T
+Atlântida 104.3 FM | Joinville - SC;https://playerservices.streamtheworld.com/api/livestream-redirect/ATL_JOIAAC.aac;http://atl.clicrbs.com.br/wp-content/themes/atlantida-wp-theme/img/icons/icon120.png
+Piatã FM 94.3 | Salvador - BA;https://streaming.livespanel.com:9430/stream;T
+Bahia FM 88.7 | Salvador - BA;https://ice.fabricahost.com.br/radiobahiafm;T
+GFM 90.1 | Salvador - BA;https://ice.fabricahost.com.br/radiogfm;https://www.redebahia.com.br/wp-content/uploads/2021/04/cropped-android-chrome-512x512-1-180x180.png
+Rádio Metrópole 101.3 FM | Salvador - BA;https://listen.radioking.com/radio/268642/stream/313975;https://cdn.onlineradiobox.com/img/l/1/16621.v7.png
+Educadora 107.5 FM | Salvador - BA;https://streaming.educadorafm.ba.gov.br/stream-01;T
+Jovem Pan FM 91.3 | Salvador - BA;https://ice.fabricahost.com.br/jpsalvador;https://jovempan.com.br/wp-content/uploads/sites/2/2026/06/cropped-favicon.png
+Nova Brasil 104.7 FM | Salvador - BA;https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_SSAAAC.aac;https://novabrasilfm.com.br/app/uploads/2025/03/cropped-favicon-1-180x180.png
+BandNews FM 99.1 | Salvador - BA;https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_SALAAC.aac;https://img.band.com.br/image/2026/06/25/logo-bandnews-fm-10043.png
+CBN 100.7 FM | Salvador - BA;https://sv1.audiostream.com.br/radio/8030/stream;T
+Nordeste FM 95.3 | Feira de Santana - BA;https://cast.radiu.live:9988/stream;T
+Princesa FM 96.9 | Feira de Santana - BA;https://virtues.live:8178/stream;T
+Sociedade News 102.1 FM | Feira de Santana - BA;https://virtues.live:8288/stream;T
+Jovem Pan FM 100.9 | Feira de Santana - BA;https://8046.brasilstream.com.br/stream;https://jovempan.com.br/wp-content/uploads/sites/2/2026/06/cropped-favicon.png
+Bahia FM Sul 102.1 | Itabuna - BA;https://ice.fabricahost.com.br/bahiafmsul;T
+Clube FM 99.1 | Recife - PE;https://radio.saopaulo01.com.br/8016/stream;T
+Recife FM 97.5 | Recife - PE;https://ssl.zoeweb.net/proxy/recifefm?mp=/stream;T
+Jovem Pan FM 95.9 | Recife - PE;https://cast4.audiostream.com.br:20004/jp95;https://jovempan.com.br/wp-content/uploads/sites/2/2026/06/cropped-favicon.png
+Tribuna FM | Recife - PE;https://servidor25-4.brlogic.com:7010/live;T
+Nova Brasil 94.3 FM | Recife - PE;https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_RECAAC.aac;https://novabrasilfm.com.br/app/uploads/2025/03/cropped-favicon-1-180x180.png
+CBN 105.7 FM | Recife - PE;https://video09.logicahost.com.br/cbnrecife/cbnrecife/playlist.m3u8;https://www.gncnews.com.br/assets/uploads/4ffcd75cedbe73df48a62f892b804392.png
+Frei Caneca 101.5 FM | Recife - PE;https://centova3.transmissaodigital.com/proxy/freicaneca/stream;T
+Rádio Jornal | Caruaru - PE;https://player-ne10-radiojornal-caruaru-audio-web.stream.uol.com.br/live/radiojornalcaruaruaudio_lsd.m3u8;https://img.radios.com.br/radio/lg/radio13488_1558098324.jpg
+Jangadeiro FM 88.9 | Fortaleza - CE;https://stream.zeno.fm/xuh02vfzurhvv;T
+Jovem Pan FM 94.7 | Fortaleza - CE;https://streaming.livespanel.com:8060/stream;https://jovempan.com.br/wp-content/uploads/sites/2/2026/06/cropped-favicon.png
+Tempo FM 103.9 | Fortaleza - CE;https://radio.webfrequencia.com.br:8110/tempofm;https://smartradio.s3.amazonaws.com/uploads/station/vertical_logo/727714090/Avatar_Logo_Tempo_FM_2025.png
+Nova Brasil 106.5 FM | Fortaleza - CE;https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_FORAAC.aac;https://novabrasilfm.com.br/app/uploads/2025/03/cropped-favicon-1-180x180.png
+O Povo CBN 95.5 FM | Fortaleza - CE;https://ice.fabricahost.com.br/cbnfortaleza;T
+Clube FM 105.5 | Brasília - DF;https://8157.brasilstream.com.br/stream;https://clubefm.com/wp-content/themes/clubefm/assets/img/home/favicon.png
+Nacional FM 96.1 | Brasília - DF;https://radionacionalfm-stream.ebc.com.br/ebc/radionacionalfm/playlist.m3u8;https://yt3.googleusercontent.com/9M9Ulf03D2Ms6haBGOclxqov778KbJdPgh7HlLjMrJOlvaQ4wf_3kqFb6armS5M1kn4ZvLdJmeE=
+Atividade FM 107.1 | Brasília - DF;https://streaming.livespanel.com:21071/radioatividade;T
+Nova Brasil 97.5 FM | Brasília - DF;https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_BSBAAC.aac;https://novabrasilfm.com.br/app/uploads/2025/03/cropped-favicon-1-180x180.png
+CBN 95.3 FM | Brasília - DF;https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_BSBAAC.aac;T
+BandNews FM | Brasília - DF;https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_BSBAAC.aac;https://img.band.com.br/image/2026/06/25/logo-bandnews-fm-10043.png
+Rádio Nacional AM | Brasília - DF;https://radionacionalbrasilia-stream.ebc.com.br/index.m3u8;https://yt3.googleusercontent.com/9M9Ulf03D2Ms6haBGOclxqov778KbJdPgh7HlLjMrJOlvaQ4wf_3kqFb6armS5M1kn4ZvLdJmeE=
+Rádio Nacional da Amazônia | DF;https://radionacionalamazonia-stream.ebc.com.br/ebc/radionacionalamazonia/playlist.m3u8;https://yt3.googleusercontent.com/9M9Ulf03D2Ms6haBGOclxqov778KbJdPgh7HlLjMrJOlvaQ4wf_3kqFb6armS5M1kn4ZvLdJmeE=
+89 A Rádio Rock | Goiânia - GO;https://ice.fabricahost.com.br/89aradiorockgo;https://www.radiorock.com.br/wp-content/themes/89FM/static/img/logo89.png
+Jovem Pan FM 100.1 | Vitória - ES;https://shout25.crossradio.com.br:18022/1;https://jovempan.com.br/wp-content/uploads/sites/2/2026/06/cropped-favicon.png
+Litoral FM | Vitória - ES;https://playerservices.streamtheworld.com/api/livestream-redirect/LITORAL_VITORIAAAC.aac;T
+Gazeta FM | ES;https://playerservices.streamtheworld.com/api/livestream-redirect/GAZETA_VITORIAAAC.aac;https://radiogazetaes.com.br/wp-content/uploads/2023/04/230x140-150x140.png
+Liberal FM 97.5 | Belém - PA;https://s09.maxcast.com.br:8122/live;http://libmusic.radioliberal.com.br/logo_libmusic.png
+Rauland FM 95.1 | Belém - PA;https://stm1.srvif.com:6672/stream/1/;T
+Clube do Pará | Belém - PA;https://carajas2.jmvstream.com/live;T
+Jovem Pan FM 107.5 | Belém - PA;https://radio01.zas.media/8038/stream;https://jovempan.com.br/wp-content/uploads/sites/2/2026/06/cropped-favicon.png
+Mix FM 100.7 | Manaus - AM;https://playerservices.streamtheworld.com/api/livestream-redirect/MIXFM_MANAUSAAC.aac;https://radiomixfm.com.br/ao-vivo/logo-mixfm-manaus.svg
+Mirante FM 96.1 | São Luís - MA;https://mirante2.jmvstream.com/stream;T
+Jovem Pan FM 102.5 | São Luís - MA;https://radio02.zas.media/proxy/jovempansaoluis/stream;https://jovempan.com.br/wp-content/uploads/sites/2/2026/06/cropped-favicon.png
+Mix FM 103.9 | Natal - RN;https://radio.saopaulo01.com.br/9324/stream;https://mixfmnatal.com.br/logo-mix-fm.png
+94 FM | Natal - RN;https://cidadedosolaac.jmvstream.com/stream;https://94fmnatal.com.br/radio/logo.jpg
+Arapuan FM 95.3 | João Pessoa - PB;https://streaming.engelhosting.com.br:10026/stream;https://www.arapuanfm.com.br/2023/images/site/logo.png
+Pajuçara FM 103.7 | Maceió - AL;https://cast3.hoost.com.br:8679/stream;T
+Rádio Jornal 91.3 FM | Aracaju - SE;https://str1.streamhostpg.com.br:8124/stream;https://img.radios.com.br/radio/lg/radio13492_1693568264.png
+Nova Brasil 93.5 FM | Aracaju - SE;https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_ARACAJUAAC.aac;https://novabrasilfm.com.br/app/uploads/2025/03/cropped-favicon-1-180x180.png
+Jovem Pan FM 88.7 | Aracaju - SE;https://8060.brasilstream.com.br/stream;https://jovempan.com.br/wp-content/uploads/sites/2/2026/06/cropped-favicon.png
+Clube FM 99.1 | Teresina - PI;https://stm4.xcast.com.br:8938/stream;https://i.imgur.com/v5t3AQj.jpg
+Mix FM | Teresina - PI;https://webradio.amsolution.com.br/radio/8080/mix;https://img.radios.com.br/radio/lg/radio13955_1720711597.png
+Centro América FM | Rondonópolis - MT;https://centova.svdns.com.br:20111/stream;T
+Jovem Pan FM 102.9 | Rondonópolis - MT;https://paineldj5.com.br:20030/stream;https://jovempan.com.br/wp-content/uploads/sites/2/2026/06/cropped-favicon.png
+Blink 102 FM | Campo Grande - MS;https://playerservices.streamtheworld.com/api/livestream-redirect/BLINK102FMAAC.aac;https://blink102.com.br/wp-content/uploads/2021/03/favicon-750x750.png
+Capital 95 FM | Campo Grande - MS;https://stm1.srvif.com:7908/stream;https://capital95.com.br/img/logo-footer.png
+Play Mix FM | Rio Branco - AC;https://tgaurl.com.br/playmixfm;https://i.postimg.cc/TwZKqbtt/Logo-play-mix-oficial.png
+Hunter.FM Sertanejo;https://live.hunter.fm/sertanejo_high;https://cdn.hunter.fm/image/thumb/station/sertanejo-third/400x400ht.jpg
+Hunter.FM Pop;https://live.hunter.fm/pop_high;https://cdn.hunter.fm/image/thumb/station/pop-third/400x400ht.jpg
+Hunter.FM Pagode;https://live.hunter.fm/pagode_high;https://cdn.hunter.fm/image/thumb/station/pagode-second/400x400ht.jpg
+Hunter.FM Rock;https://live.hunter.fm/rock_high;https://cdn.hunter.fm/image/thumb/station/rock-third/400x400ht.jpg
+Hunter.FM Hits Brasil;https://live.hunter.fm/hitsbrasil_high;https://cdn.hunter.fm/image/thumb/station/hitsbrasil-third/400x400ht.jpg
+Hunter.FM Moda Sertaneja;https://live.hunter.fm/modasertaneja_high;https://cdn.hunter.fm/image/thumb/station/modasertaneja-third/400x400ht.jpg
+Hunter.FM MPB;https://live.hunter.fm/mpb_high;https://cdn.hunter.fm/image/thumb/station/mpb-v2/400x400ht.jpg
+Hunter.FM Gospel;https://live.hunter.fm/gospel_high;https://cdn.hunter.fm/image/thumb/station/gospel-third/400x400ht.jpg
+Hunter.FM Pisadinha;https://live.hunter.fm/pisadinha_high;https://cdn.hunter.fm/image/thumb/station/pisadinha-third/400x400ht.jpg
+Hunter.FM Anos 80;https://live.hunter.fm/80s_high;https://cdn.hunter.fm/image/thumb/station/80s-third/400x400ht.jpg
+Hunter.FM Pop 2000;https://live.hunter.fm/pop2k_high;https://cdn.hunter.fm/image/thumb/station/pop2k-third/400x400ht.jpg
+Hunter.FM Tropical;https://live.hunter.fm/tropical_high;https://cdn.hunter.fm/image/thumb/station/tropical-third/400x400ht.jpg
+Hunter.FM Lo-Fi;https://live.hunter.fm/lofi_normal;https://cdn.hunter.fm/image/thumb/station/lo-fi-third/400x400ht.jpg
+Hunter.FM K-Pop;https://live.hunter.fm/kpop_high;https://cdn.hunter.fm/image/thumb/station/kpop/400x400ht.jpg
+Hunter.FM Master;https://live.hunter.fm/master_high;https://cdn.hunter.fm/image/thumb/station/master/400x400ht.jpg
+Beats FM Sertanejo;https://stm3.xcast.com.br:8178/stream;https://beatsfm.com.br/assets/logos-radio/sertanejo.png
+Beats FM Pagode e Samba;https://stm20.xcast.com.br:7102/stream;https://beatsfm.com.br/assets/logos-radio/pagode.png
+Beats FM Forró e Piseiro;https://stm30.xcast.com.br:10668/stream;https://beatsfm.com.br/assets/logos-radio/forro-piseiro.png
+Beats FM Modão e Viola;https://stm30.xcast.com.br:11906/stream;https://beatsfm.com.br/assets/logos-radio/sertanejo-raiz.png
+Beats FM Pop Brasil;https://stm30.xcast.com.br:11908/stream;https://beatsfm.com.br/assets/logos-radio/pop-brasil.png
+Beats FM Funk Brasil;https://stm30.xcast.com.br:7606/stream;https://beatsfm.com.br/assets/logos-radio/funk.png
+Beats FM Axé e Carnaval;https://stm30.xcast.com.br:12744/stream;https://beatsfm.com.br/assets/logos-radio/axe.png
+Beats FM Românticas;https://stm30.xcast.com.br:11934/stream;https://beatsfm.com.br/assets/logos-radio/musica-romantica.png
+Beats FM Rock;https://stm30.xcast.com.br:11962/stream;https://beatsfm.com.br/assets/logos-radio/rock.png
+Beats FM Anos 60;https://stm30.xcast.com.br:12760/stream;https://beatsfm.com.br/assets/logos-radio/anos-60.png
+Beats FM Anos 70;https://stm30.xcast.com.br:9880/stream;https://beatsfm.com.br/assets/logos-radio/anos-70.png
+Beats FM Anos 80;https://stm30.xcast.com.br:11914/stream;https://beatsfm.com.br/assets/logos-radio/anos-80.png
+Beats FM Anos 90;https://stm30.xcast.com.br:11912/stream;https://beatsfm.com.br/assets/logos-radio/anos-90.png
+Beats FM Anos 2000;https://stm7.xcast.com.br:11022/stream;https://beatsfm.com.br/assets/logos-radio/anos-2000.png
+Beats FM Anos 2010;https://stm30.xcast.com.br:12740/stream;https://beatsfm.com.br/assets/logos-radio/anos-2010.png
+Beats FM Dance e House;https://stm30.xcast.com.br:11950/stream;https://beatsfm.com.br/assets/logos-radio/musica-eletronica.png
+Beats FM Rap e Trap;https://stm30.xcast.com.br:11964/stream;https://beatsfm.com.br/assets/logos-radio/rap-trap.png
+Beats FM Reggae;https://stm30.xcast.com.br:12750/stream;https://beatsfm.com.br/assets/logos-radio/reggae.png
+Beats FM Bossa e Jazz;https://stm30.xcast.com.br:12756/stream;https://beatsfm.com.br/assets/logos-radio/bossa-e-jazz.png
+Beats FM Acústico;https://stm30.xcast.com.br:11924/stream;https://beatsfm.com.br/assets/logos-radio/musica-leve.png
+Beats FM Latino;https://stm30.xcast.com.br:12754/stream;https://beatsfm.com.br/assets/logos-radio/latino.png
+Beats FM Louvor em Inglês;https://stm9.xcast.com.br:9602/stream;https://beatsfm.com.br/assets/logos-radio/worship.png
+Beats FM Lo-Fi Instrumental;https://stm30.xcast.com.br:11932/stream;https://beatsfm.com.br/assets/logos-radio/lofi-para-estudar.png
+Beats FM K-Pop;https://stm30.xcast.com.br:11966/stream;https://beatsfm.com.br/assets/logos-radio/kpop.png
+Rádio Cidade Classic Rock;https://playerservices.streamtheworld.com/api/livestream-redirect/CLASSICROCK_S01AAC_64.aac;https://radiocidade.fm/player/img/classic-rock.svg
+Rádio Cidade Drop 80;https://playerservices.streamtheworld.com/api/livestream-redirect/DROP80_S01AAC.aac;https://radiocidade.fm/player/img/drop-80.svg
+Rádio Cidade Stereo Zero;https://playerservices.streamtheworld.com/api/livestream-redirect/STEREOZERO_S01AAC.aac;https://radiocidade.fm/player/img/stereo-zero.svg
+Classic Pan;https://stream.zeno.fm/rtk4pzcome3vv;https://s.jpimg.com.br/wp-content/themes/jovempan/assets/build/images/logos-player/classicpan.jpg
+Alpha MPB;https://playerservices.streamtheworld.com/api/livestream-redirect/ALPHAMPBAAC.aac;T
+Metropolitana Pop;https://ice.fabricahost.com.br/metrosppop;T
+Metropolitana Light;https://ice.fabricahost.com.br/metropolitanasplight;T
+Metropolitana MPB;https://ice.fabricahost.com.br/metropolitanampb;https://metropolitanafm.com.br/assets/imgs/mpb-nova.png
+Metropolitana Sertanejo;https://ice.fabricahost.com.br/metrospsertanejo;https://metropolitanafm.com.br/assets/imgs/sertanejo.png
+Sertaneja 106.7;https://sc4s.cdn.upx.com:8067/stream;https://assets.clubefm.com.br/uploads/site/logo/2/106-sertaneja-4fff3e1f118ab621432fa4d74136e042e86b6eedbabf561ded0dfd61123d980e.png
+Rádio Modão de Viola;https://stm12.xcast.com.br:9256/stream;T
+Rádio Café Viola;https://stm6.xcast.com.br:9328/;https://www.radiocafeviola.com.br/images/radio-cafe-viola_spv0wft8.png
+Viola Viva Caipira;https://centova.euroti.com.br:20055/stream;http://violaviva.com.br/wp-content/uploads/2024/12/4.png
+Rádio Buteco Sertanejo;https://stream.zeno.fm/6kumndewqbruv;T
+Liga Samba;https://srv1.braudio.com.br:7308/;T
+Geração Samba e Pagode;https://stream.geracaoradios.com.br/listen/samba/radio;T
+Rádio Brasil Forró;https://stm10.xcast.com.br:9296/stream;https://img.radios.com.br/radio/lg/radio119124_1649700024.jpg
+Rádio Forró Brega;https://stream.zeno.fm/38zc8xggntzuv;T
+Axé Bahia;https://stream.zenolive.com/6w9t0g80g3quv;T
+Rádio Batuta MPB;https://radioims.out.airtime.pro:8000/radioims_a;T
+Bossa Jazz Brasil;https://centova5.transmissaodigital.com:20104/live;T
+Rádio Roberto Carlos;https://stream.zeno.fm/erbpkq1cz55vv;T
+80 Hits Brasil;https://stm5.painelcast.com:7662/stream;https://i.ibb.co/5x1yHdR0/LOGO2025.png
+Rádio Studio Flashback;https://stream.zeno.fm/6gv76f1xruquv;T
+Flash Hits;https://radio.flashhits.com.br/mp3;https://flashhits.com.br/app/icons/icon-512.png
+Adoro Flashback;https://server01.ouvir.radio.br:8018/stream;https://img.radios.com.br/radio/lg/radio151308_1593879965.jpg
+Bons Tempos FM;https://server02.ouvir.radio.br:8050/stream;T
+Máquina do Tempo Internacional;https://servidor28.brlogic.com:8212/live;T
+Máquina do Tempo MPB Brasil;https://servidor28.brlogic.com:8032/live;T
+Lovetimes - Românticas;https://c15.radioboss.fm:8152/stream;https://radiolovetimes.com/radio-lovetimes-images/radio-lovetimes-icon.png
+Rádio Dance Anos 90;https://stream.zeno.fm/zx9h2b61u8quv;T
+Eurodance 90's Best;https://stream.zeno.fm/pdgmg8eu8k0uv;T
+Rádio Dance Anos 2000;https://cloud1.cdnseguro.com:2190/;T
+Top Funk;https://stream.zeno.fm/k9gy85cgwy8uv;T
+Rádio Rap Brasil;https://stream.zeno.fm/7c83b37e32quv;T
+BR The Classic Rock;https://stream.zeno.fm/nbq1aq62gd0uv;https://cdn.onlineradiobox.com/img/l/5/94775.v6.png
+Rádio Rock Light;https://stm1.stmsrv.com:8292/stream;T
+Metal Zone Radio;https://srv8.ipstm.net:32224/stream;https://metalzone.radio.br/assets/img/favicon-512.png
+Planeta Reggae;https://stream3.svrdedicado.org:8302/stream;T
+Rádio Reggae Brasil;https://casthttps.suaradionanet.net/13805/stream;https://manager.suaradionanet.net/storage/radios/reggaebrasil/site_basic/63f193d9235468.08684969.png
+Smooth Jazz Lounge;https://radio4.vip-radios.fm:18060/stream-128kmp3-SmoothJazzLounge;T
+Smooth Jazz Brasil;https://sc4s.cdn.upx.com:8176/stream;T
+Gold Classic;https://centova2.svdns.com.br:20009/stream;T
+Gold Instrumental;https://centova2.svdns.com.br:20038/stream;https://static.wixstatic.com/media/688516_938fe22b61ab4ee0b48361821edf456f~mv2.png
+Rádio Gospel Kids;https://radiosnet.site/stream/radiogospelkids;https://cdn.voxapps.app/emissoras/radiogospelkids.png
