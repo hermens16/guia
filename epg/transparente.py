@@ -158,6 +158,28 @@ def selo(nome):
     return im.resize((400, 400), Image.LANCZOS)
 
 
+def espn(pasta):
+    """ESPN a ESPN 6: mesmo desenho oficial, mesma cor, mesma altura de letra e mesmo tamanho de imagem."""
+    B = "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/espn%s-lam.png"
+    L = [recorta(Image.open(io.BytesIO(urllib.request.urlopen(B % (i > 1 and "-%d" % i or ""), timeout=30).read())).convert("RGBA")) for i in range(1, 7)]
+    for i, im in enumerate(L, 1):
+        a = np.asarray(im)
+        a = np.dstack([np.full(a.shape[:2] + (3,), (237, 28, 36), "uint8"), a[..., 3]])
+        im = Image.fromarray(a, "RGBA")
+        # aproxima o numero da palavra, para a logo ficar maior na tela
+        vaos = np.where(~(a[..., 3] > 20).any(0))[0]
+        if i > 1 and len(vaos):
+            x, y = vaos[0], vaos[-1] + 1
+            p, n = im.crop((0, 0, x, im.height)), im.crop((y, 0, im.width, im.height))
+            im = Image.new("RGBA", (p.width + 14 + n.width, im.height))
+            im.paste(p, (0, 0))
+            im.paste(n, (p.width + 14, 0))
+        im = im.resize((round(im.width * 130 / im.height), 130), Image.LANCZOS)
+        q = Image.new("RGBA", (720, 160))
+        q.paste(im, ((720 - im.width) // 2, 15))
+        q.save(pasta + "/n-espn%s.png" % (i > 1 and "-%d" % i or ""), optimize=True)
+
+
 def arq(n):
     n = unicodedata.normalize("NFD", n.lower().replace("+", " mais ")).encode("ascii", "ignore").decode()
     return "n-" + re.sub(r"[^a-z0-9]+", "-", n).strip("-") + ".png"
@@ -165,6 +187,7 @@ def arq(n):
 
 if __name__ == "__main__":
     pasta, aqui = sys.argv[1], os.path.dirname(os.path.abspath(__file__))
+    espn(pasta)
     J = {}
     for f in ("logos_series.json", "logos_novas.json"):
         if os.path.exists(aqui + "/" + f):

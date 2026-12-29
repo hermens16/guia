@@ -721,6 +721,19 @@ def main(saida):
     except Exception as e:
         print("pracas FALHOU:", type(e).__name__, e)
 
+    # radios: grade semanal de cada emissora
+    try:
+        import radios_epg
+        grades, avisos = radios_epg.ler(AGORA)
+        print("\n".join(avisos))
+        for cid, g in grades.items():
+            if cid in canais:
+                nome = canais[cid][0]
+                canais[cid] = (nome, {a: (z, [("title", c[0][1] or "Programação " + nome_bonito(nome))]) for a, (z, c) in g.items()})
+                real, aviso = real + 1, aviso - 1
+    except Exception as e:
+        print("radios FALHOU:", type(e).__name__, e)
+
     # afiliadas: a grade da rede completa os horarios que a emissora nao informa
     rede = {"h-tv-ufg-go": "TVBRASIL", "h-tv-plan-mg": "TVBRASIL", "h-guia-tv-pb": "TVBRASIL", "h-tv-serra-do-mar-sp": "TVBRASIL", "h-foz-tv-pr": "TVBRASIL", "h-entorno-sul-tv-df": "TVBRASIL",
             "h-nossa-tv-rn": "CULTURA", "h-tv-mais-news-mt": "CULTURA", "h-tvc-concordia-ms": "CULTURA",
@@ -874,7 +887,7 @@ def main(saida):
             if novo != pecas[0][1] and (len(sobras) > 1 or titulos.codigo(novo)):
                 pecas = [["title", novo]] + [x for x in pecas[1:] if x[0] != "sub-title"]
             for t, v in pecas:
-                ET.SubElement(p, t, lang="pt").text = v
+                ET.SubElement(p, t, lang="pt").text = titulos.nome_antes(v, nome_bonito(nome)) if t == "title" else v
     with gzip.open(saida, "wb") as f:
         ET.ElementTree(tv).write(f, encoding="utf-8", xml_declaration=True)
     print("programacao real:", real, "| avisos fixos:", aviso)

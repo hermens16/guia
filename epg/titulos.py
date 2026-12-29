@@ -201,11 +201,26 @@ def _raso(t):
     return re.sub(r"[^a-z0-9]+", "", unicodedata.normalize("NFD", t.lower()).encode("ascii", "ignore").decode())
 
 
-def sem_canal(tit, sub, canal):
-    """('A Feiticeira - T07E12', 'Poção Mágica', 'A Feiticeira') -> ('T07E12: Poção Mágica', ''). Sem mais nada no titulo, o nome fica."""
+def _base(canal):
     base = re.sub(r" - [^-]+$", "", canal) if not re.search(r" - [A-Z]{2}$", canal) else canal[:-5]
-    base = re.sub(r"(?: \d{1,2}| \(\d{4}\)| Fast)$", "", base, flags=re.I)
-    alvo = _raso(base)
+    return re.sub(r"(?: \d{1,2}| \(\d{4}\)| Fast)$", "", base, flags=re.I)
+
+
+def nome_antes(t, canal):
+    """'T07E12: Poção Mágica' -> 'Poção Mágica - T07E12'; so o numero -> nome da serie antes dele."""
+    m = re.match(r"((?:T\d+)?(?:E\d+)+|T\d+)(?:\s*[:–—-]\s*(.+))?$", t)
+    if m:
+        return (m[2] or _base(canal)) + " - " + m[1]
+    m = re.match(r"(?:Episode|Epis[óo]dio):?\s*(\d+)$", t, re.I)
+    if m:
+        return "%s - E%02d" % (_base(canal), int(m[1]))
+    m = re.match(r"S(\d{1,2}) (\S.+)$", t)
+    return "%s - T%02d" % (m[2], int(m[1])) if m else t
+
+
+def sem_canal(tit, sub, canal):
+    """('A Feiticeira - T07E12', 'Poção Mágica', 'A Feiticeira') -> ('Poção Mágica - T07E12', ''). Sem mais nada no titulo, o nome fica."""
+    alvo = _raso(_base(canal))
     if len(alvo) < 3:
         return tit, sub
     # corta logo depois do nome do canal, se ali o titulo acaba ou tem um separador
@@ -225,7 +240,7 @@ def sem_canal(tit, sub, canal):
         nome = ""
     if cod:
         ep = sub or nome
-        novo = (nome + " - " if nome and sub else "") + cod + (": " + ep if ep else "")
+        novo = (nome + ": " if nome and sub else "") + (ep + " - " if ep else "") + cod
     else:
         novo = ": ".join(x for x in (nome, sub) if x)
         if _VAGO.match(novo):
