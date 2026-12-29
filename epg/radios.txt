@@ -18,16 +18,16 @@ Jovem Pan News | SP;https://stream.zeno.fm/vlcraijc6yiuv;https://cdn.onlineradio
 Rádio Bandeirantes 90.9 FM | SP;https://playerservices.streamtheworld.com/api/livestream-redirect/RadioBandeirantesAAC.aac;https://img.radios.com.br/radio/lg/radio10410_1722854885.png
 Cultura FM 103.3 | SP;https://player-culturafm.stream.uol.com.br/live/culturafm.m3u8;T
 Cultura Brasil | SP;https://player-culturaam.stream.uol.com.br/live/culturaam.m3u8;T
-Rádio USP 93.7 FM | SP;https://flow.emm.usp.br:8008/radiousp-128.mp3;https://img.radios.com.br/radio/lg/radio18857_1676304399.png
+Rádio USP 93.7 FM | SP;https://flow.emm.usp.br:8008/radiousp-128.mp3;T
 Rádio Imprensa FM | SP;https://cloud1.cdnseguro.com:20024/stream;T
 Rádio Novo Tempo | SP;https://streamradio.novotempo.com/CDN-RADIO-PT/smil:radionovotempo.smil/playlist.m3u8;https://ntplay.com/home/img/radiont.jpg
 105 FM | Jundiaí - SP;https://rrdns-rcr.webnow.com.br/radio105.aac;https://img.radios.com.br/radio/lg/radio142153_1587118918.jpg
-FM O Dia 100.5 | Rio de Janeiro - RJ;https://streaming.livespanel.com:20000/live;https://img.radios.com.br/radio/lg/radio229211_1706128532.jpeg
+FM O Dia 100.5 | Rio de Janeiro - RJ;https://streaming.livespanel.com:20000/live;T
 JB FM 99.9 | Rio de Janeiro - RJ;https://playerservices.streamtheworld.com/api/livestream-redirect/JBFMAAC1.aac;https://jb.fm/static-images/logo-jb.png
 Melodia 97.5 FM | Rio de Janeiro - RJ;https://playerservices.streamtheworld.com/api/livestream-redirect/MELODIAFMAAC.aac;https://img.radios.com.br/radio/lg/radio13848_1439401456.jpg
 Super Rádio Tupi 96.5 FM | Rio de Janeiro - RJ;https://8923.brasilstream.com.br/stream;T
 Rádio Globo 98.1 FM | Rio de Janeiro - RJ;https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_GLOBO_RJAAC.aac;https://radioglobo.globo.com/estaticos/img/favicons/apple-touch-icon.png
-Mix FM 102.1 | Rio de Janeiro - RJ;https://playerservices.streamtheworld.com/api/livestream-redirect/MIXRIOAAC.aac;https://img.radios.com.br/radio/lg/radio13955_1720711597.png
+Mix FM 102.1 | Rio de Janeiro - RJ;https://playerservices.streamtheworld.com/api/livestream-redirect/MIXRIOAAC.aac;T
 93 FM | Rio de Janeiro - RJ;https://playerservices.streamtheworld.com/api/livestream-redirect/FM93AAC.aac;https://radio93.com.br/wp-content/themes/radio93/assets/images/logoPlayer.png
 Band FM | Rio de Janeiro - RJ;https://playerservices.streamtheworld.com/api/livestream-redirect/BANDFM_RJAAC.aac;T
 Nova Brasil 89.5 FM | Rio de Janeiro - RJ;https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_RIOAAC.aac;https://novabrasilfm.com.br/app/uploads/2025/03/cropped-favicon-1-180x180.png
@@ -54,7 +54,7 @@ Atlântida 94.3 FM | Porto Alegre - RS;https://playerservices.streamtheworld.com
 104 FM | Porto Alegre - RS;https://cast4.audiostream.com.br:2651/mp3;https://i.imgur.com/aCWaX6x.png
 Rádio Grenal 95.9 FM | Porto Alegre - RS;https://grenal.audiostream.com.br:20000/aac;https://img.radios.com.br/radio/lg/radio14075_1506599378.png
 Caiçara 96.7 FM | Porto Alegre - RS;https://cast4.audiostream.com.br:2654/mp3;T
-Guaíba 101.3 FM | Porto Alegre - RS;https://radio.saopaulo01.com.br:10827/stream;https://guaiba.com.br/wp-content/uploads//2025/03/svgviewer-output.svg
+Guaíba 101.3 FM | Porto Alegre - RS;https://radio.saopaulo01.com.br:10827/stream;T
 102.3 FM | Porto Alegre - RS;https://liverd102fm.rbsdirect.com.br/primary/ita_poa.sdp/playlist.m3u8;T
 FM Cultura 107.7 | Porto Alegre - RS;https://streaming.procergs.com.br:8443/fmcultura/sfmcultura/playlist.m3u8;T
 BandNews FM | Porto Alegre - RS;https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_POAAAC.aac;https://img.band.com.br/image/2026/06/25/logo-bandnews-fm-10043.png
@@ -77,7 +77,7 @@ Atlântida 104.3 FM | Joinville - SC;https://playerservices.streamtheworld.com/a
 Piatã FM 94.3 | Salvador - BA;https://streaming.livespanel.com:9430/stream;T
 Bahia FM 88.7 | Salvador - BA;https://ice.fabricahost.com.br/radiobahiafm;T
 GFM 90.1 | Salvador - BA;https://ice.fabricahost.com.br/radiogfm;https://www.redebahia.com.br/wp-content/uploads/2021/04/cropped-android-chrome-512x512-1-180x180.png
-Rádio Metrópole 101.3 FM | Salvador - BA;https://listen.radioking.com/radio/268642/stream/313975;https://cdn.onlineradiobox.com/img/l/1/16621.v7.png
+Rádio Metrópole 101.3 FM | Salvador - BA;https://listen.radioking.com/radio/268642/stream/313975;T
 Educadora 107.5 FM | Salvador - BA;https://streaming.educadorafm.ba.gov.br/stream-01;T
 Jovem Pan FM 91.3 | Salvador - BA;https://ice.fabricahost.com.br/jpsalvador;https://jovempan.com.br/wp-content/uploads/sites/2/2026/06/cropped-favicon.png
 Nova Brasil 104.7 FM | Salvador - BA;https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_SSAAAC.aac;https://novabrasilfm.com.br/app/uploads/2025/03/cropped-favicon-1-180x180.png
@@ -128,7 +128,7 @@ Rádio Jornal 91.3 FM | Aracaju - SE;https://str1.streamhostpg.com.br:8124/strea
 Nova Brasil 93.5 FM | Aracaju - SE;https://playerservices.streamtheworld.com/api/livestream-redirect/NOVABRASIL_ARACAJUAAC.aac;https://novabrasilfm.com.br/app/uploads/2025/03/cropped-favicon-1-180x180.png
 Jovem Pan FM 88.7 | Aracaju - SE;https://8060.brasilstream.com.br/stream;https://jovempan.com.br/wp-content/uploads/sites/2/2026/06/cropped-favicon.png
 Clube FM 99.1 | Teresina - PI;https://stm4.xcast.com.br:8938/stream;https://i.imgur.com/v5t3AQj.jpg
-Mix FM | Teresina - PI;https://webradio.amsolution.com.br/radio/8080/mix;https://img.radios.com.br/radio/lg/radio13955_1720711597.png
+Mix FM | Teresina - PI;https://webradio.amsolution.com.br/radio/8080/mix;T
 Centro América FM | Rondonópolis - MT;https://centova.svdns.com.br:20111/stream;T
 Jovem Pan FM 102.9 | Rondonópolis - MT;https://paineldj5.com.br:20030/stream;https://jovempan.com.br/wp-content/uploads/sites/2/2026/06/cropped-favicon.png
 Blink 102 FM | Campo Grande - MS;https://playerservices.streamtheworld.com/api/livestream-redirect/BLINK102FMAAC.aac;https://blink102.com.br/wp-content/uploads/2021/03/favicon-750x750.png
@@ -195,7 +195,7 @@ Axé Bahia;https://stream.zenolive.com/6w9t0g80g3quv;T
 Rádio Batuta MPB;https://radioims.out.airtime.pro:8000/radioims_a;T
 Bossa Jazz Brasil;https://centova5.transmissaodigital.com:20104/live;T
 Rádio Roberto Carlos;https://stream.zeno.fm/erbpkq1cz55vv;T
-80 Hits Brasil;https://stm5.painelcast.com:7662/stream;https://i.ibb.co/5x1yHdR0/LOGO2025.png
+80 Hits Brasil;https://stm5.painelcast.com:7662/stream;T
 Rádio Studio Flashback;https://stream.zeno.fm/6gv76f1xruquv;T
 Flash Hits;https://radio.flashhits.com.br/mp3;https://flashhits.com.br/app/icons/icon-512.png
 Adoro Flashback;https://server01.ouvir.radio.br:8018/stream;https://img.radios.com.br/radio/lg/radio151308_1593879965.jpg

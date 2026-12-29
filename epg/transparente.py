@@ -183,7 +183,7 @@ if __name__ == "__main__":
             if l.count(";") >= 2:
                 n, u = l.strip().split(";", 1)
                 RAD[n] = u.rsplit(";", 1)[1]
-    C.update({n: u for n, u in RAD.items() if not os.path.exists(pasta + "/" + arq(n))})
+    C.update({n: u for n, u in RAD.items() if u == "T" or not os.path.exists(pasta + "/" + arq(n))})
 
     def um(x):
         n, u = x
