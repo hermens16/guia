@@ -10062,7 +10062,7 @@ https://radio.saopaulo01.com.br:10827/stream
 #EXTINF:-1 tvg-id="h-102-3-fm-porto-alegre-rs" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-102-3-fm-porto-alegre-rs.png" group-title="RÁDIO",102.3 FM | Porto Alegre - RS
 https://liverd102fm.rbsdirect.com.br/primary/ita_poa.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="h-fm-cultura-107-7-porto-alegre-rs" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-fm-cultura-107-7-porto-alegre-rs.png" group-title="RÁDIO",FM Cultura 107.7 | Porto Alegre - RS
-https://streaming.procergs.com.br:8443/fmcultura/sfmcultura/playlist.m3u8
+https://streaming.procergs.com.br:8443/fmcultura/sfmcultura/chunklist_w644085663.m3u8
 #EXTINF:-1 tvg-id="h-bandnews-fm-porto-alegre-rs" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-bandnews-fm-porto-alegre-rs.png" group-title="RÁDIO",BandNews FM | Porto Alegre - RS
 https://playerservices.streamtheworld.com/api/livestream-redirect/BANDNEWSFM_POAAAC.aac
 #EXTINF:-1 tvg-id="h-alegria-fm-novo-hamburgo-rs" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-alegria-fm-novo-hamburgo-rs.png" group-title="RÁDIO",Alegria FM | Novo Hamburgo - RS
@@ -10318,13 +10318,13 @@ https://sc4s.cdn.upx.com:8067/stream
 #EXTINF:-1 tvg-id="h-radio-modao-de-viola" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-modao-de-viola.png" group-title="RÁDIO",Rádio Modão de Viola
 https://stm12.xcast.com.br:9256/stream
 #EXTINF:-1 tvg-id="h-radio-cafe-viola" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-cafe-viola.png" group-title="RÁDIO",Rádio Café Viola
-https://stm6.xcast.com.br:9328/
+https://stm6.xcast.com.br:9328/;
 #EXTINF:-1 tvg-id="h-viola-viva-caipira" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-viola-viva-caipira.png" group-title="RÁDIO",Viola Viva Caipira
 https://centova.euroti.com.br:20055/stream
 #EXTINF:-1 tvg-id="h-radio-buteco-sertanejo" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-buteco-sertanejo.png" group-title="RÁDIO",Rádio Buteco Sertanejo
 https://stream.zeno.fm/6kumndewqbruv
 #EXTINF:-1 tvg-id="h-liga-samba" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-liga-samba.png" group-title="RÁDIO",Liga Samba
-https://srv1.braudio.com.br:7308/
+https://srv1.braudio.com.br:7308/;
 #EXTINF:-1 tvg-id="h-geracao-samba-e-pagode" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-geracao-samba-e-pagode.png" group-title="RÁDIO",Geração Samba e Pagode
 https://stream.geracaoradios.com.br/listen/samba/radio
 #EXTINF:-1 tvg-id="h-radio-brasil-forro" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-brasil-forro.png" group-title="RÁDIO",Rádio Brasil Forró
@@ -10360,7 +10360,7 @@ https://stream.zeno.fm/zx9h2b61u8quv
 #EXTINF:-1 tvg-id="h-eurodance-90-s-best" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-eurodance-90-s-best.png" group-title="RÁDIO",Eurodance 90's Best
 https://stream.zeno.fm/pdgmg8eu8k0uv
 #EXTINF:-1 tvg-id="h-radio-dance-anos-2000" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-dance-anos-2000.png" group-title="RÁDIO",Rádio Dance Anos 2000
-https://cloud1.cdnseguro.com:2190/
+https://cloud1.cdnseguro.com:2190/;
 #EXTINF:-1 tvg-id="h-top-funk" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-top-funk.png" group-title="RÁDIO",Top Funk
 https://stream.zeno.fm/k9gy85cgwy8uv
 #EXTINF:-1 tvg-id="h-radio-rap-brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-rap-brasil.png" group-title="RÁDIO",Rádio Rap Brasil
