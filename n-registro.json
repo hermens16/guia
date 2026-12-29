@@ -2262,5 +2262,893 @@
 "Band FM | SP": [
 "escudo",
 "n-band-fm-sp.png"
+],
+"Rede Brasil": [
+"FALHOU HTTPError 503",
+"n-rede-brasil.png"
+],
+"DisneyPlus 03": [
+"FALHOU HTTPError 503",
+"n-disneyplus-03.png"
+],
+"Nativa FM 95.3 | SP": [
+"selo",
+"n-nativa-fm-95-3-sp.png"
+],
+"Alpha FM 101.7 | SP": [
+"selo",
+"n-alpha-fm-101-7-sp.png"
+],
+"Antena 1 94.7 FM | SP": [
+"oficial",
+"n-antena-1-94-7-fm-sp.png"
+],
+"Jovem Pan FM 100.9 | SP": [
+"oficial",
+"n-jovem-pan-fm-100-9-sp.png"
+],
+"Mix FM 106.3 | SP": [
+"oficial",
+"n-mix-fm-106-3-sp.png"
+],
+"89 A Rádio Rock 89.1 FM | SP": [
+"selo no lugar: FALHOU HTTPError 404",
+"n-89-a-radio-rock-89-1-fm-sp.png"
+],
+"Kiss FM 92.5 | SP": [
+"oficial",
+"n-kiss-fm-92-5-sp.png"
+],
+"Transamérica 100.1 FM | SP": [
+"oficial",
+"n-transamerica-100-1-fm-sp.png"
+],
+"Metropolitana 98.5 FM | SP": [
+"selo",
+"n-metropolitana-98-5-fm-sp.png"
+],
+"Rádio Disney 91.3 FM | SP": [
+"selo no lugar: FALHOU HTTPError 400",
+"n-radio-disney-91-3-fm-sp.png"
+],
+"Massa FM 92.9 | SP": [
+"oficial",
+"n-massa-fm-92-9-sp.png"
+],
+"Energia 97.7 FM | SP": [
+"oficial",
+"n-energia-97-7-fm-sp.png"
+],
+"Top FM 104.1 | SP": [
+"selo",
+"n-top-fm-104-1-sp.png"
+],
+"Nova Brasil 89.7 FM | SP": [
+"oficial",
+"n-nova-brasil-89-7-fm-sp.png"
+],
+"Rádio Eldorado 107.9 FM | SP": [
+"selo",
+"n-radio-eldorado-107-9-fm-sp.png"
+],
+"CBN 90.5 FM | SP": [
+"selo",
+"n-cbn-90-5-fm-sp.png"
+],
+"Jovem Pan News | SP": [
+"selo no lugar: FALHOU ValueError ",
+"n-jovem-pan-news-sp.png"
+],
+"Rádio Bandeirantes 90.9 FM | SP": [
+"oficial",
+"n-radio-bandeirantes-90-9-fm-sp.png"
+],
+"Cultura FM 103.3 | SP": [
+"selo",
+"n-cultura-fm-103-3-sp.png"
+],
+"Cultura Brasil | SP": [
+"selo",
+"n-cultura-brasil-sp.png"
+],
+"Rádio USP 93.7 FM | SP": [
+"oficial",
+"n-radio-usp-93-7-fm-sp.png"
+],
+"Rádio Imprensa FM | SP": [
+"selo",
+"n-radio-imprensa-fm-sp.png"
+],
+"Rádio Novo Tempo | SP": [
+"oficial",
+"n-radio-novo-tempo-sp.png"
+],
+"105 FM | Jundiaí - SP": [
+"oficial",
+"n-105-fm-jundiai-sp.png"
+],
+"FM O Dia 100.5 | Rio de Janeiro - RJ": [
+"oficial",
+"n-fm-o-dia-100-5-rio-de-janeiro-rj.png"
+],
+"JB FM 99.9 | Rio de Janeiro - RJ": [
+"oficial",
+"n-jb-fm-99-9-rio-de-janeiro-rj.png"
+],
+"Melodia 97.5 FM | Rio de Janeiro - RJ": [
+"oficial",
+"n-melodia-97-5-fm-rio-de-janeiro-rj.png"
+],
+"Super Rádio Tupi 96.5 FM | Rio de Janeiro - RJ": [
+"selo",
+"n-super-radio-tupi-96-5-fm-rio-de-janeiro-rj.png"
+],
+"Rádio Globo 98.1 FM | Rio de Janeiro - RJ": [
+"selo no lugar: FALHOU HTTPError 404",
+"n-radio-globo-98-1-fm-rio-de-janeiro-rj.png"
+],
+"Mix FM 102.1 | Rio de Janeiro - RJ": [
+"oficial",
+"n-mix-fm-102-1-rio-de-janeiro-rj.png"
+],
+"93 FM | Rio de Janeiro - RJ": [
+"oficial",
+"n-93-fm-rio-de-janeiro-rj.png"
+],
+"Band FM | Rio de Janeiro - RJ": [
+"selo",
+"n-band-fm-rio-de-janeiro-rj.png"
+],
+"Nova Brasil 89.5 FM | Rio de Janeiro - RJ": [
+"oficial",
+"n-nova-brasil-89-5-fm-rio-de-janeiro-rj.png"
+],
+"Rádio Cidade 102.9 FM | Rio de Janeiro - RJ": [
+"selo",
+"n-radio-cidade-102-9-fm-rio-de-janeiro-rj.png"
+],
+"CBN 92.5 FM | Rio de Janeiro - RJ": [
+"selo",
+"n-cbn-92-5-fm-rio-de-janeiro-rj.png"
+],
+"BandNews FM 90.3 | Rio de Janeiro - RJ": [
+"oficial",
+"n-bandnews-fm-90-3-rio-de-janeiro-rj.png"
+],
+"MEC FM 99.3 | Rio de Janeiro - RJ": [
+"selo",
+"n-mec-fm-99-3-rio-de-janeiro-rj.png"
+],
+"Rádio MEC AM | Rio de Janeiro - RJ": [
+"selo",
+"n-radio-mec-am-rio-de-janeiro-rj.png"
+],
+"Rádio Nacional | Rio de Janeiro - RJ": [
+"selo no lugar: FALHOU HTTPError 400",
+"n-radio-nacional-rio-de-janeiro-rj.png"
+],
+"Itatiaia 95.7 FM | Belo Horizonte - MG": [
+"oficial",
+"n-itatiaia-95-7-fm-belo-horizonte-mg.png"
+],
+"BH FM 102.1 | Belo Horizonte - MG": [
+"oficial",
+"n-bh-fm-102-1-belo-horizonte-mg.png"
+],
+"Liberdade 92.9 FM | Belo Horizonte - MG": [
+"oficial",
+"n-liberdade-92-9-fm-belo-horizonte-mg.png"
+],
+"98 FM | Belo Horizonte - MG": [
+"oficial",
+"n-98-fm-belo-horizonte-mg.png"
+],
+"Jovem Pan FM 99.1 | Belo Horizonte - MG": [
+"oficial",
+"n-jovem-pan-fm-99-1-belo-horizonte-mg.png"
+],
+"Alvorada 94.9 FM | Belo Horizonte - MG": [
+"selo",
+"n-alvorada-94-9-fm-belo-horizonte-mg.png"
+],
+"Clube FM 96.5 | Belo Horizonte - MG": [
+"oficial",
+"n-clube-fm-96-5-belo-horizonte-mg.png"
+],
+"Light FM 103.9 | Belo Horizonte - MG": [
+"oficial",
+"n-light-fm-103-9-belo-horizonte-mg.png"
+],
+"Inconfidência 100.9 FM | Belo Horizonte - MG": [
+"oficial",
+"n-inconfidencia-100-9-fm-belo-horizonte-mg.png"
+],
+"CBN 106.1 FM | Belo Horizonte - MG": [
+"selo",
+"n-cbn-106-1-fm-belo-horizonte-mg.png"
+],
+"BandNews FM 89.5 | Belo Horizonte - MG": [
+"oficial",
+"n-bandnews-fm-89-5-belo-horizonte-mg.png"
+],
+"Gaúcha 93.7 FM | Porto Alegre - RS": [
+"oficial",
+"n-gaucha-93-7-fm-porto-alegre-rs.png"
+],
+"Atlântida 94.3 FM | Porto Alegre - RS": [
+"selo no lugar: FALHOU HTTPError 404",
+"n-atlantida-94-3-fm-porto-alegre-rs.png"
+],
+"92 FM | Porto Alegre - RS": [
+"selo no lugar: FALHOU UnidentifiedImageError ",
+"n-92-fm-porto-alegre-rs.png"
+],
+"104 FM | Porto Alegre - RS": [
+"oficial",
+"n-104-fm-porto-alegre-rs.png"
+],
+"Rádio Grenal 95.9 FM | Porto Alegre - RS": [
+"oficial",
+"n-radio-grenal-95-9-fm-porto-alegre-rs.png"
+],
+"Caiçara 96.7 FM | Porto Alegre - RS": [
+"selo",
+"n-caicara-96-7-fm-porto-alegre-rs.png"
+],
+"Guaíba 101.3 FM | Porto Alegre - RS": [
+"oficial",
+"n-guaiba-101-3-fm-porto-alegre-rs.png"
+],
+"102.3 FM | Porto Alegre - RS": [
+"selo",
+"n-102-3-fm-porto-alegre-rs.png"
+],
+"FM Cultura 107.7 | Porto Alegre - RS": [
+"selo",
+"n-fm-cultura-107-7-porto-alegre-rs.png"
+],
+"BandNews FM | Porto Alegre - RS": [
+"oficial",
+"n-bandnews-fm-porto-alegre-rs.png"
+],
+"Alegria FM | Novo Hamburgo - RS": [
+"selo",
+"n-alegria-fm-novo-hamburgo-rs.png"
+],
+"Massa FM 97.7 | Curitiba - PR": [
+"oficial",
+"n-massa-fm-97-7-curitiba-pr.png"
+],
+"Jovem Pan FM 103.9 | Curitiba - PR": [
+"oficial",
+"n-jovem-pan-fm-103-9-curitiba-pr.png"
+],
+"Banda B | Curitiba - PR": [
+"oficial",
+"n-banda-b-curitiba-pr.png"
+],
+"98 FM | Curitiba - PR": [
+"selo",
+"n-98-fm-curitiba-pr.png"
+],
+"Ouro Verde 105.5 FM | Curitiba - PR": [
+"oficial",
+"n-ouro-verde-105-5-fm-curitiba-pr.png"
+],
+"Mundo Livre FM | Curitiba - PR": [
+"selo no lugar: FALHOU HTTPError 403",
+"n-mundo-livre-fm-curitiba-pr.png"
+],
+"Clube FM 101.5 | Curitiba - PR": [
+"oficial",
+"n-clube-fm-101-5-curitiba-pr.png"
+],
+"CBN | Curitiba - PR": [
+"selo",
+"n-cbn-curitiba-pr.png"
+],
+"Rádio T FM | PR": [
+"oficial",
+"n-radio-t-fm-pr.png"
+],
+"Atlântida 100.9 FM | Florianópolis - SC": [
+"selo no lugar: FALHOU HTTPError 404",
+"n-atlantida-100-9-fm-florianopolis-sc.png"
+],
+"Jovem Pan FM 101.7 | Florianópolis - SC": [
+"oficial",
+"n-jovem-pan-fm-101-7-florianopolis-sc.png"
+],
+"Itapema 93.7 FM | Florianópolis - SC": [
+"selo",
+"n-itapema-93-7-fm-florianopolis-sc.png"
+],
+"Alpha FM | Florianópolis - SC": [
+"selo",
+"n-alpha-fm-florianopolis-sc.png"
+],
+"CBN | Florianópolis - SC": [
+"selo",
+"n-cbn-florianopolis-sc.png"
+],
+"Atlântida 104.3 FM | Joinville - SC": [
+"selo no lugar: FALHOU HTTPError 404",
+"n-atlantida-104-3-fm-joinville-sc.png"
+],
+"Piatã FM 94.3 | Salvador - BA": [
+"selo",
+"n-piata-fm-94-3-salvador-ba.png"
+],
+"Bahia FM 88.7 | Salvador - BA": [
+"selo",
+"n-bahia-fm-88-7-salvador-ba.png"
+],
+"GFM 90.1 | Salvador - BA": [
+"oficial",
+"n-gfm-90-1-salvador-ba.png"
+],
+"Rádio Metrópole 101.3 FM | Salvador - BA": [
+"oficial",
+"n-radio-metropole-101-3-fm-salvador-ba.png"
+],
+"Educadora 107.5 FM | Salvador - BA": [
+"selo",
+"n-educadora-107-5-fm-salvador-ba.png"
+],
+"Jovem Pan FM 91.3 | Salvador - BA": [
+"oficial",
+"n-jovem-pan-fm-91-3-salvador-ba.png"
+],
+"Nova Brasil 104.7 FM | Salvador - BA": [
+"oficial",
+"n-nova-brasil-104-7-fm-salvador-ba.png"
+],
+"BandNews FM 99.1 | Salvador - BA": [
+"oficial",
+"n-bandnews-fm-99-1-salvador-ba.png"
+],
+"CBN 100.7 FM | Salvador - BA": [
+"selo",
+"n-cbn-100-7-fm-salvador-ba.png"
+],
+"Nordeste FM 95.3 | Feira de Santana - BA": [
+"selo",
+"n-nordeste-fm-95-3-feira-de-santana-ba.png"
+],
+"Princesa FM 96.9 | Feira de Santana - BA": [
+"selo",
+"n-princesa-fm-96-9-feira-de-santana-ba.png"
+],
+"Sociedade News 102.1 FM | Feira de Santana - BA": [
+"selo",
+"n-sociedade-news-102-1-fm-feira-de-santana-ba.png"
+],
+"Jovem Pan FM 100.9 | Feira de Santana - BA": [
+"oficial",
+"n-jovem-pan-fm-100-9-feira-de-santana-ba.png"
+],
+"Bahia FM Sul 102.1 | Itabuna - BA": [
+"selo",
+"n-bahia-fm-sul-102-1-itabuna-ba.png"
+],
+"Clube FM 99.1 | Recife - PE": [
+"selo",
+"n-clube-fm-99-1-recife-pe.png"
+],
+"Recife FM 97.5 | Recife - PE": [
+"selo",
+"n-recife-fm-97-5-recife-pe.png"
+],
+"Jovem Pan FM 95.9 | Recife - PE": [
+"oficial",
+"n-jovem-pan-fm-95-9-recife-pe.png"
+],
+"Tribuna FM | Recife - PE": [
+"selo",
+"n-tribuna-fm-recife-pe.png"
+],
+"Nova Brasil 94.3 FM | Recife - PE": [
+"oficial",
+"n-nova-brasil-94-3-fm-recife-pe.png"
+],
+"CBN 105.7 FM | Recife - PE": [
+"selo no lugar: FALHOU HTTPError 404",
+"n-cbn-105-7-fm-recife-pe.png"
+],
+"Frei Caneca 101.5 FM | Recife - PE": [
+"selo",
+"n-frei-caneca-101-5-fm-recife-pe.png"
+],
+"Rádio Jornal | Caruaru - PE": [
+"oficial",
+"n-radio-jornal-caruaru-pe.png"
+],
+"Jangadeiro FM 88.9 | Fortaleza - CE": [
+"selo",
+"n-jangadeiro-fm-88-9-fortaleza-ce.png"
+],
+"Jovem Pan FM 94.7 | Fortaleza - CE": [
+"oficial",
+"n-jovem-pan-fm-94-7-fortaleza-ce.png"
+],
+"Tempo FM 103.9 | Fortaleza - CE": [
+"selo no lugar: FALHOU HTTPError 403",
+"n-tempo-fm-103-9-fortaleza-ce.png"
+],
+"Nova Brasil 106.5 FM | Fortaleza - CE": [
+"oficial",
+"n-nova-brasil-106-5-fm-fortaleza-ce.png"
+],
+"O Povo CBN 95.5 FM | Fortaleza - CE": [
+"selo",
+"n-o-povo-cbn-95-5-fm-fortaleza-ce.png"
+],
+"Clube FM 105.5 | Brasília - DF": [
+"oficial",
+"n-clube-fm-105-5-brasilia-df.png"
+],
+"Nacional FM 96.1 | Brasília - DF": [
+"selo no lugar: FALHOU HTTPError 400",
+"n-nacional-fm-96-1-brasilia-df.png"
+],
+"Atividade FM 107.1 | Brasília - DF": [
+"selo",
+"n-atividade-fm-107-1-brasilia-df.png"
+],
+"Nova Brasil 97.5 FM | Brasília - DF": [
+"oficial",
+"n-nova-brasil-97-5-fm-brasilia-df.png"
+],
+"CBN 95.3 FM | Brasília - DF": [
+"selo",
+"n-cbn-95-3-fm-brasilia-df.png"
+],
+"BandNews FM | Brasília - DF": [
+"oficial",
+"n-bandnews-fm-brasilia-df.png"
+],
+"Rádio Nacional AM | Brasília - DF": [
+"selo no lugar: FALHOU HTTPError 400",
+"n-radio-nacional-am-brasilia-df.png"
+],
+"Rádio Nacional da Amazônia | DF": [
+"selo no lugar: FALHOU HTTPError 400",
+"n-radio-nacional-da-amazonia-df.png"
+],
+"89 A Rádio Rock | Goiânia - GO": [
+"selo no lugar: FALHOU HTTPError 404",
+"n-89-a-radio-rock-goiania-go.png"
+],
+"Jovem Pan FM 100.1 | Vitória - ES": [
+"oficial",
+"n-jovem-pan-fm-100-1-vitoria-es.png"
+],
+"Litoral FM | Vitória - ES": [
+"selo",
+"n-litoral-fm-vitoria-es.png"
+],
+"Gazeta FM | ES": [
+"oficial",
+"n-gazeta-fm-es.png"
+],
+"Liberal FM 97.5 | Belém - PA": [
+"oficial",
+"n-liberal-fm-97-5-belem-pa.png"
+],
+"Rauland FM 95.1 | Belém - PA": [
+"selo",
+"n-rauland-fm-95-1-belem-pa.png"
+],
+"Clube do Pará | Belém - PA": [
+"selo",
+"n-clube-do-para-belem-pa.png"
+],
+"Jovem Pan FM 107.5 | Belém - PA": [
+"oficial",
+"n-jovem-pan-fm-107-5-belem-pa.png"
+],
+"Mix FM 100.7 | Manaus - AM": [
+"oficial",
+"n-mix-fm-100-7-manaus-am.png"
+],
+"Mirante FM 96.1 | São Luís - MA": [
+"selo",
+"n-mirante-fm-96-1-sao-luis-ma.png"
+],
+"Jovem Pan FM 102.5 | São Luís - MA": [
+"oficial",
+"n-jovem-pan-fm-102-5-sao-luis-ma.png"
+],
+"Mix FM 103.9 | Natal - RN": [
+"oficial",
+"n-mix-fm-103-9-natal-rn.png"
+],
+"94 FM | Natal - RN": [
+"oficial",
+"n-94-fm-natal-rn.png"
+],
+"Arapuan FM 95.3 | João Pessoa - PB": [
+"oficial",
+"n-arapuan-fm-95-3-joao-pessoa-pb.png"
+],
+"Pajuçara FM 103.7 | Maceió - AL": [
+"selo",
+"n-pajucara-fm-103-7-maceio-al.png"
+],
+"Rádio Jornal 91.3 FM | Aracaju - SE": [
+"oficial",
+"n-radio-jornal-91-3-fm-aracaju-se.png"
+],
+"Nova Brasil 93.5 FM | Aracaju - SE": [
+"oficial",
+"n-nova-brasil-93-5-fm-aracaju-se.png"
+],
+"Jovem Pan FM 88.7 | Aracaju - SE": [
+"oficial",
+"n-jovem-pan-fm-88-7-aracaju-se.png"
+],
+"Clube FM 99.1 | Teresina - PI": [
+"oficial",
+"n-clube-fm-99-1-teresina-pi.png"
+],
+"Mix FM | Teresina - PI": [
+"oficial",
+"n-mix-fm-teresina-pi.png"
+],
+"Centro América FM | Rondonópolis - MT": [
+"selo",
+"n-centro-america-fm-rondonopolis-mt.png"
+],
+"Jovem Pan FM 102.9 | Rondonópolis - MT": [
+"oficial",
+"n-jovem-pan-fm-102-9-rondonopolis-mt.png"
+],
+"Blink 102 FM | Campo Grande - MS": [
+"oficial",
+"n-blink-102-fm-campo-grande-ms.png"
+],
+"Capital 95 FM | Campo Grande - MS": [
+"oficial",
+"n-capital-95-fm-campo-grande-ms.png"
+],
+"Play Mix FM | Rio Branco - AC": [
+"selo no lugar: FALHOU HTTPError 404",
+"n-play-mix-fm-rio-branco-ac.png"
+],
+"Hunter.FM Sertanejo": [
+"oficial",
+"n-hunter-fm-sertanejo.png"
+],
+"Hunter.FM Pop": [
+"oficial",
+"n-hunter-fm-pop.png"
+],
+"Hunter.FM Pagode": [
+"oficial",
+"n-hunter-fm-pagode.png"
+],
+"Hunter.FM Rock": [
+"oficial",
+"n-hunter-fm-rock.png"
+],
+"Hunter.FM Hits Brasil": [
+"oficial",
+"n-hunter-fm-hits-brasil.png"
+],
+"Hunter.FM Moda Sertaneja": [
+"oficial",
+"n-hunter-fm-moda-sertaneja.png"
+],
+"Hunter.FM MPB": [
+"oficial",
+"n-hunter-fm-mpb.png"
+],
+"Hunter.FM Gospel": [
+"oficial",
+"n-hunter-fm-gospel.png"
+],
+"Hunter.FM Pisadinha": [
+"oficial",
+"n-hunter-fm-pisadinha.png"
+],
+"Hunter.FM Anos 80": [
+"oficial",
+"n-hunter-fm-anos-80.png"
+],
+"Hunter.FM Pop 2000": [
+"oficial",
+"n-hunter-fm-pop-2000.png"
+],
+"Hunter.FM Tropical": [
+"oficial",
+"n-hunter-fm-tropical.png"
+],
+"Hunter.FM Lo-Fi": [
+"oficial",
+"n-hunter-fm-lo-fi.png"
+],
+"Hunter.FM K-Pop": [
+"oficial",
+"n-hunter-fm-k-pop.png"
+],
+"Hunter.FM Master": [
+"oficial",
+"n-hunter-fm-master.png"
+],
+"Beats FM Sertanejo": [
+"oficial",
+"n-beats-fm-sertanejo.png"
+],
+"Beats FM Pagode e Samba": [
+"oficial",
+"n-beats-fm-pagode-e-samba.png"
+],
+"Beats FM Forró e Piseiro": [
+"oficial",
+"n-beats-fm-forro-e-piseiro.png"
+],
+"Beats FM Modão e Viola": [
+"oficial",
+"n-beats-fm-modao-e-viola.png"
+],
+"Beats FM Pop Brasil": [
+"oficial",
+"n-beats-fm-pop-brasil.png"
+],
+"Beats FM Funk Brasil": [
+"oficial",
+"n-beats-fm-funk-brasil.png"
+],
+"Beats FM Axé e Carnaval": [
+"oficial",
+"n-beats-fm-axe-e-carnaval.png"
+],
+"Beats FM Românticas": [
+"oficial",
+"n-beats-fm-romanticas.png"
+],
+"Beats FM Rock": [
+"oficial",
+"n-beats-fm-rock.png"
+],
+"Beats FM Anos 60": [
+"oficial",
+"n-beats-fm-anos-60.png"
+],
+"Beats FM Anos 70": [
+"oficial",
+"n-beats-fm-anos-70.png"
+],
+"Beats FM Anos 80": [
+"oficial",
+"n-beats-fm-anos-80.png"
+],
+"Beats FM Anos 90": [
+"oficial",
+"n-beats-fm-anos-90.png"
+],
+"Beats FM Anos 2000": [
+"oficial",
+"n-beats-fm-anos-2000.png"
+],
+"Beats FM Anos 2010": [
+"oficial",
+"n-beats-fm-anos-2010.png"
+],
+"Beats FM Dance e House": [
+"oficial",
+"n-beats-fm-dance-e-house.png"
+],
+"Beats FM Rap e Trap": [
+"oficial",
+"n-beats-fm-rap-e-trap.png"
+],
+"Beats FM Reggae": [
+"oficial",
+"n-beats-fm-reggae.png"
+],
+"Beats FM Bossa e Jazz": [
+"oficial",
+"n-beats-fm-bossa-e-jazz.png"
+],
+"Beats FM Acústico": [
+"oficial",
+"n-beats-fm-acustico.png"
+],
+"Beats FM Latino": [
+"oficial",
+"n-beats-fm-latino.png"
+],
+"Beats FM Louvor em Inglês": [
+"oficial",
+"n-beats-fm-louvor-em-ingles.png"
+],
+"Beats FM Lo-Fi Instrumental": [
+"oficial",
+"n-beats-fm-lo-fi-instrumental.png"
+],
+"Beats FM K-Pop": [
+"oficial",
+"n-beats-fm-k-pop.png"
+],
+"Rádio Cidade Classic Rock": [
+"oficial",
+"n-radio-cidade-classic-rock.png"
+],
+"Rádio Cidade Drop 80": [
+"oficial",
+"n-radio-cidade-drop-80.png"
+],
+"Rádio Cidade Stereo Zero": [
+"oficial",
+"n-radio-cidade-stereo-zero.png"
+],
+"Classic Pan": [
+"selo no lugar: FALHOU HTTPError 525",
+"n-classic-pan.png"
+],
+"Alpha MPB": [
+"selo",
+"n-alpha-mpb.png"
+],
+"Metropolitana Pop": [
+"selo",
+"n-metropolitana-pop.png"
+],
+"Metropolitana Light": [
+"selo",
+"n-metropolitana-light.png"
+],
+"Metropolitana MPB": [
+"selo no lugar: FALHOU UnidentifiedImageError ",
+"n-metropolitana-mpb.png"
+],
+"Metropolitana Sertanejo": [
+"selo no lugar: FALHOU UnidentifiedImageError ",
+"n-metropolitana-sertanejo.png"
+],
+"Sertaneja 106.7": [
+"oficial",
+"n-sertaneja-106-7.png"
+],
+"Rádio Modão de Viola": [
+"selo",
+"n-radio-modao-de-viola.png"
+],
+"Rádio Café Viola": [
+"oficial",
+"n-radio-cafe-viola.png"
+],
+"Viola Viva Caipira": [
+"oficial",
+"n-viola-viva-caipira.png"
+],
+"Rádio Buteco Sertanejo": [
+"selo",
+"n-radio-buteco-sertanejo.png"
+],
+"Liga Samba": [
+"selo",
+"n-liga-samba.png"
+],
+"Geração Samba e Pagode": [
+"selo",
+"n-geracao-samba-e-pagode.png"
+],
+"Rádio Brasil Forró": [
+"oficial",
+"n-radio-brasil-forro.png"
+],
+"Rádio Forró Brega": [
+"selo",
+"n-radio-forro-brega.png"
+],
+"Axé Bahia": [
+"selo",
+"n-axe-bahia.png"
+],
+"Rádio Batuta MPB": [
+"selo",
+"n-radio-batuta-mpb.png"
+],
+"Bossa Jazz Brasil": [
+"selo",
+"n-bossa-jazz-brasil.png"
+],
+"Rádio Roberto Carlos": [
+"selo",
+"n-radio-roberto-carlos.png"
+],
+"80 Hits Brasil": [
+"oficial",
+"n-80-hits-brasil.png"
+],
+"Rádio Studio Flashback": [
+"selo",
+"n-radio-studio-flashback.png"
+],
+"Flash Hits": [
+"oficial",
+"n-flash-hits.png"
+],
+"Adoro Flashback": [
+"oficial",
+"n-adoro-flashback.png"
+],
+"Bons Tempos FM": [
+"selo",
+"n-bons-tempos-fm.png"
+],
+"Máquina do Tempo Internacional": [
+"selo",
+"n-maquina-do-tempo-internacional.png"
+],
+"Máquina do Tempo MPB Brasil": [
+"selo",
+"n-maquina-do-tempo-mpb-brasil.png"
+],
+"Lovetimes - Românticas": [
+"oficial",
+"n-lovetimes-romanticas.png"
+],
+"Rádio Dance Anos 90": [
+"selo",
+"n-radio-dance-anos-90.png"
+],
+"Eurodance 90's Best": [
+"selo",
+"n-eurodance-90-s-best.png"
+],
+"Rádio Dance Anos 2000": [
+"selo",
+"n-radio-dance-anos-2000.png"
+],
+"Top Funk": [
+"selo",
+"n-top-funk.png"
+],
+"Rádio Rap Brasil": [
+"selo",
+"n-radio-rap-brasil.png"
+],
+"BR The Classic Rock": [
+"oficial",
+"n-br-the-classic-rock.png"
+],
+"Rádio Rock Light": [
+"selo",
+"n-radio-rock-light.png"
+],
+"Metal Zone Radio": [
+"oficial",
+"n-metal-zone-radio.png"
+],
+"Planeta Reggae": [
+"selo",
+"n-planeta-reggae.png"
+],
+"Rádio Reggae Brasil": [
+"oficial",
+"n-radio-reggae-brasil.png"
+],
+"Smooth Jazz Lounge": [
+"selo",
+"n-smooth-jazz-lounge.png"
+],
+"Smooth Jazz Brasil": [
+"selo",
+"n-smooth-jazz-brasil.png"
+],
+"Gold Classic": [
+"selo",
+"n-gold-classic.png"
+],
+"Gold Instrumental": [
+"selo no lugar: FALHOU HTTPError 403",
+"n-gold-instrumental.png"
+],
+"Rádio Gospel Kids": [
+"oficial",
+"n-radio-gospel-kids.png"
 ]
 }
