@@ -1,0 +1,31 @@
+name: Logos transparentes
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "epg/logos_novas.json"
+      - "epg/transparente.py"
+permissions:
+  contents: write
+jobs:
+  logos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - env:
+          TOKEN: ${{ github.token }}
+        run: |
+          pip install -q pillow numpy scipy cairosvg
+          REPO="https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git clone -q --depth 1 -b logos "$REPO" saida
+          python3 epg/transparente.py "$PWD/saida"
+          cd saida
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add .
+          git diff --cached --quiet || git commit -q -m "Logos sem fundo quadrado"
+          git push "$REPO" logos
