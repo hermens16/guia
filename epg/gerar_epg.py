@@ -669,7 +669,7 @@ def main(saida):
         if cid in canais:
             continue
         bonito = nome_bonito(nome)
-        if grupo in ("DESENHOS 24H", "SÉRIES", "REALITY SHOWS", "NOVELAS E DORAMAS", "ANIME & TOKUSATSU") or VOD.match(nome):
+        if grupo in ("DESENHOS 24H", "SÉRIES", "REALITY SHOWS", "NOVELAS E DORAMAS", "ANIME & TOKUSATSU") or VOD.match(nome) or nome.startswith("D.P.A. - "):
             titulo = bonito + " - 24 Horas"
         elif grupo == "ADULTO":
             titulo = "Programação Adulta"
