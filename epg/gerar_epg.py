@@ -669,13 +669,13 @@ def main(saida):
         if cid in canais:
             continue
         bonito = nome_bonito(nome)
-        if grupo in ("DESENHOS 24H", "SÉRIES", "ANIME & TOKUSATSU") or VOD.match(nome):
+        if grupo in ("DESENHOS 24H", "SÉRIES", "REALITY SHOWS", "NOVELAS E DORAMAS", "ANIME & TOKUSATSU") or VOD.match(nome):
             titulo = bonito + " - 24 Horas"
         elif grupo == "ADULTO":
             titulo = "Programação Adulta"
         elif grupo == "CÂMERAS AO VIVO":
             titulo = "Imagens ao Vivo"
-        elif grupo == "RÁDIO" and "|" not in nome and not re.search(" - [A-Z]{2}$", nome):
+        elif grupo in ("RÁDIO", "MÚSICA 24 HORAS") and "|" not in nome and not re.search(" - [A-Z]{2}$", nome):
             titulo = bonito + " - Música 24 Horas"
         else:
             titulo = "Programação " + bonito
@@ -684,7 +684,7 @@ def main(saida):
             ("title", titulo), ("desc", "Grade de programação não disponível para este canal.")])
             for i in range(16)})
         aviso += 1
-        if grupo not in ("ADULTO", "CÂMERAS AO VIVO", "RÁDIO") and (PAIS.search(nome) or grupo not in ("SÉRIES", "DESENHOS 24H", "ANIME & TOKUSATSU")):
+        if grupo not in ("ADULTO", "CÂMERAS AO VIVO", "RÁDIO", "MÚSICA 24 HORAS") and (PAIS.search(nome) or grupo not in ("SÉRIES", "REALITY SHOWS", "NOVELAS E DORAMAS", "DESENHOS 24H", "ANIME & TOKUSATSU")):
             semgrade[cid] = nome
 
     # grades publicadas no site da propria emissora (sites_epg.py): substituem o aviso fixo
@@ -733,6 +733,16 @@ def main(saida):
                 real, aviso = real + 1, aviso - 1
     except Exception as e:
         print("radios FALHOU:", type(e).__name__, e)
+
+    # canais de jogos: agenda de hoje e de amanha
+    try:
+        import jogos
+        grades, avisos = jogos.ler(AGORA, {c: nome_bonito(v[0]) for c, v in canais.items()})
+        print("\n".join(avisos))
+        for cid, g in grades.items():
+            canais[cid] = (canais[cid][0], g)
+    except Exception as e:
+        print("jogos FALHOU:", type(e).__name__, e)
 
     # afiliadas: a grade da rede completa os horarios que a emissora nao informa
     rede = {"h-tv-ufg-go": "TVBRASIL", "h-tv-plan-mg": "TVBRASIL", "h-guia-tv-pb": "TVBRASIL", "h-tv-serra-do-mar-sp": "TVBRASIL", "h-foz-tv-pr": "TVBRASIL", "h-entorno-sul-tv-df": "TVBRASIL",

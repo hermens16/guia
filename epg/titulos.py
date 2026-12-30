@@ -127,7 +127,7 @@ def subtitulo(t, siglas=()):
 
 
 # ---- series mantem temporada e episodio; programas de TV nao ----
-_GRUPOS = {"SÉRIES", "DESENHOS 24H", "ANIME & TOKUSATSU", "INFANTIL"}
+_GRUPOS = {"SÉRIES", "NOVELAS E DORAMAS", "DESENHOS 24H", "ANIME & TOKUSATSU", "INFANTIL"}
 _CANAIS = re.compile(r"^(AXN|Canal Sony|Film & Arts|HBO.*|Space|Studio Universal|TNT.*|TCM|Cinemax|Universal Channel|Warner Channel|Prime Video.*|AWTV - SP)$")
 _CANAIS_NAO = re.compile(r"^(Prime Box Brazil|MTV (?!Classic).*|Mais MasterChef.*|MasterChef.*|Vida Real|O Reino Infantil|El Reino Infantil.*|Baby Shark TV.*|All Babies.*|Weekly Idol.*|Comedia a lo bestia.*|Kwai|Shore.*|Negócio Fechado)$")
 _NOVELA = re.compile(r"novel", re.I)
