@@ -15,8 +15,6 @@
 -
 #EXTINF:-1 tvg-id="TVBRASIL" tvg-name="TV Brasil 2" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/9b898a1805b2.png" group-title="TV ABERTA",TV Brasil 2
 https://tvbrasil-stream.ebc.com.br/index.m3u8
-#EXTINF:-1 tvg-id="GLOBOPLAYNOVELAS" tvg-name="Globoplay Novelas" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/05e7013f5c55.png" group-title="TV ABERTA",Globoplay Novelas
--
 #EXTINF:-1 tvg-id="MULTISHOW" tvg-name="Multishow" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/ac95f41f9ea6.png" group-title="TV ABERTA",Multishow
 -
 #EXTINF:-1 tvg-id="h-gazeta-sp" tvg-name="Gazeta - SP" tvg-logo="https://i.imgur.com/0sksWse.png" group-title="TV ABERTA",Gazeta - SP
@@ -2189,8 +2187,6 @@ https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/am
 https://hls.maahtv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TNTSERIES" tvg-name="TNT Series" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/0f499a265600.png" group-title="SÉRIES",TNT Series
 -
-#EXTINF:-1 tvg-id="TNTNOVELAS" tvg-name="TNT Novelas" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/4752e383fac6.png" group-title="SÉRIES",TNT Novelas
--
 #EXTINF:-1 tvg-id="h-24-horas" tvg-name="24 Horas" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-24-horas.png" group-title="SÉRIES",24 Horas
 -
 #EXTINF:-1 tvg-id="h-a-culpa-e-do-cabral" tvg-name="A Culpa É do Cabral" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-a-culpa-e-do-cabral.png" group-title="SÉRIES",A Culpa É do Cabral
@@ -2227,8 +2223,6 @@ https://hls.maahtv.live/hls/stream.m3u8
 -
 #EXTINF:-1 tvg-id="h-chaves" tvg-name="Chaves" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-chaves.png" group-title="SÉRIES",Chaves
 -
-#EXTINF:-1 tvg-id="h-chefs-de-alto-nivel-com-gordon-ramsay" tvg-name="Chefs de Alto Nível com Gordon Ramsay" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-chefs-de-alto-nivel-com-gordon-ramsay.png" group-title="SÉRIES",Chefs de Alto Nível com Gordon Ramsay
--
 #EXTINF:-1 tvg-id="h-csi-cyber" tvg-name="CSI: Cyber" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-csi-cyber.png" group-title="SÉRIES",CSI: Cyber
 -
 #EXTINF:-1 tvg-id="h-csi-investigacao-criminal" tvg-name="CSI: Investigação Criminal" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-csi-investigacao-criminal.png" group-title="SÉRIES",CSI: Investigação Criminal
@@ -2238,8 +2232,6 @@ https://hls.maahtv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="h-csi-nova-york" tvg-name="CSI: Nova York" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-csi-nova-york.png" group-title="SÉRIES",CSI: Nova York
 -
 #EXTINF:-1 tvg-id="h-csi-vegas" tvg-name="CSI: Vegas" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-csi-vegas.png" group-title="SÉRIES",CSI: Vegas
--
-#EXTINF:-1 tvg-id="h-de-ferias-com-o-ex-brasil" tvg-name="De Férias com o Ex Brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-de-ferias-com-o-ex-brasil.png" group-title="SÉRIES",De Férias com o Ex Brasil
 -
 #EXTINF:-1 tvg-id="h-demolidor" tvg-name="Demolidor" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-demolidor.png" group-title="SÉRIES",Demolidor
 -
@@ -2269,12 +2261,6 @@ https://hls.maahtv.live/hls/stream.m3u8
 -
 #EXTINF:-1 tvg-id="h-lady-night" tvg-name="Lady Night" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-lady-night.png" group-title="SÉRIES",Lady Night
 -
-#EXTINF:-1 tvg-id="h-largados-e-pelados" tvg-name="Largados e Pelados" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-largados-e-pelados.png" group-title="SÉRIES",Largados e Pelados
--
-#EXTINF:-1 tvg-id="h-largados-e-pelados-a-tribo" tvg-name="Largados e Pelados: A Tribo" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-largados-e-pelados-a-tribo.png" group-title="SÉRIES",Largados e Pelados: A Tribo
--
-#EXTINF:-1 tvg-id="h-largados-e-pelados-latinos" tvg-name="Largados e Pelados: Latinos" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-largados-e-pelados-latinos.png" group-title="SÉRIES",Largados e Pelados: Latinos
--
 #EXTINF:-1 tvg-id="h-linha-direta" tvg-name="Linha Direta" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-linha-direta.png" group-title="SÉRIES",Linha Direta
 -
 #EXTINF:-1 tvg-id="h-lista-negra" tvg-name="Lista Negra" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-lista-negra.png" group-title="SÉRIES",Lista Negra
@@ -2300,12 +2286,6 @@ https://hls.maahtv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="h-marvel-os-defensores" tvg-name="Marvel - Os Defensores" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-marvel-os-defensores.png" group-title="SÉRIES",Marvel - Os Defensores
 -
 #EXTINF:-1 tvg-id="h-marvel-punho-de-ferro" tvg-name="Marvel - Punho de Ferro" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-marvel-punho-de-ferro.png" group-title="SÉRIES",Marvel - Punho de Ferro
--
-#EXTINF:-1 tvg-id="h-masterchef" tvg-name="MasterChef" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-masterchef.png" group-title="SÉRIES",MasterChef
--
-#EXTINF:-1 tvg-id="h-masterchef-confeitaria" tvg-name="MasterChef Confeitaria" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-masterchef-confeitaria.png" group-title="SÉRIES",MasterChef Confeitaria
--
-#EXTINF:-1 tvg-id="h-masterchef-junior" tvg-name="MasterChef Júnior" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-masterchef-junior.png" group-title="SÉRIES",MasterChef Júnior
 -
 #EXTINF:-1 tvg-id="h-meu-papai-ainda-e-noel" tvg-name="Meu Papai (Ainda) É Noel" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-meu-papai-ainda-e-noel.png" group-title="SÉRIES",Meu Papai (Ainda) É Noel
 -
@@ -2339,17 +2319,11 @@ https://hls.maahtv.live/hls/stream.m3u8
 -
 #EXTINF:-1 tvg-id="h-peaky-blinders-sangue-apostas-e-navalhas" tvg-name="Peaky Blinders: Sangue, Apostas e Navalhas" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-peaky-blinders-sangue-apostas-e-navalhas.png" group-title="SÉRIES",Peaky Blinders: Sangue, Apostas e Navalhas
 -
-#EXTINF:-1 tvg-id="h-pesadelo-na-cozinha" tvg-name="Pesadelo na Cozinha" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-pesadelo-na-cozinha.png" group-title="SÉRIES",Pesadelo na Cozinha
--
 #EXTINF:-1 tvg-id="h-pessoa-de-interesse" tvg-name="Pessoa de Interesse" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-pessoa-de-interesse.png" group-title="SÉRIES",Pessoa de Interesse
 -
 #EXTINF:-1 tvg-id="h-ponto-cego" tvg-name="Ponto Cego" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-ponto-cego.png" group-title="SÉRIES",Ponto Cego
 -
-#EXTINF:-1 tvg-id="h-rio-shore" tvg-name="Rio Shore" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-rio-shore.png" group-title="SÉRIES",Rio Shore
--
 #EXTINF:-1 tvg-id="h-round-6" tvg-name="Round 6" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-round-6.png" group-title="SÉRIES",Round 6
--
-#EXTINF:-1 tvg-id="h-round-6-o-desafio" tvg-name="Round 6: O Desafio" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-round-6-o-desafio.png" group-title="SÉRIES",Round 6: O Desafio
 -
 #EXTINF:-1 tvg-id="h-sai-de-baixo" tvg-name="Sai de Baixo" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-sai-de-baixo.png" group-title="SÉRIES",Sai de Baixo
 -
@@ -2357,13 +2331,9 @@ https://hls.maahtv.live/hls/stream.m3u8
 -
 #EXTINF:-1 tvg-id="h-sexo-e-a-cidade" tvg-name="Sexo e a Cidade" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-sexo-e-a-cidade.png" group-title="SÉRIES",Sexo e a Cidade
 -
-#EXTINF:-1 tvg-id="h-shark-tank-brasil-negociando-com-tubaroes" tvg-name="Shark Tank Brasil: Negociando com Tubarões" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-shark-tank-brasil-negociando-com-tubaroes.png" group-title="SÉRIES",Shark Tank Brasil: Negociando com Tubarões
--
 #EXTINF:-1 tvg-id="h-sitio-do-pica-pau-amarelo" tvg-name="Sítio do Pica-Pau Amarelo" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-sitio-do-pica-pau-amarelo.png" group-title="SÉRIES",Sítio do Pica-Pau Amarelo
 -
 #EXTINF:-1 tvg-id="h-sob-pressao" tvg-name="Sob Pressão" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-sob-pressao.png" group-title="SÉRIES",Sob Pressão
--
-#EXTINF:-1 tvg-id="h-soltos" tvg-name="Soltos" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-soltos.png" group-title="SÉRIES",Soltos
 -
 #EXTINF:-1 tvg-id="h-stranger-things" tvg-name="Stranger Things" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-stranger-things.png" group-title="SÉRIES",Stranger Things
 -
@@ -2427,28 +2397,6 @@ https://jmp2.uk/plu-69162b1ef189e235142b17ab.m3u8
 https://jmp2.uk/plu-5ffcc5130fd98c0007f2e216.m3u8
 #EXTINF:-1 tvg-id="63eb9dc84e83e70008abea92" tvg-name="MacGyver 2" tvg-logo="https://images.pluto.tv/channels/63eb9dc84e83e70008abea92/colorLogoPNG.png" group-title="SÉRIES",MacGyver 2
 https://jmp2.uk/plu-63eb9dc84e83e70008abea92.m3u8
-#EXTINF:-1 tvg-id="681111be5e0764e297fb200e" tvg-name="Mais MasterChef Brasil" tvg-logo="https://images.pluto.tv/channels/681111be5e0764e297fb200e/colorLogoPNG_1749582970597.png" group-title="SÉRIES",Mais MasterChef Brasil
-https://jmp2.uk/plu-681111be5e0764e297fb200e.m3u8
-#EXTINF:-1 tvg-id="6077045b6031bd00078de127" tvg-name="MasterChef 2" tvg-logo="https://images.pluto.tv/channels/6077045b6031bd00078de127/colorLogoPNG_1785430539950.png" group-title="SÉRIES",MasterChef 2
-https://jmp2.uk/plu-6077045b6031bd00078de127.m3u8
-#EXTINF:-1 tvg-id="681110afc188aa63faa147e0" tvg-name="MasterChef Brasil Profissionais" tvg-logo="https://images.pluto.tv/channels/681110afc188aa63faa147e0/colorLogoPNG_1749226372857.png" group-title="SÉRIES",MasterChef Brasil Profissionais
-https://jmp2.uk/plu-681110afc188aa63faa147e0.m3u8
-#EXTINF:-1 tvg-id="5f6108d8cc331900075e98e4" tvg-name="MTV Are You the One?" tvg-logo="https://images.pluto.tv/channels/5f6108d8cc331900075e98e4/colorLogoPNG.png" group-title="SÉRIES",MTV Are You the One?
-https://jmp2.uk/plu-5f6108d8cc331900075e98e4.m3u8
-#EXTINF:-1 tvg-id="626c2a3502d84a0007cec817" tvg-name="MTV Catfish" tvg-logo="https://images.pluto.tv/channels/626c2a3502d84a0007cec817/colorLogoPNG.png" group-title="SÉRIES",MTV Catfish
-https://jmp2.uk/plu-626c2a3502d84a0007cec817.m3u8
-#EXTINF:-1 tvg-id="61a528267e1b8b0007357920" tvg-name="MTV com o Ex" tvg-logo="https://images.pluto.tv/channels/61a528267e1b8b0007357920/colorLogoPNG.png" group-title="SÉRIES",MTV com o Ex
-https://jmp2.uk/plu-61a528267e1b8b0007357920.m3u8
-#EXTINF:-1 tvg-id="6851bb3426beced4f2f67ee6" tvg-name="MTV Dating" tvg-logo="https://images.pluto.tv/channels/6851bb3426beced4f2f67ee6/colorLogoPNG_1783961564202.png" group-title="SÉRIES",MTV Dating
-https://jmp2.uk/plu-6851bb3426beced4f2f67ee6.m3u8
-#EXTINF:-1 tvg-id="620fdc7d8a36fc000710e3ba" tvg-name="MTV Jovens e Mães" tvg-logo="https://images.pluto.tv/channels/620fdc7d8a36fc000710e3ba/colorLogoPNG.png" group-title="SÉRIES",MTV Jovens e Mães
-https://jmp2.uk/plu-620fdc7d8a36fc000710e3ba.m3u8
-#EXTINF:-1 tvg-id="6851bdfc9ac48fde5e07f5ae" tvg-name="MTV Reality" tvg-logo="https://images.pluto.tv/channels/6851bdfc9ac48fde5e07f5ae/colorLogoPNG_1783347653051.png" group-title="SÉRIES",MTV Reality
-https://jmp2.uk/plu-6851bdfc9ac48fde5e07f5ae.m3u8
-#EXTINF:-1 tvg-id="645111f1d8436e00081bb2bd" tvg-name="MTV RuPaul's Drag Race" tvg-logo="https://images.pluto.tv/channels/645111f1d8436e00081bb2bd/colorLogoPNG.png" group-title="SÉRIES",MTV RuPaul's Drag Race
-https://jmp2.uk/plu-645111f1d8436e00081bb2bd.m3u8
-#EXTINF:-1 tvg-id="625463563b8ddc0007134aeb" tvg-name="MTV Shore" tvg-logo="https://images.pluto.tv/channels/625463563b8ddc0007134aeb/colorLogoPNG.png" group-title="SÉRIES",MTV Shore
-https://jmp2.uk/plu-625463563b8ddc0007134aeb.m3u8
 #EXTINF:-1 tvg-id="63eb9fdda995710008991c54" tvg-name="NCIS" tvg-logo="https://images.pluto.tv/channels/63eb9fdda995710008991c54/colorLogoPNG.png" group-title="SÉRIES",NCIS
 https://jmp2.uk/plu-63eb9fdda995710008991c54.m3u8
 #EXTINF:-1 tvg-id="620ff46e0a576e0007dc2f89" tvg-name="Nickelodeon iCarly" tvg-logo="https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png" group-title="SÉRIES",Nickelodeon iCarly
@@ -2457,10 +2405,6 @@ https://jmp2.uk/plu-620ff46e0a576e0007dc2f89.m3u8
 https://jmp2.uk/plu-67f960c5441853fe50e7afc1.m3u8
 #EXTINF:-1 tvg-id="62052d3b4eeb740007fbe125" tvg-name="O Homem que Veio do Céu" tvg-logo="https://images.pluto.tv/channels/62052d3b4eeb740007fbe125/colorLogoPNG_1732044609381.png" group-title="SÉRIES",O Homem que Veio do Céu
 https://jmp2.uk/plu-62052d3b4eeb740007fbe125.m3u8
-#EXTINF:-1 tvg-id="64ad7394798def00087b2bfe" tvg-name="Negócio Fechado" tvg-logo="https://images.pluto.tv/channels/64ad7394798def00087b2bfe/colorLogoPNG.png" group-title="SÉRIES",Negócio Fechado
-https://jmp2.uk/plu-64ad7394798def00087b2bfe.m3u8
-#EXTINF:-1 tvg-id="5f512365abe1f50007d3ff56" tvg-name="Novelas" tvg-logo="https://images.pluto.tv/channels/5f512365abe1f50007d3ff56/colorLogoPNG_1785430486083.png" group-title="SÉRIES",Novelas
-https://jmp2.uk/plu-5f512365abe1f50007d3ff56.m3u8
 #EXTINF:-1 tvg-id="678fdf9e3de7c8cf948e8824" tvg-name="Policial" tvg-logo="https://images.pluto.tv/channels/678fdf9e3de7c8cf948e8824/colorLogoPNG.png" group-title="SÉRIES",Policial
 https://jmp2.uk/plu-678fdf9e3de7c8cf948e8824.m3u8
 #EXTINF:-1 tvg-id="5f1212ad1728050007a523b8" tvg-name="Retrô" tvg-logo="https://images.pluto.tv/channels/5f1212ad1728050007a523b8/colorLogoPNG.png" group-title="SÉRIES",Retrô
@@ -2473,20 +2417,14 @@ https://jmp2.uk/plu-655e5bc94261ca000810cb17.m3u8
 https://jmp2.uk/plu-6474ab5cdc7a760008745008.m3u8
 #EXTINF:-1 tvg-id="65f060d84e01740008d7421f" tvg-name="Séries Drama" tvg-logo="https://images.pluto.tv/channels/65f060d84e01740008d7421f/colorLogoPNG.png" group-title="SÉRIES",Séries Drama
 https://jmp2.uk/plu-65f060d84e01740008d7421f.m3u8
-#EXTINF:-1 tvg-id="691627e4a29a6123e400b3e0" tvg-name="Séries Novelescas" tvg-logo="https://images.pluto.tv/channels/691627e4a29a6123e400b3e0/colorLogoPNG_1764878235665.png" group-title="SÉRIES",Séries Novelescas
-https://jmp2.uk/plu-691627e4a29a6123e400b3e0.m3u8
 #EXTINF:-1 tvg-id="63d2ba2f60bc8f0008981a0e" tvg-name="Séries Sci-Fi" tvg-logo="https://images.pluto.tv/channels/63d2ba2f60bc8f0008981a0e/colorLogoPNG.png" group-title="SÉRIES",Séries Sci-Fi
 https://jmp2.uk/plu-63d2ba2f60bc8f0008981a0e.m3u8
 #EXTINF:-1 tvg-id="5f99ac4fded33000078f29ab" tvg-name="Star Trek" tvg-logo="https://images.pluto.tv/channels/5f99ac4fded33000078f29ab/colorLogoPNG_1753988616763.png" group-title="SÉRIES",Star Trek
 https://jmp2.uk/plu-5f99ac4fded33000078f29ab.m3u8
-#EXTINF:-1 tvg-id="5f32d4d9ec194100070c7449" tvg-name="Vida Real" tvg-logo="https://images.pluto.tv/channels/5f32d4d9ec194100070c7449/colorLogoPNG_1732044921019.png" group-title="SÉRIES",Vida Real
-https://jmp2.uk/plu-5f32d4d9ec194100070c7449.m3u8
 #EXTINF:-1 tvg-id="69440d0611f6c6384ab78306" tvg-name="PortaTV" tvg-logo="https://images.pluto.tv/channels/69440d0611f6c6384ab78306/colorLogoPNG_1769608175167.png" group-title="SÉRIES",PortaTV
 https://jmp2.uk/plu-69440d0611f6c6384ab78306.m3u8
 #EXTINF:-1 tvg-id="64ff2d8c6625510008c5a512" tvg-name="Rookie Blue" tvg-logo="https://images.pluto.tv/channels/64ff2d8c6625510008c5a512/colorLogoPNG.png" group-title="SÉRIES",Rookie Blue
 https://jmp2.uk/plu-64ff2d8c6625510008c5a512.m3u8
-#EXTINF:-1 tvg-id="6647c0b91050b60008390de4" tvg-name="Sony One Shark Tank Brasil" tvg-logo="https://images.pluto.tv/channels/6647c0b91050b60008390de4/colorLogoPNG_1772461335237.png" group-title="SÉRIES",Sony One Shark Tank Brasil
-https://jmp2.uk/plu-6647c0b91050b60008390de4.m3u8
 #EXTINF:-1 tvg-id="678aa104680721c77c506746" tvg-name="The Walking Dead By AMC" tvg-logo="https://images.pluto.tv/channels/678aa104680721c77c506746/colorLogoPNG.png" group-title="SÉRIES",The Walking Dead By AMC
 https://jmp2.uk/plu-678aa104680721c77c506746.m3u8
 #EXTINF:-1 tvg-id="66b3af48d2d50d00083d6936" tvg-name="Z Nation" tvg-logo="https://images.pluto.tv/channels/66b3af48d2d50d00083d6936/colorLogoPNG_1785430432127.png" group-title="SÉRIES",Z Nation
@@ -2501,40 +2439,16 @@ https://jmp2.uk/plu-6a5520691a435d3dfcda8340.m3u8
 https://jmp2.uk/plu-69c71615a8ef5d7f33e7322e.m3u8
 #EXTINF:-1 tvg-id="6aa9606aaf45eb18db1928c4" tvg-name="The Nanny" tvg-logo="https://images.pluto.tv/channels/6aa9606aaf45eb18db1928c4/colorLogoPNG_1790087675320.png" group-title="SÉRIES",The Nanny
 https://jmp2.uk/plu-6aa9606aaf45eb18db1928c4.m3u8
-#EXTINF:-1 tvg-id="6a281d2bd1e6d3ba6b553c7c" tvg-name="Novelíssima" tvg-logo="https://images.pluto.tv/channels/6a281d2bd1e6d3ba6b553c7c/colorLogoPNG_1782245265151.png" group-title="SÉRIES",Novelíssima
-https://jmp2.uk/plu-6a281d2bd1e6d3ba6b553c7c.m3u8
-#EXTINF:-1 tvg-id="6a565d9022790c74de2e98f6" tvg-name="Amor de Aluguel" tvg-logo="https://images.pluto.tv/channels/6a565d9022790c74de2e98f6/colorLogoPNG_1784045368402.png" group-title="SÉRIES",Amor de Aluguel
-https://jmp2.uk/plu-6a565d9022790c74de2e98f6.m3u8
-#EXTINF:-1 tvg-id="69c716efeac9a2720ebcaaff" tvg-name="Grachi" tvg-logo="https://images.pluto.tv/channels/69c716efeac9a2720ebcaaff/colorLogoPNG_1781797595430.png" group-title="SÉRIES",Grachi
-https://jmp2.uk/plu-69c716efeac9a2720ebcaaff.m3u8
-#EXTINF:-1 tvg-id="69fca82395df3283d2b60ef9" tvg-name="Topa ou Não Topa EUA" tvg-logo="https://images.pluto.tv/channels/69fca82395df3283d2b60ef9/colorLogoPNG_1785430626504.png" group-title="SÉRIES",Topa ou Não Topa EUA
-https://jmp2.uk/plu-69fca82395df3283d2b60ef9.m3u8
 #EXTINF:-1 tvg-id="69fca7dd2387729708faa32c" tvg-name="Mr. Bean 2" tvg-logo="https://images.pluto.tv/channels/69fca7dd2387729708faa32c/colorLogoPNG_1778514873328.png" group-title="SÉRIES",Mr. Bean 2
 https://jmp2.uk/plu-69fca7dd2387729708faa32c.m3u8
-#EXTINF:-1 tvg-id="h-malhacao-fast" tvg-logo="https://i.ibb.co/6JbJJr29/malhacao-fast-logo-broadcast.png" group-title="SÉRIES",Malhação Fast
-https://amg00716-globo-amg00716c4-lg-br-9615.playouts.now.amagi.tv/playlist/amg00716-globo-malhacao-lgbr/playlist.m3u8
-#EXTINF:-1 tvg-id="h-reis" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-reis.png" group-title="SÉRIES",Reis
-https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Samsung/Os_Dez_Mandamentos_BR/Os_Dez_Mandamentos.m3u8
 #EXTINF:-1 tvg-id="h-the-chosen" tvg-logo="https://db6iftd8li11q.cloudfront.net/Chosen_Logo_400x200.png" group-title="SÉRIES",The Chosen
 https://amg00353-amg00353c88-lg-br-11648.playouts.now.amagi.tv/ts-us-e2-n1/playlist/amg00353-lionsgatetvfast-thechosenportuguesecc-lgbr/playlist.m3u8
 #EXTINF:-1 tvg-id="h-sony-one-emocoes" tvg-logo="http://img.platform.wurl.dev/channel/1422/lg/01620a/LG-Logo-PNG-100x100_v2.png" group-title="SÉRIES",Sony One Emoções
 https://a100d86d23bf4aab8a2f5d0a97acc2c0.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-br_SonyOneEmocoes/playlist.m3u8
 #EXTINF:-1 tvg-id="h-heartland" tvg-logo="https://d2mxb63djushzm.cloudfront.net/images/Heartland_LGChannel_Logo_400x200.png" group-title="SÉRIES",Heartland
 https://amg00353-amg00353c45-amgplt0026.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00353-amg00353c45-amgplt0026/playlist.m3u8
-#EXTINF:-1 tvg-id="h-pequenas-grandes-mulheres-la" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-pequenas-grandes-mulheres-la.png" group-title="SÉRIES",Pequenas Grandes Mulheres: LA
-https://pb-ht1r2nvqla54n.akamaized.net/LittleWomenLA.m3u8
 #EXTINF:-1 tvg-id="h-wedo-tv-pele-selvagem" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-wedo-tv-pele-selvagem.png" group-title="SÉRIES",Wedo TV Pele Selvagem
 https://amg00735-amg00735c49-lg-latam-10821.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamorpielsalvajepor-lglatam/playlist.m3u8
-#EXTINF:-1 tvg-id="h-herdeiros" tvg-logo="http://accio.its-newid.net/channel/newid_207/lg_channels/img/channel_logo/default/channel_logo.png" group-title="SÉRIES",Herdeiros
-https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=theheirs_sbs&channel_id=newid_207&mpf=535f3c0b-39af1962-ed9bf042&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=801199a9-440bd73f-a663d95d-337b4d93
-#EXTINF:-1 tvg-id="h-minha-venus" tvg-logo="http://accio.its-newid.net/channel/newid_205/lg_channels/img/channel_logo/default/channel_logo.png" group-title="SÉRIES",Minha Vênus
-https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=minhav%C3%AAnus_kbs&channel_id=newid_205&mpf=bd515d27-39af1962-25ecafd7&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=0e36745f-c1f3f5f0-78582ae7-b6836f5c
-#EXTINF:-1 tvg-id="h-misty" tvg-logo="http://accio.its-newid.net/channel/newid_233/lg_channels/img/channel_logo/default/channel_logo.png" group-title="SÉRIES",Misty
-https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=misty_sll&channel_id=newid_233&mpf=7f1fabd1-39af1962-fc89d057&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=39570ca2-77c32342-1202ea99-00b3b9ee
-#EXTINF:-1 tvg-id="h-where-stars-land" tvg-logo="http://accio.its-newid.net/channel/newid_206/lg_channels/img/channel_logo/default/channel_logo.png" group-title="SÉRIES",Where Stars Land
-https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=wherestarsland_rakutenviki&channel_id=newid_206&mpf=24580c9d-39af1962-42aa1f2a&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=c7026f52-eb4f4578-c97e2080-9c3fdfd4
-#EXTINF:-1 tvg-id="h-romcom-k-drama" tvg-logo="http://accio.its-newid.net/channel/newid_232/lg_channels/img/channel_logo/default/channel_logo.png" group-title="SÉRIES",Romcom K-Drama
-https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=romcomk-drama&channel_id=newid_232&mpf=08189b47-39af1962-fa97da43&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=7e44fa59-d887b105-7d1f1344-aff72ba9
 #EXTINF:-1 tvg-id="h-filmrise-series-gratuitas" tvg-logo="https://image.xumo.com/v1/channels/channel/99992531/400x200.png?type=white_cropped" group-title="SÉRIES",FilmRise Séries Gratuitas
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99992531
 #EXTINF:-1 tvg-id="h-amc-eua" tvg-logo="https://i.imgur.com/L1h6W5Q.png" group-title="SÉRIES",AMC - EUA
@@ -4283,6 +4197,92 @@ https://vglivessai.akamaized.net/ptnr-lg/title-Pitaara_Comedy_LG/sg/v1/master/61
 https://amg02481-amg02481c10-amgplt0173.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg02481-amg02481c10-amgplt0173/playlist.m3u8?coppa=0
 #EXTINF:-1 tvg-id="h-tarang-tv-india" tvg-logo="https://d2aqhkzukipl76.cloudfront.net/tarang-tv/logo/TarangTv_logo-400x200.png" group-title="SÉRIES",Tarang TV - Índia
 https://ottlive-lg.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ffca131c-30f8-40d7-b606-d14177772be1/index.m3u8
+#EXTINF:-1 tvg-id="GLOBOPLAYNOVELAS" tvg-name="Globoplay Novelas" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/05e7013f5c55.png" group-title="NOVELAS E DORAMAS",Globoplay Novelas
+-
+#EXTINF:-1 tvg-id="TNTNOVELAS" tvg-name="TNT Novelas" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/4752e383fac6.png" group-title="NOVELAS E DORAMAS",TNT Novelas
+-
+#EXTINF:-1 tvg-id="5f512365abe1f50007d3ff56" tvg-name="Novelas" tvg-logo="https://images.pluto.tv/channels/5f512365abe1f50007d3ff56/colorLogoPNG_1785430486083.png" group-title="NOVELAS E DORAMAS",Novelas
+https://jmp2.uk/plu-5f512365abe1f50007d3ff56.m3u8
+#EXTINF:-1 tvg-id="691627e4a29a6123e400b3e0" tvg-name="Séries Novelescas" tvg-logo="https://images.pluto.tv/channels/691627e4a29a6123e400b3e0/colorLogoPNG_1764878235665.png" group-title="NOVELAS E DORAMAS",Séries Novelescas
+https://jmp2.uk/plu-691627e4a29a6123e400b3e0.m3u8
+#EXTINF:-1 tvg-id="6a281d2bd1e6d3ba6b553c7c" tvg-name="Novelíssima" tvg-logo="https://images.pluto.tv/channels/6a281d2bd1e6d3ba6b553c7c/colorLogoPNG_1782245265151.png" group-title="NOVELAS E DORAMAS",Novelíssima
+https://jmp2.uk/plu-6a281d2bd1e6d3ba6b553c7c.m3u8
+#EXTINF:-1 tvg-id="6a565d9022790c74de2e98f6" tvg-name="Amor de Aluguel" tvg-logo="https://images.pluto.tv/channels/6a565d9022790c74de2e98f6/colorLogoPNG_1784045368402.png" group-title="NOVELAS E DORAMAS",Amor de Aluguel
+https://jmp2.uk/plu-6a565d9022790c74de2e98f6.m3u8
+#EXTINF:-1 tvg-id="69c716efeac9a2720ebcaaff" tvg-name="Grachi" tvg-logo="https://images.pluto.tv/channels/69c716efeac9a2720ebcaaff/colorLogoPNG_1781797595430.png" group-title="NOVELAS E DORAMAS",Grachi
+https://jmp2.uk/plu-69c716efeac9a2720ebcaaff.m3u8
+#EXTINF:-1 tvg-id="h-malhacao-fast" tvg-logo="https://i.ibb.co/6JbJJr29/malhacao-fast-logo-broadcast.png" group-title="NOVELAS E DORAMAS",Malhação Fast
+https://amg00716-globo-amg00716c4-lg-br-9615.playouts.now.amagi.tv/playlist/amg00716-globo-malhacao-lgbr/playlist.m3u8
+#EXTINF:-1 tvg-id="h-reis" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-reis.png" group-title="NOVELAS E DORAMAS",Reis
+https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Samsung/Os_Dez_Mandamentos_BR/Os_Dez_Mandamentos.m3u8
+#EXTINF:-1 tvg-id="h-herdeiros" tvg-logo="http://accio.its-newid.net/channel/newid_207/lg_channels/img/channel_logo/default/channel_logo.png" group-title="NOVELAS E DORAMAS",Herdeiros
+https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=theheirs_sbs&channel_id=newid_207&mpf=535f3c0b-39af1962-ed9bf042&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=801199a9-440bd73f-a663d95d-337b4d93
+#EXTINF:-1 tvg-id="h-minha-venus" tvg-logo="http://accio.its-newid.net/channel/newid_205/lg_channels/img/channel_logo/default/channel_logo.png" group-title="NOVELAS E DORAMAS",Minha Vênus
+https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=minhav%C3%AAnus_kbs&channel_id=newid_205&mpf=bd515d27-39af1962-25ecafd7&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=0e36745f-c1f3f5f0-78582ae7-b6836f5c
+#EXTINF:-1 tvg-id="h-misty" tvg-logo="http://accio.its-newid.net/channel/newid_233/lg_channels/img/channel_logo/default/channel_logo.png" group-title="NOVELAS E DORAMAS",Misty
+https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=misty_sll&channel_id=newid_233&mpf=7f1fabd1-39af1962-fc89d057&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=39570ca2-77c32342-1202ea99-00b3b9ee
+#EXTINF:-1 tvg-id="h-where-stars-land" tvg-logo="http://accio.its-newid.net/channel/newid_206/lg_channels/img/channel_logo/default/channel_logo.png" group-title="NOVELAS E DORAMAS",Where Stars Land
+https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=wherestarsland_rakutenviki&channel_id=newid_206&mpf=24580c9d-39af1962-42aa1f2a&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=c7026f52-eb4f4578-c97e2080-9c3fdfd4
+#EXTINF:-1 tvg-id="h-romcom-k-drama" tvg-logo="http://accio.its-newid.net/channel/newid_232/lg_channels/img/channel_logo/default/channel_logo.png" group-title="NOVELAS E DORAMAS",Romcom K-Drama
+https://ads.its-newid.net/api/manifest.m3u8?tp=lg_channels&channel_name=romcomk-drama&channel_id=newid_232&mpf=08189b47-39af1962-fa97da43&apikey=48230e6b-1cea0097-15975f93-39af1962&auth=7e44fa59-d887b105-7d1f1344-aff72ba9
+#EXTINF:-1 tvg-id="h-chefs-de-alto-nivel-com-gordon-ramsay" tvg-name="Chefs de Alto Nível com Gordon Ramsay" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-chefs-de-alto-nivel-com-gordon-ramsay.png" group-title="REALITY SHOWS",Chefs de Alto Nível com Gordon Ramsay
+-
+#EXTINF:-1 tvg-id="h-de-ferias-com-o-ex-brasil" tvg-name="De Férias com o Ex Brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-de-ferias-com-o-ex-brasil.png" group-title="REALITY SHOWS",De Férias com o Ex Brasil
+-
+#EXTINF:-1 tvg-id="h-largados-e-pelados" tvg-name="Largados e Pelados" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-largados-e-pelados.png" group-title="REALITY SHOWS",Largados e Pelados
+-
+#EXTINF:-1 tvg-id="h-largados-e-pelados-a-tribo" tvg-name="Largados e Pelados: A Tribo" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-largados-e-pelados-a-tribo.png" group-title="REALITY SHOWS",Largados e Pelados: A Tribo
+-
+#EXTINF:-1 tvg-id="h-largados-e-pelados-latinos" tvg-name="Largados e Pelados: Latinos" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-largados-e-pelados-latinos.png" group-title="REALITY SHOWS",Largados e Pelados: Latinos
+-
+#EXTINF:-1 tvg-id="h-masterchef" tvg-name="MasterChef" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-masterchef.png" group-title="REALITY SHOWS",MasterChef
+-
+#EXTINF:-1 tvg-id="h-masterchef-confeitaria" tvg-name="MasterChef Confeitaria" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-masterchef-confeitaria.png" group-title="REALITY SHOWS",MasterChef Confeitaria
+-
+#EXTINF:-1 tvg-id="h-masterchef-junior" tvg-name="MasterChef Júnior" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-masterchef-junior.png" group-title="REALITY SHOWS",MasterChef Júnior
+-
+#EXTINF:-1 tvg-id="h-pesadelo-na-cozinha" tvg-name="Pesadelo na Cozinha" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-pesadelo-na-cozinha.png" group-title="REALITY SHOWS",Pesadelo na Cozinha
+-
+#EXTINF:-1 tvg-id="h-rio-shore" tvg-name="Rio Shore" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-rio-shore.png" group-title="REALITY SHOWS",Rio Shore
+-
+#EXTINF:-1 tvg-id="h-round-6-o-desafio" tvg-name="Round 6: O Desafio" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-round-6-o-desafio.png" group-title="REALITY SHOWS",Round 6: O Desafio
+-
+#EXTINF:-1 tvg-id="h-shark-tank-brasil-negociando-com-tubaroes" tvg-name="Shark Tank Brasil: Negociando com Tubarões" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-shark-tank-brasil-negociando-com-tubaroes.png" group-title="REALITY SHOWS",Shark Tank Brasil: Negociando com Tubarões
+-
+#EXTINF:-1 tvg-id="h-soltos" tvg-name="Soltos" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-soltos.png" group-title="REALITY SHOWS",Soltos
+-
+#EXTINF:-1 tvg-id="681111be5e0764e297fb200e" tvg-name="Mais MasterChef Brasil" tvg-logo="https://images.pluto.tv/channels/681111be5e0764e297fb200e/colorLogoPNG_1749582970597.png" group-title="REALITY SHOWS",Mais MasterChef Brasil
+https://jmp2.uk/plu-681111be5e0764e297fb200e.m3u8
+#EXTINF:-1 tvg-id="6077045b6031bd00078de127" tvg-name="MasterChef 2" tvg-logo="https://images.pluto.tv/channels/6077045b6031bd00078de127/colorLogoPNG_1785430539950.png" group-title="REALITY SHOWS",MasterChef 2
+https://jmp2.uk/plu-6077045b6031bd00078de127.m3u8
+#EXTINF:-1 tvg-id="681110afc188aa63faa147e0" tvg-name="MasterChef Brasil Profissionais" tvg-logo="https://images.pluto.tv/channels/681110afc188aa63faa147e0/colorLogoPNG_1749226372857.png" group-title="REALITY SHOWS",MasterChef Brasil Profissionais
+https://jmp2.uk/plu-681110afc188aa63faa147e0.m3u8
+#EXTINF:-1 tvg-id="5f6108d8cc331900075e98e4" tvg-name="MTV Are You the One?" tvg-logo="https://images.pluto.tv/channels/5f6108d8cc331900075e98e4/colorLogoPNG.png" group-title="REALITY SHOWS",MTV Are You the One?
+https://jmp2.uk/plu-5f6108d8cc331900075e98e4.m3u8
+#EXTINF:-1 tvg-id="626c2a3502d84a0007cec817" tvg-name="MTV Catfish" tvg-logo="https://images.pluto.tv/channels/626c2a3502d84a0007cec817/colorLogoPNG.png" group-title="REALITY SHOWS",MTV Catfish
+https://jmp2.uk/plu-626c2a3502d84a0007cec817.m3u8
+#EXTINF:-1 tvg-id="61a528267e1b8b0007357920" tvg-name="MTV com o Ex" tvg-logo="https://images.pluto.tv/channels/61a528267e1b8b0007357920/colorLogoPNG.png" group-title="REALITY SHOWS",MTV com o Ex
+https://jmp2.uk/plu-61a528267e1b8b0007357920.m3u8
+#EXTINF:-1 tvg-id="6851bb3426beced4f2f67ee6" tvg-name="MTV Dating" tvg-logo="https://images.pluto.tv/channels/6851bb3426beced4f2f67ee6/colorLogoPNG_1783961564202.png" group-title="REALITY SHOWS",MTV Dating
+https://jmp2.uk/plu-6851bb3426beced4f2f67ee6.m3u8
+#EXTINF:-1 tvg-id="620fdc7d8a36fc000710e3ba" tvg-name="MTV Jovens e Mães" tvg-logo="https://images.pluto.tv/channels/620fdc7d8a36fc000710e3ba/colorLogoPNG.png" group-title="REALITY SHOWS",MTV Jovens e Mães
+https://jmp2.uk/plu-620fdc7d8a36fc000710e3ba.m3u8
+#EXTINF:-1 tvg-id="6851bdfc9ac48fde5e07f5ae" tvg-name="MTV Reality" tvg-logo="https://images.pluto.tv/channels/6851bdfc9ac48fde5e07f5ae/colorLogoPNG_1783347653051.png" group-title="REALITY SHOWS",MTV Reality
+https://jmp2.uk/plu-6851bdfc9ac48fde5e07f5ae.m3u8
+#EXTINF:-1 tvg-id="645111f1d8436e00081bb2bd" tvg-name="MTV RuPaul's Drag Race" tvg-logo="https://images.pluto.tv/channels/645111f1d8436e00081bb2bd/colorLogoPNG.png" group-title="REALITY SHOWS",MTV RuPaul's Drag Race
+https://jmp2.uk/plu-645111f1d8436e00081bb2bd.m3u8
+#EXTINF:-1 tvg-id="625463563b8ddc0007134aeb" tvg-name="MTV Shore" tvg-logo="https://images.pluto.tv/channels/625463563b8ddc0007134aeb/colorLogoPNG.png" group-title="REALITY SHOWS",MTV Shore
+https://jmp2.uk/plu-625463563b8ddc0007134aeb.m3u8
+#EXTINF:-1 tvg-id="64ad7394798def00087b2bfe" tvg-name="Negócio Fechado" tvg-logo="https://images.pluto.tv/channels/64ad7394798def00087b2bfe/colorLogoPNG.png" group-title="REALITY SHOWS",Negócio Fechado
+https://jmp2.uk/plu-64ad7394798def00087b2bfe.m3u8
+#EXTINF:-1 tvg-id="5f32d4d9ec194100070c7449" tvg-name="Vida Real" tvg-logo="https://images.pluto.tv/channels/5f32d4d9ec194100070c7449/colorLogoPNG_1732044921019.png" group-title="REALITY SHOWS",Vida Real
+https://jmp2.uk/plu-5f32d4d9ec194100070c7449.m3u8
+#EXTINF:-1 tvg-id="6647c0b91050b60008390de4" tvg-name="Sony One Shark Tank Brasil" tvg-logo="https://images.pluto.tv/channels/6647c0b91050b60008390de4/colorLogoPNG_1772461335237.png" group-title="REALITY SHOWS",Sony One Shark Tank Brasil
+https://jmp2.uk/plu-6647c0b91050b60008390de4.m3u8
+#EXTINF:-1 tvg-id="69fca82395df3283d2b60ef9" tvg-name="Topa ou Não Topa EUA" tvg-logo="https://images.pluto.tv/channels/69fca82395df3283d2b60ef9/colorLogoPNG_1785430626504.png" group-title="REALITY SHOWS",Topa ou Não Topa EUA
+https://jmp2.uk/plu-69fca82395df3283d2b60ef9.m3u8
+#EXTINF:-1 tvg-id="h-pequenas-grandes-mulheres-la" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-pequenas-grandes-mulheres-la.png" group-title="REALITY SHOWS",Pequenas Grandes Mulheres: LA
+https://pb-ht1r2nvqla54n.akamaized.net/LittleWomenLA.m3u8
 #EXTINF:-1 tvg-id="DISCOVERYCHANNEL" tvg-name="Discovery Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/discovery-channel-de.png" group-title="DOCUMENTÁRIOS",Discovery Channel
 -
 #EXTINF:-1 tvg-id="DISCHOMEHEALTH" tvg-name="Discovery H&H" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/c51e8ad9500f.png" group-title="DOCUMENTÁRIOS",Discovery H&H
@@ -5597,8 +5597,6 @@ https://jmp2.uk/plu-642d4493aa2d690008f0a03f.m3u8
 -
 #EXTINF:-1 tvg-id="h-corrida-maluca" tvg-name="Corrida Maluca" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-corrida-maluca.png" group-title="DESENHOS 24H",Corrida Maluca
 -
-#EXTINF:-1 tvg-id="h-d-p-a-detetives-do-predio-azul" tvg-name="D.P.A. - Detetives do Prédio Azul" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-d-p-a-detetives-do-predio-azul.png" group-title="DESENHOS 24H",D.P.A. - Detetives do Prédio Azul
--
 #EXTINF:-1 tvg-id="h-daniel-tigre" tvg-name="Daniel Tigre" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-daniel-tigre.png" group-title="DESENHOS 24H",Daniel Tigre
 -
 #EXTINF:-1 tvg-id="h-danny-phantom" tvg-name="Danny Phantom" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-danny-phantom.png" group-title="DESENHOS 24H",Danny Phantom
@@ -5821,8 +5819,6 @@ https://jmp2.uk/plu-66b4e477d512590008ca6849.m3u8
 https://jmp2.uk/plu-6495c7ad115d060008bf6df0.m3u8
 #EXTINF:-1 tvg-id="656e28dd57fe4a0008819c3d" tvg-name="Dora, a Aventureira 2" tvg-logo="https://images.pluto.tv/channels/656e28dd57fe4a0008819c3d/colorLogoPNG.png" group-title="DESENHOS 24H",Dora, a Aventureira 2
 https://jmp2.uk/plu-656e28dd57fe4a0008819c3d.m3u8
-#EXTINF:-1 tvg-id="h-d-p-a-fast" tvg-logo="https://i.ibb.co/5h1L2v6C/2023-4047-dpa-fast-logo-canais.png" group-title="DESENHOS 24H",D.P.A. Fast
-https://amg00716-globo-amg00716c2-lg-br-9612.playouts.now.amagi.tv/playlist/amg00716-globo-dpa-lgbr/playlist.m3u8
 #EXTINF:-1 tvg-id="h-mr-bean-animado" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-mr-bean-animado.png" group-title="DESENHOS 24H",Mr. Bean Animado
 https://dfr80qz435crc.cloudfront.net/ABCD/Amagi/Banijay/Mr_Bean_BR/Mr_Bean.m3u8
 #EXTINF:-1 tvg-id="h-as-aventuras-de-sonic" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/2efe1a56e41e.png" group-title="DESENHOS 24H",As Aventuras de Sonic
@@ -6373,6 +6369,10 @@ https://vglivessai.akamaized.net/ptnr-lg/title-Kiddo_TV/sg/v1/master/611d79b11b7
 https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
 #EXTINF:-1 tvg-id="h-balapan-tv-cazaquistao" tvg-name="Balapan TV - Cazaquistão" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/balapan-tv-cazaquistao.png" group-title="INFANTIL",Balapan TV - Cazaquistão
 https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
+#EXTINF:-1 tvg-id="h-d-p-a-detetives-do-predio-azul" tvg-name="D.P.A. - Detetives do Prédio Azul" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-d-p-a-detetives-do-predio-azul.png" group-title="INFANTIL",D.P.A. - Detetives do Prédio Azul
+-
+#EXTINF:-1 tvg-id="h-d-p-a-fast" tvg-logo="https://i.ibb.co/5h1L2v6C/2023-4047-dpa-fast-logo-canais.png" group-title="INFANTIL",D.P.A. Fast
+https://amg00716-globo-amg00716c2-lg-br-9612.playouts.now.amagi.tv/playlist/amg00716-globo-dpa-lgbr/playlist.m3u8
 #EXTINF:-1 tvg-id="BIS" tvg-name="BIS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/brazil/bis-br.png" group-title="MÚSICA",BIS
 -
 #EXTINF:-1 tvg-id="h-blits-tv-sp" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-blits-tv-sp.png" group-title="MÚSICA",Blits TV - SP
@@ -10217,173 +10217,173 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/BLINK102FMAAC.
 https://stm1.srvif.com:7908/stream
 #EXTINF:-1 tvg-id="h-play-mix-fm-rio-branco-ac" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-play-mix-fm-rio-branco-ac.png" group-title="RÁDIO",Play Mix FM | Rio Branco - AC
 https://tgaurl.com.br/playmixfm
-#EXTINF:-1 tvg-id="h-hunter-fm-sertanejo" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-sertanejo.png" group-title="RÁDIO",Hunter.FM Sertanejo
+#EXTINF:-1 tvg-id="h-hunter-fm-sertanejo" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-sertanejo.png" group-title="MÚSICA 24 HORAS",Hunter.FM Sertanejo
 https://live.hunter.fm/sertanejo_high
-#EXTINF:-1 tvg-id="h-hunter-fm-pop" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-pop.png" group-title="RÁDIO",Hunter.FM Pop
+#EXTINF:-1 tvg-id="h-hunter-fm-pop" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-pop.png" group-title="MÚSICA 24 HORAS",Hunter.FM Pop
 https://live.hunter.fm/pop_high
-#EXTINF:-1 tvg-id="h-hunter-fm-pagode" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-pagode.png" group-title="RÁDIO",Hunter.FM Pagode
+#EXTINF:-1 tvg-id="h-hunter-fm-pagode" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-pagode.png" group-title="MÚSICA 24 HORAS",Hunter.FM Pagode
 https://live.hunter.fm/pagode_high
-#EXTINF:-1 tvg-id="h-hunter-fm-rock" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-rock.png" group-title="RÁDIO",Hunter.FM Rock
+#EXTINF:-1 tvg-id="h-hunter-fm-rock" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-rock.png" group-title="MÚSICA 24 HORAS",Hunter.FM Rock
 https://live.hunter.fm/rock_high
-#EXTINF:-1 tvg-id="h-hunter-fm-hits-brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-hits-brasil.png" group-title="RÁDIO",Hunter.FM Hits Brasil
+#EXTINF:-1 tvg-id="h-hunter-fm-hits-brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-hits-brasil.png" group-title="MÚSICA 24 HORAS",Hunter.FM Hits Brasil
 https://live.hunter.fm/hitsbrasil_high
-#EXTINF:-1 tvg-id="h-hunter-fm-moda-sertaneja" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-moda-sertaneja.png" group-title="RÁDIO",Hunter.FM Moda Sertaneja
+#EXTINF:-1 tvg-id="h-hunter-fm-moda-sertaneja" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-moda-sertaneja.png" group-title="MÚSICA 24 HORAS",Hunter.FM Moda Sertaneja
 https://live.hunter.fm/modasertaneja_high
-#EXTINF:-1 tvg-id="h-hunter-fm-mpb" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-mpb.png" group-title="RÁDIO",Hunter.FM MPB
+#EXTINF:-1 tvg-id="h-hunter-fm-mpb" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-mpb.png" group-title="MÚSICA 24 HORAS",Hunter.FM MPB
 https://live.hunter.fm/mpb_high
-#EXTINF:-1 tvg-id="h-hunter-fm-gospel" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-gospel.png" group-title="RÁDIO",Hunter.FM Gospel
+#EXTINF:-1 tvg-id="h-hunter-fm-gospel" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-gospel.png" group-title="MÚSICA 24 HORAS",Hunter.FM Gospel
 https://live.hunter.fm/gospel_high
-#EXTINF:-1 tvg-id="h-hunter-fm-pisadinha" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-pisadinha.png" group-title="RÁDIO",Hunter.FM Pisadinha
+#EXTINF:-1 tvg-id="h-hunter-fm-pisadinha" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-pisadinha.png" group-title="MÚSICA 24 HORAS",Hunter.FM Pisadinha
 https://live.hunter.fm/pisadinha_high
-#EXTINF:-1 tvg-id="h-hunter-fm-anos-80" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-anos-80.png" group-title="RÁDIO",Hunter.FM Anos 80
+#EXTINF:-1 tvg-id="h-hunter-fm-anos-80" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-anos-80.png" group-title="MÚSICA 24 HORAS",Hunter.FM Anos 80
 https://live.hunter.fm/80s_high
-#EXTINF:-1 tvg-id="h-hunter-fm-pop-2000" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-pop-2000.png" group-title="RÁDIO",Hunter.FM Pop 2000
+#EXTINF:-1 tvg-id="h-hunter-fm-pop-2000" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-pop-2000.png" group-title="MÚSICA 24 HORAS",Hunter.FM Pop 2000
 https://live.hunter.fm/pop2k_high
-#EXTINF:-1 tvg-id="h-hunter-fm-tropical" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-tropical.png" group-title="RÁDIO",Hunter.FM Tropical
+#EXTINF:-1 tvg-id="h-hunter-fm-tropical" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-tropical.png" group-title="MÚSICA 24 HORAS",Hunter.FM Tropical
 https://live.hunter.fm/tropical_high
-#EXTINF:-1 tvg-id="h-hunter-fm-lo-fi" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-lo-fi.png" group-title="RÁDIO",Hunter.FM Lo-Fi
+#EXTINF:-1 tvg-id="h-hunter-fm-lo-fi" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-lo-fi.png" group-title="MÚSICA 24 HORAS",Hunter.FM Lo-Fi
 https://live.hunter.fm/lofi_normal
-#EXTINF:-1 tvg-id="h-hunter-fm-k-pop" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-k-pop.png" group-title="RÁDIO",Hunter.FM K-Pop
+#EXTINF:-1 tvg-id="h-hunter-fm-k-pop" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-k-pop.png" group-title="MÚSICA 24 HORAS",Hunter.FM K-Pop
 https://live.hunter.fm/kpop_high
-#EXTINF:-1 tvg-id="h-hunter-fm-master" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-master.png" group-title="RÁDIO",Hunter.FM Master
+#EXTINF:-1 tvg-id="h-hunter-fm-master" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-hunter-fm-master.png" group-title="MÚSICA 24 HORAS",Hunter.FM Master
 https://live.hunter.fm/master_high
-#EXTINF:-1 tvg-id="h-beats-fm-sertanejo" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-sertanejo.png" group-title="RÁDIO",Beats FM Sertanejo
+#EXTINF:-1 tvg-id="h-beats-fm-sertanejo" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-sertanejo.png" group-title="MÚSICA 24 HORAS",Beats FM Sertanejo
 https://stm3.xcast.com.br:8178/stream
-#EXTINF:-1 tvg-id="h-beats-fm-pagode-e-samba" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-pagode-e-samba.png" group-title="RÁDIO",Beats FM Pagode e Samba
+#EXTINF:-1 tvg-id="h-beats-fm-pagode-e-samba" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-pagode-e-samba.png" group-title="MÚSICA 24 HORAS",Beats FM Pagode e Samba
 https://stm20.xcast.com.br:7102/stream
-#EXTINF:-1 tvg-id="h-beats-fm-forro-e-piseiro" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-forro-e-piseiro.png" group-title="RÁDIO",Beats FM Forró e Piseiro
+#EXTINF:-1 tvg-id="h-beats-fm-forro-e-piseiro" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-forro-e-piseiro.png" group-title="MÚSICA 24 HORAS",Beats FM Forró e Piseiro
 https://stm30.xcast.com.br:10668/stream
-#EXTINF:-1 tvg-id="h-beats-fm-modao-e-viola" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-modao-e-viola.png" group-title="RÁDIO",Beats FM Modão e Viola
+#EXTINF:-1 tvg-id="h-beats-fm-modao-e-viola" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-modao-e-viola.png" group-title="MÚSICA 24 HORAS",Beats FM Modão e Viola
 https://stm30.xcast.com.br:11906/stream
-#EXTINF:-1 tvg-id="h-beats-fm-pop-brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-pop-brasil.png" group-title="RÁDIO",Beats FM Pop Brasil
+#EXTINF:-1 tvg-id="h-beats-fm-pop-brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-pop-brasil.png" group-title="MÚSICA 24 HORAS",Beats FM Pop Brasil
 https://stm30.xcast.com.br:11908/stream
-#EXTINF:-1 tvg-id="h-beats-fm-funk-brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-funk-brasil.png" group-title="RÁDIO",Beats FM Funk Brasil
+#EXTINF:-1 tvg-id="h-beats-fm-funk-brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-funk-brasil.png" group-title="MÚSICA 24 HORAS",Beats FM Funk Brasil
 https://stm30.xcast.com.br:7606/stream
-#EXTINF:-1 tvg-id="h-beats-fm-axe-e-carnaval" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-axe-e-carnaval.png" group-title="RÁDIO",Beats FM Axé e Carnaval
+#EXTINF:-1 tvg-id="h-beats-fm-axe-e-carnaval" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-axe-e-carnaval.png" group-title="MÚSICA 24 HORAS",Beats FM Axé e Carnaval
 https://stm30.xcast.com.br:12744/stream
-#EXTINF:-1 tvg-id="h-beats-fm-romanticas" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-romanticas.png" group-title="RÁDIO",Beats FM Românticas
+#EXTINF:-1 tvg-id="h-beats-fm-romanticas" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-romanticas.png" group-title="MÚSICA 24 HORAS",Beats FM Românticas
 https://stm30.xcast.com.br:11934/stream
-#EXTINF:-1 tvg-id="h-beats-fm-rock" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-rock.png" group-title="RÁDIO",Beats FM Rock
+#EXTINF:-1 tvg-id="h-beats-fm-rock" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-rock.png" group-title="MÚSICA 24 HORAS",Beats FM Rock
 https://stm30.xcast.com.br:11962/stream
-#EXTINF:-1 tvg-id="h-beats-fm-anos-60" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-anos-60.png" group-title="RÁDIO",Beats FM Anos 60
+#EXTINF:-1 tvg-id="h-beats-fm-anos-60" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-anos-60.png" group-title="MÚSICA 24 HORAS",Beats FM Anos 60
 https://stm30.xcast.com.br:12760/stream
-#EXTINF:-1 tvg-id="h-beats-fm-anos-70" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-anos-70.png" group-title="RÁDIO",Beats FM Anos 70
+#EXTINF:-1 tvg-id="h-beats-fm-anos-70" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-anos-70.png" group-title="MÚSICA 24 HORAS",Beats FM Anos 70
 https://stm30.xcast.com.br:9880/stream
-#EXTINF:-1 tvg-id="h-beats-fm-anos-80" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-anos-80.png" group-title="RÁDIO",Beats FM Anos 80
+#EXTINF:-1 tvg-id="h-beats-fm-anos-80" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-anos-80.png" group-title="MÚSICA 24 HORAS",Beats FM Anos 80
 https://stm30.xcast.com.br:11914/stream
-#EXTINF:-1 tvg-id="h-beats-fm-anos-90" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-anos-90.png" group-title="RÁDIO",Beats FM Anos 90
+#EXTINF:-1 tvg-id="h-beats-fm-anos-90" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-anos-90.png" group-title="MÚSICA 24 HORAS",Beats FM Anos 90
 https://stm30.xcast.com.br:11912/stream
-#EXTINF:-1 tvg-id="h-beats-fm-anos-2000" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-anos-2000.png" group-title="RÁDIO",Beats FM Anos 2000
+#EXTINF:-1 tvg-id="h-beats-fm-anos-2000" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-anos-2000.png" group-title="MÚSICA 24 HORAS",Beats FM Anos 2000
 https://stm7.xcast.com.br:11022/stream
-#EXTINF:-1 tvg-id="h-beats-fm-anos-2010" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-anos-2010.png" group-title="RÁDIO",Beats FM Anos 2010
+#EXTINF:-1 tvg-id="h-beats-fm-anos-2010" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-anos-2010.png" group-title="MÚSICA 24 HORAS",Beats FM Anos 2010
 https://stm30.xcast.com.br:12740/stream
-#EXTINF:-1 tvg-id="h-beats-fm-dance-e-house" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-dance-e-house.png" group-title="RÁDIO",Beats FM Dance e House
+#EXTINF:-1 tvg-id="h-beats-fm-dance-e-house" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-dance-e-house.png" group-title="MÚSICA 24 HORAS",Beats FM Dance e House
 https://stm30.xcast.com.br:11950/stream
-#EXTINF:-1 tvg-id="h-beats-fm-rap-e-trap" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-rap-e-trap.png" group-title="RÁDIO",Beats FM Rap e Trap
+#EXTINF:-1 tvg-id="h-beats-fm-rap-e-trap" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-rap-e-trap.png" group-title="MÚSICA 24 HORAS",Beats FM Rap e Trap
 https://stm30.xcast.com.br:11964/stream
-#EXTINF:-1 tvg-id="h-beats-fm-reggae" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-reggae.png" group-title="RÁDIO",Beats FM Reggae
+#EXTINF:-1 tvg-id="h-beats-fm-reggae" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-reggae.png" group-title="MÚSICA 24 HORAS",Beats FM Reggae
 https://stm30.xcast.com.br:12750/stream
-#EXTINF:-1 tvg-id="h-beats-fm-bossa-e-jazz" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-bossa-e-jazz.png" group-title="RÁDIO",Beats FM Bossa e Jazz
+#EXTINF:-1 tvg-id="h-beats-fm-bossa-e-jazz" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-bossa-e-jazz.png" group-title="MÚSICA 24 HORAS",Beats FM Bossa e Jazz
 https://stm30.xcast.com.br:12756/stream
-#EXTINF:-1 tvg-id="h-beats-fm-acustico" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-acustico.png" group-title="RÁDIO",Beats FM Acústico
+#EXTINF:-1 tvg-id="h-beats-fm-acustico" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-acustico.png" group-title="MÚSICA 24 HORAS",Beats FM Acústico
 https://stm30.xcast.com.br:11924/stream
-#EXTINF:-1 tvg-id="h-beats-fm-latino" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-latino.png" group-title="RÁDIO",Beats FM Latino
+#EXTINF:-1 tvg-id="h-beats-fm-latino" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-latino.png" group-title="MÚSICA 24 HORAS",Beats FM Latino
 https://stm30.xcast.com.br:12754/stream
-#EXTINF:-1 tvg-id="h-beats-fm-louvor-em-ingles" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-louvor-em-ingles.png" group-title="RÁDIO",Beats FM Louvor em Inglês
+#EXTINF:-1 tvg-id="h-beats-fm-louvor-em-ingles" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-louvor-em-ingles.png" group-title="MÚSICA 24 HORAS",Beats FM Louvor em Inglês
 https://stm9.xcast.com.br:9602/stream
-#EXTINF:-1 tvg-id="h-beats-fm-lo-fi-instrumental" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-lo-fi-instrumental.png" group-title="RÁDIO",Beats FM Lo-Fi Instrumental
+#EXTINF:-1 tvg-id="h-beats-fm-lo-fi-instrumental" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-lo-fi-instrumental.png" group-title="MÚSICA 24 HORAS",Beats FM Lo-Fi Instrumental
 https://stm30.xcast.com.br:11932/stream
-#EXTINF:-1 tvg-id="h-beats-fm-k-pop" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-k-pop.png" group-title="RÁDIO",Beats FM K-Pop
+#EXTINF:-1 tvg-id="h-beats-fm-k-pop" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-beats-fm-k-pop.png" group-title="MÚSICA 24 HORAS",Beats FM K-Pop
 https://stm30.xcast.com.br:11966/stream
-#EXTINF:-1 tvg-id="h-radio-cidade-classic-rock" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-cidade-classic-rock.png" group-title="RÁDIO",Rádio Cidade Classic Rock
+#EXTINF:-1 tvg-id="h-radio-cidade-classic-rock" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-cidade-classic-rock.png" group-title="MÚSICA 24 HORAS",Rádio Cidade Classic Rock
 https://playerservices.streamtheworld.com/api/livestream-redirect/CLASSICROCK_S01AAC_64.aac
-#EXTINF:-1 tvg-id="h-radio-cidade-drop-80" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-cidade-drop-80.png" group-title="RÁDIO",Rádio Cidade Drop 80
+#EXTINF:-1 tvg-id="h-radio-cidade-drop-80" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-cidade-drop-80.png" group-title="MÚSICA 24 HORAS",Rádio Cidade Drop 80
 https://playerservices.streamtheworld.com/api/livestream-redirect/DROP80_S01AAC.aac
-#EXTINF:-1 tvg-id="h-radio-cidade-stereo-zero" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-cidade-stereo-zero.png" group-title="RÁDIO",Rádio Cidade Stereo Zero
+#EXTINF:-1 tvg-id="h-radio-cidade-stereo-zero" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-cidade-stereo-zero.png" group-title="MÚSICA 24 HORAS",Rádio Cidade Stereo Zero
 https://playerservices.streamtheworld.com/api/livestream-redirect/STEREOZERO_S01AAC.aac
-#EXTINF:-1 tvg-id="h-classic-pan" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-classic-pan.png" group-title="RÁDIO",Classic Pan
+#EXTINF:-1 tvg-id="h-classic-pan" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-classic-pan.png" group-title="MÚSICA 24 HORAS",Classic Pan
 https://stream.zeno.fm/rtk4pzcome3vv
-#EXTINF:-1 tvg-id="h-alpha-mpb" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-alpha-mpb.png" group-title="RÁDIO",Alpha MPB
+#EXTINF:-1 tvg-id="h-alpha-mpb" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-alpha-mpb.png" group-title="MÚSICA 24 HORAS",Alpha MPB
 https://playerservices.streamtheworld.com/api/livestream-redirect/ALPHAMPBAAC.aac
-#EXTINF:-1 tvg-id="h-metropolitana-pop" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-metropolitana-pop.png" group-title="RÁDIO",Metropolitana Pop
+#EXTINF:-1 tvg-id="h-metropolitana-pop" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-metropolitana-pop.png" group-title="MÚSICA 24 HORAS",Metropolitana Pop
 https://ice.fabricahost.com.br/metrosppop
-#EXTINF:-1 tvg-id="h-metropolitana-light" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-metropolitana-light.png" group-title="RÁDIO",Metropolitana Light
+#EXTINF:-1 tvg-id="h-metropolitana-light" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-metropolitana-light.png" group-title="MÚSICA 24 HORAS",Metropolitana Light
 https://ice.fabricahost.com.br/metropolitanasplight
-#EXTINF:-1 tvg-id="h-metropolitana-mpb" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-metropolitana-mpb.png" group-title="RÁDIO",Metropolitana MPB
+#EXTINF:-1 tvg-id="h-metropolitana-mpb" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-metropolitana-mpb.png" group-title="MÚSICA 24 HORAS",Metropolitana MPB
 https://ice.fabricahost.com.br/metropolitanampb
-#EXTINF:-1 tvg-id="h-metropolitana-sertanejo" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-metropolitana-sertanejo.png" group-title="RÁDIO",Metropolitana Sertanejo
+#EXTINF:-1 tvg-id="h-metropolitana-sertanejo" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-metropolitana-sertanejo.png" group-title="MÚSICA 24 HORAS",Metropolitana Sertanejo
 https://ice.fabricahost.com.br/metrospsertanejo
-#EXTINF:-1 tvg-id="h-sertaneja-106-7" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-sertaneja-106-7.png" group-title="RÁDIO",Sertaneja 106.7
+#EXTINF:-1 tvg-id="h-sertaneja-106-7" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-sertaneja-106-7.png" group-title="MÚSICA 24 HORAS",Sertaneja 106.7
 https://sc4s.cdn.upx.com:8067/stream
-#EXTINF:-1 tvg-id="h-radio-modao-de-viola" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-modao-de-viola.png" group-title="RÁDIO",Rádio Modão de Viola
+#EXTINF:-1 tvg-id="h-radio-modao-de-viola" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-modao-de-viola.png" group-title="MÚSICA 24 HORAS",Rádio Modão de Viola
 https://stm12.xcast.com.br:9256/stream
-#EXTINF:-1 tvg-id="h-radio-cafe-viola" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-cafe-viola.png" group-title="RÁDIO",Rádio Café Viola
+#EXTINF:-1 tvg-id="h-radio-cafe-viola" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-cafe-viola.png" group-title="MÚSICA 24 HORAS",Rádio Café Viola
 https://stm6.xcast.com.br:9328/;
-#EXTINF:-1 tvg-id="h-viola-viva-caipira" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-viola-viva-caipira.png" group-title="RÁDIO",Viola Viva Caipira
+#EXTINF:-1 tvg-id="h-viola-viva-caipira" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-viola-viva-caipira.png" group-title="MÚSICA 24 HORAS",Viola Viva Caipira
 https://centova.euroti.com.br:20055/stream
-#EXTINF:-1 tvg-id="h-radio-buteco-sertanejo" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-buteco-sertanejo.png" group-title="RÁDIO",Rádio Buteco Sertanejo
+#EXTINF:-1 tvg-id="h-radio-buteco-sertanejo" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-buteco-sertanejo.png" group-title="MÚSICA 24 HORAS",Rádio Buteco Sertanejo
 https://stream.zeno.fm/6kumndewqbruv
-#EXTINF:-1 tvg-id="h-liga-samba" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-liga-samba.png" group-title="RÁDIO",Liga Samba
+#EXTINF:-1 tvg-id="h-liga-samba" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-liga-samba.png" group-title="MÚSICA 24 HORAS",Liga Samba
 https://srv1.braudio.com.br:7308/;
-#EXTINF:-1 tvg-id="h-geracao-samba-e-pagode" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-geracao-samba-e-pagode.png" group-title="RÁDIO",Geração Samba e Pagode
+#EXTINF:-1 tvg-id="h-geracao-samba-e-pagode" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-geracao-samba-e-pagode.png" group-title="MÚSICA 24 HORAS",Geração Samba e Pagode
 https://stream.geracaoradios.com.br/listen/samba/radio
-#EXTINF:-1 tvg-id="h-radio-brasil-forro" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-brasil-forro.png" group-title="RÁDIO",Rádio Brasil Forró
+#EXTINF:-1 tvg-id="h-radio-brasil-forro" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-brasil-forro.png" group-title="MÚSICA 24 HORAS",Rádio Brasil Forró
 https://stm10.xcast.com.br:9296/stream
-#EXTINF:-1 tvg-id="h-radio-forro-brega" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-forro-brega.png" group-title="RÁDIO",Rádio Forró Brega
+#EXTINF:-1 tvg-id="h-radio-forro-brega" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-forro-brega.png" group-title="MÚSICA 24 HORAS",Rádio Forró Brega
 https://stream.zeno.fm/38zc8xggntzuv
-#EXTINF:-1 tvg-id="h-axe-bahia" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-axe-bahia.png" group-title="RÁDIO",Axé Bahia
+#EXTINF:-1 tvg-id="h-axe-bahia" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-axe-bahia.png" group-title="MÚSICA 24 HORAS",Axé Bahia
 https://stream.zenolive.com/6w9t0g80g3quv
-#EXTINF:-1 tvg-id="h-radio-batuta-mpb" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-batuta-mpb.png" group-title="RÁDIO",Rádio Batuta MPB
+#EXTINF:-1 tvg-id="h-radio-batuta-mpb" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-batuta-mpb.png" group-title="MÚSICA 24 HORAS",Rádio Batuta MPB
 https://radioims.out.airtime.pro:8000/radioims_a
-#EXTINF:-1 tvg-id="h-bossa-jazz-brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-bossa-jazz-brasil.png" group-title="RÁDIO",Bossa Jazz Brasil
+#EXTINF:-1 tvg-id="h-bossa-jazz-brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-bossa-jazz-brasil.png" group-title="MÚSICA 24 HORAS",Bossa Jazz Brasil
 https://centova5.transmissaodigital.com:20104/live
-#EXTINF:-1 tvg-id="h-radio-roberto-carlos" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-roberto-carlos.png" group-title="RÁDIO",Rádio Roberto Carlos
+#EXTINF:-1 tvg-id="h-radio-roberto-carlos" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-roberto-carlos.png" group-title="MÚSICA 24 HORAS",Rádio Roberto Carlos
 https://stream.zeno.fm/erbpkq1cz55vv
-#EXTINF:-1 tvg-id="h-80-hits-brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-80-hits-brasil.png" group-title="RÁDIO",80 Hits Brasil
+#EXTINF:-1 tvg-id="h-80-hits-brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-80-hits-brasil.png" group-title="MÚSICA 24 HORAS",80 Hits Brasil
 https://stm5.painelcast.com:7662/stream
-#EXTINF:-1 tvg-id="h-radio-studio-flashback" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-studio-flashback.png" group-title="RÁDIO",Rádio Studio Flashback
+#EXTINF:-1 tvg-id="h-radio-studio-flashback" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-studio-flashback.png" group-title="MÚSICA 24 HORAS",Rádio Studio Flashback
 https://stream.zeno.fm/6gv76f1xruquv
-#EXTINF:-1 tvg-id="h-flash-hits" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-flash-hits.png" group-title="RÁDIO",Flash Hits
+#EXTINF:-1 tvg-id="h-flash-hits" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-flash-hits.png" group-title="MÚSICA 24 HORAS",Flash Hits
 https://radio.flashhits.com.br/mp3
-#EXTINF:-1 tvg-id="h-adoro-flashback" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-adoro-flashback.png" group-title="RÁDIO",Adoro Flashback
+#EXTINF:-1 tvg-id="h-adoro-flashback" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-adoro-flashback.png" group-title="MÚSICA 24 HORAS",Adoro Flashback
 https://server01.ouvir.radio.br:8018/stream
-#EXTINF:-1 tvg-id="h-bons-tempos-fm" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-bons-tempos-fm.png" group-title="RÁDIO",Bons Tempos FM
+#EXTINF:-1 tvg-id="h-bons-tempos-fm" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-bons-tempos-fm.png" group-title="MÚSICA 24 HORAS",Bons Tempos FM
 https://server02.ouvir.radio.br:8050/stream
-#EXTINF:-1 tvg-id="h-maquina-do-tempo-internacional" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-maquina-do-tempo-internacional.png" group-title="RÁDIO",Máquina do Tempo Internacional
+#EXTINF:-1 tvg-id="h-maquina-do-tempo-internacional" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-maquina-do-tempo-internacional.png" group-title="MÚSICA 24 HORAS",Máquina do Tempo Internacional
 https://servidor28.brlogic.com:8212/live
-#EXTINF:-1 tvg-id="h-maquina-do-tempo-mpb-brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-maquina-do-tempo-mpb-brasil.png" group-title="RÁDIO",Máquina do Tempo MPB Brasil
+#EXTINF:-1 tvg-id="h-maquina-do-tempo-mpb-brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-maquina-do-tempo-mpb-brasil.png" group-title="MÚSICA 24 HORAS",Máquina do Tempo MPB Brasil
 https://servidor28.brlogic.com:8032/live
-#EXTINF:-1 tvg-id="h-lovetimes-romanticas" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-lovetimes-romanticas.png" group-title="RÁDIO",Lovetimes - Românticas
+#EXTINF:-1 tvg-id="h-lovetimes-romanticas" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-lovetimes-romanticas.png" group-title="MÚSICA 24 HORAS",Lovetimes - Românticas
 https://c15.radioboss.fm:8152/stream
-#EXTINF:-1 tvg-id="h-radio-dance-anos-90" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-dance-anos-90.png" group-title="RÁDIO",Rádio Dance Anos 90
+#EXTINF:-1 tvg-id="h-radio-dance-anos-90" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-dance-anos-90.png" group-title="MÚSICA 24 HORAS",Rádio Dance Anos 90
 https://stream.zeno.fm/zx9h2b61u8quv
-#EXTINF:-1 tvg-id="h-eurodance-90-s-best" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-eurodance-90-s-best.png" group-title="RÁDIO",Eurodance 90's Best
+#EXTINF:-1 tvg-id="h-eurodance-90-s-best" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-eurodance-90-s-best.png" group-title="MÚSICA 24 HORAS",Eurodance 90's Best
 https://stream.zeno.fm/pdgmg8eu8k0uv
-#EXTINF:-1 tvg-id="h-radio-dance-anos-2000" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-dance-anos-2000.png" group-title="RÁDIO",Rádio Dance Anos 2000
+#EXTINF:-1 tvg-id="h-radio-dance-anos-2000" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-dance-anos-2000.png" group-title="MÚSICA 24 HORAS",Rádio Dance Anos 2000
 https://cloud1.cdnseguro.com:2190/;
-#EXTINF:-1 tvg-id="h-top-funk" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-top-funk.png" group-title="RÁDIO",Top Funk
+#EXTINF:-1 tvg-id="h-top-funk" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-top-funk.png" group-title="MÚSICA 24 HORAS",Top Funk
 https://stream.zeno.fm/k9gy85cgwy8uv
-#EXTINF:-1 tvg-id="h-radio-rap-brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-rap-brasil.png" group-title="RÁDIO",Rádio Rap Brasil
+#EXTINF:-1 tvg-id="h-radio-rap-brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-rap-brasil.png" group-title="MÚSICA 24 HORAS",Rádio Rap Brasil
 https://stream.zeno.fm/7c83b37e32quv
-#EXTINF:-1 tvg-id="h-br-the-classic-rock" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-br-the-classic-rock.png" group-title="RÁDIO",BR The Classic Rock
+#EXTINF:-1 tvg-id="h-br-the-classic-rock" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-br-the-classic-rock.png" group-title="MÚSICA 24 HORAS",BR The Classic Rock
 https://stream.zeno.fm/nbq1aq62gd0uv
-#EXTINF:-1 tvg-id="h-radio-rock-light" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-rock-light.png" group-title="RÁDIO",Rádio Rock Light
+#EXTINF:-1 tvg-id="h-radio-rock-light" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-rock-light.png" group-title="MÚSICA 24 HORAS",Rádio Rock Light
 https://stm1.stmsrv.com:8292/stream
-#EXTINF:-1 tvg-id="h-metal-zone-radio" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-metal-zone-radio.png" group-title="RÁDIO",Metal Zone Radio
+#EXTINF:-1 tvg-id="h-metal-zone-radio" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-metal-zone-radio.png" group-title="MÚSICA 24 HORAS",Metal Zone Radio
 https://srv8.ipstm.net:32224/stream
-#EXTINF:-1 tvg-id="h-planeta-reggae" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-planeta-reggae.png" group-title="RÁDIO",Planeta Reggae
+#EXTINF:-1 tvg-id="h-planeta-reggae" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-planeta-reggae.png" group-title="MÚSICA 24 HORAS",Planeta Reggae
 https://stream3.svrdedicado.org:8302/stream
-#EXTINF:-1 tvg-id="h-radio-reggae-brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-reggae-brasil.png" group-title="RÁDIO",Rádio Reggae Brasil
+#EXTINF:-1 tvg-id="h-radio-reggae-brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-reggae-brasil.png" group-title="MÚSICA 24 HORAS",Rádio Reggae Brasil
 https://casthttps.suaradionanet.net/13805/stream
-#EXTINF:-1 tvg-id="h-smooth-jazz-lounge" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-smooth-jazz-lounge.png" group-title="RÁDIO",Smooth Jazz Lounge
+#EXTINF:-1 tvg-id="h-smooth-jazz-lounge" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-smooth-jazz-lounge.png" group-title="MÚSICA 24 HORAS",Smooth Jazz Lounge
 https://radio4.vip-radios.fm:18060/stream-128kmp3-SmoothJazzLounge
-#EXTINF:-1 tvg-id="h-smooth-jazz-brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-smooth-jazz-brasil.png" group-title="RÁDIO",Smooth Jazz Brasil
+#EXTINF:-1 tvg-id="h-smooth-jazz-brasil" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-smooth-jazz-brasil.png" group-title="MÚSICA 24 HORAS",Smooth Jazz Brasil
 https://sc4s.cdn.upx.com:8176/stream
-#EXTINF:-1 tvg-id="h-gold-classic" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-gold-classic.png" group-title="RÁDIO",Gold Classic
+#EXTINF:-1 tvg-id="h-gold-classic" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-gold-classic.png" group-title="MÚSICA 24 HORAS",Gold Classic
 https://centova2.svdns.com.br:20009/stream
-#EXTINF:-1 tvg-id="h-gold-instrumental" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-gold-instrumental.png" group-title="RÁDIO",Gold Instrumental
+#EXTINF:-1 tvg-id="h-gold-instrumental" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-gold-instrumental.png" group-title="MÚSICA 24 HORAS",Gold Instrumental
 https://centova2.svdns.com.br:20038/stream
-#EXTINF:-1 tvg-id="h-radio-gospel-kids" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-gospel-kids.png" group-title="RÁDIO",Rádio Gospel Kids
+#EXTINF:-1 tvg-id="h-radio-gospel-kids" tvg-logo="https://raw.githubusercontent.com/hermens16/guia/logos/n-radio-gospel-kids.png" group-title="MÚSICA 24 HORAS",Rádio Gospel Kids
 https://radiosnet.site/stream/radiogospelkids
 #EXTINF:-1 tvg-id="h-foz-do-iguacu-ponte-da-amizade-pr" tvg-name="Foz do Iguaçu: Ponte da Amizade - PR" tvg-logo="https://raw.githubusercontent.com/googlefonts/noto-emoji/v2.038/png/512/emoji_u1f3d9.png" group-title="CÂMERAS AO VIVO",Foz do Iguaçu: Ponte da Amizade - PR
 https://5b33b873179a2.streamlock.net:1443/camerapontefoz/camerapontefoz.stream/chunklist.m3u8
