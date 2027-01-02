@@ -1,0 +1,247 @@
+fonte R 343 canais
+fonte M 610 canais
+fonte P 319 canais
+fonte V 157 canais
+fonte C 164 canais
+fonte L 229 canais
+fonte T 2666 canais
+fonte K 101 canais
+fonte I 206 canais
+fonte J 20 canais
+fonte S 64 canais
+fonte G 357 canais
+fonte U 432 canais
+fonte N 176 canais
+fonte D 224 canais
+fonte X 380 canais
+fonte A 131 canais
+fonte Y 7 canais
+site h-tv-mais-pet: KeyError 284
+site h-tv-grande-natal-rn: KeyError 61
+site h-tv-beltrao-pr: URLError <urlopen error [Errno 101] Network is unreachable>
+site h-primer-tv-sc: URLError <urlopen error timed out>
+site h-tv-mais-brasil-sp: URLError <urlopen error [Errno 101] Network is unreachable>
+site h-tv-pantanal-ms: HTTPError HTTP Error 403: Forbidden
+site h-tvcom-maceio-al: URLError <urlopen error [Errno 101] Network is unreachable>
+site h-tv-j-sid-ba: ValueError grade vazia
+site h-rede-impacto-gospel-tv: URLError <urlopen error timed out>
+site h-q-tal-channel 60 programas
+site h-rede-mais-familia 115 programas
+site h-tv-marchetti 21 programas
+site h-tv-nova-nordeste-pe 82 programas
+site h-adesso-tv-rs 109 programas
+site h-tv-mais-pet 150 programas
+site h-tv-grande-natal-rn 12 programas
+site h-gazeta-sp 67 programas
+site h-tv-brasil-central-go 116 programas
+site h-tv-beltrao-pr 30 programas
+site h-xsports 92 programas
+site h-reisen-clube-tv-sc 144 programas
+site h-tv-imaculada 223 programas
+site h-tv-terceiro-anjo 73 programas
+site h-santuario-de-aparecida 34 programas
+site h-aparecida-104-3-fm-sp 102 programas
+site h-ag-tv-rs 62 programas
+site h-masper-tv-rs 360 programas
+site h-primer-tv-sc 128 programas
+site h-tv-mais-brasil-sp 85 programas
+site h-tv-sao-raimundo-pi 39 programas
+site h-caravana-play 116 programas
+site h-rede-sdp-tv 165 programas
+site h-cidade-104-9-fm-jequie-ba 58 programas
+site h-tv-pantanal-ms 22 programas
+site h-tvcom-maceio-al 74 programas
+site h-tv-j-sid-ba 66 programas
+site h-astral-tv-sp 52 programas
+site h-tv-boqueirao-ce 18 programas
+site 65a6818c7bdc8d0008457b21 53 programas
+site h-xtreme-tv 72 programas
+site h-vrt-channel-sp 26 programas
+site h-conectv-brasil-sp 82 programas
+site h-tv-marajoara-pa 71 programas
+site h-vv8-tv-sp 94 programas
+site h-tv-ondas-play-rj 24 programas
+site h-catve-pr 177 programas
+site h-tv-aldeia-rj 6 programas
+site h-istv 105 programas
+site h-tv-horizonte-mg 75 programas
+site h-cancao-nova-89-1-fm-sp 48 programas
+site h-itapoan-97-5-fm-salvador-ba 20 programas
+site h-radio-cultura-do-para-pa 55 programas
+site h-cultura-do-para-pa 28 programas
+site h-band-fm-sp 91 programas
+praca redebahia: 198 programas
+praca al/asa-branca-alagoas: 217 programas
+praca tvverdesmares: 221 programas
+praca ma/tvmirante: 217 programas
+praca tvcabobranco: 218 programas
+praca pe/tvgranderio: 0 programas
+praca globonordeste: 217 programas
+praca pi/redeclube: 218 programas
+praca se/tvsergipe: 0 programas
+praca globobrasilia: 223 programas
+praca tvanhanguera/goias: 219 programas
+praca tvanhanguera/tocantins: 217 programas
+praca tvcentroamerica: 224 programas
+praca tvmorena: 228 programas
+praca redeamazonica/acre: 218 programas
+praca redeamazonica/amapa: 84 programas
+praca redeamazonica/amazonas: 225 programas
+praca redeamazonica/rondonia: 84 programas
+praca pa/tvliberal FALHOU: IncompleteRead IncompleteRead(2215168 bytes read): 0 programas
+praca sao-paulo: 225 programas
+praca sp/tvtem/bauru: 221 programas
+praca sp/tvtem/sorocaba-e-regiao: 221 programas
+praca sp/tvtem/sao-jose-do-rio-preto: 221 programas
+praca sp/tvtribuna: 230 programas
+praca sp/tvvanguarda: 223 programas
+praca sp/eptv/campinas-e-regiao: 106 programas
+praca sp/eptv/sao-carlos-regiao: 105 programas
+praca sp/eptv/ribeirao-preto-franca: 70 programas
+praca rio: 223 programas
+praca rj/tvriosul: 217 programas
+praca rj/intertvrj: 225 programas
+praca rn/intertvrn/natal: 219 programas
+praca mg/intertvmg: 220 programas
+praca globominas: 196 programas
+praca mg/tvintegracao/juiz-de-fora: 207 programas
+praca mg/tvintegracao: 207 programas
+praca mg/tvintegracao/araxa: 207 programas
+praca tvgazetaes: 217 programas
+praca rpc/ponta-grossa: 195 programas
+praca rpc/foz-do-iguacu: 195 programas
+praca rpc/noroeste: 195 programas
+praca rpc: 196 programas
+praca sc/nsctv: 220 programas
+praca rs/rbstvrs: 240 programas
+praca 6790065de29d84a86b893aa8: 110 programas
+praca 6790030ce29d84a86b893a7c: 118 programas
+praca 6734ed3d65652641b01d3938: 120 programas
+praca 67900440e29d84a86b893a8c: 111 programas
+praca 679004fee29d84a86b893a96: 121 programas
+praca 679005c1e29d84a86b893aa2: 116 programas
+praca 6790057be29d84a86b893a9e: 113 programas
+praca 679005a4e29d84a86b893aa0: 112 programas
+praca 6790063fe29d84a86b893aa6: 108 programas
+praca 67900352e29d84a86b893a7e: 119 programas
+praca 6790046de29d84a86b893a8e: 109 programas
+praca 679004a2e29d84a86b893a91: 115 programas
+radio h-mec-fm-99-3-rio-de-janeiro-rj: ok
+radio h-radio-mec-am-rio-de-janeiro-rj: ok
+radio h-radio-nacional-rio-de-janeiro-rj: ok
+radio h-nacional-fm-96-1-brasilia-df: ok
+radio h-radio-nacional-am-brasilia-df: ok
+radio h-radio-nacional-da-amazonia-df: ok
+jogos jogos-hoje: {'disney+': 13, 'cazetv': 10, 'sportynet': 2}
+jogos jogos-amanha: {'disney+': 7, 'cazetv': 9, 'sportynet': 1}
+mundo: 275 canais com grade
+extra CAN ca.xml.gz +22
+extra EUA us.xml.gz +150
+extra AUS au.xml.gz +13
+extra GBR gb.xml.gz +74
+extra CAN ca.xml.gz +1
+extra EUA us.xml.gz +37
+extra CAN LG_Channels_CA.xml +1
+extra GBR gb.xml.gz +7
+extra EUA LG_Channels_US.xml +9
+extra GBR LG_Channels_GB.xml +1
+extra AUS epg.xml.gz +1
+extra EUA all.xml.gz +12
+extra CAN epg_ripper_CA2.xml.gz +5
+extra NZL nz.xml.gz +4
+extra MEX mx.xml.gz +2
+extra GBR UK_guide.xml.gz +6
+extra NZL epg.xml.gz +1
+extra EUA US_guide.xml.gz +6
+extra ESP es.xml.gz +13
+extra GBR epg_ripper_UK1.xml.gz +1
+extra FRA fr.xml.gz +12
+extra ESP LG_Channels_ES.xml +3
+extra FRA fr.xml.gz +5
+extra MEX Latino_guide.xml.gz +6
+extra EUA FreeTV_guide.xml.gz +1
+extra FRA LG_Channels_FR.xml +4
+extra ESP epg_ripper_ES1.xml.gz +11
+extra ITA it.xml.gz +20
+extra ITA ['Plex', 'it.xml.gz'] sem resposta: HTTPError 404
+extra ALE de.xml.gz +17
+extra ALE ['Plex', 'de.xml.gz'] sem resposta: HTTPError 404
+extra ITA LG_Channels_IT.xml +2
+extra FRA epg_ripper_FR1.xml.gz +8
+extra ALE LG_Channels_DE.xml +4
+extra AUT at.xml.gz +1
+extra EUA epg_ripper_US2.xml.gz +6
+extra AUT ['Plex', 'at.xml.gz'] sem resposta: HTTPError 404
+extra ITA epg_ripper_IT1.xml.gz +7
+extra SUI ch.xml.gz +1
+extra SUI ['Plex', 'ch.xml.gz'] sem resposta: HTTPError 404
+extra ALE epg_ripper_DE1.xml.gz +2
+extra AUT epg_ripper_AT1.xml.gz +2
+extra ARG epg_ripper_AR1.xml.gz +1
+extra CHI epg_ripper_CL1.xml.gz +1
+extra SUI epg_ripper_CH1.xml.gz +2
+extra PER epg_ripper_PE1.xml.gz +2
+extra POR epg_ripper_PT1.xml.gz +5
+extra POL LG_Channels_PL.xml +1
+extra HOL LG_Channels_NL.xml +1
+extra HOL epg_ripper_NL1.xml.gz +9
+extra SUE LG_Channels_SE.xml +1
+extra DIN LG_Channels_DK.xml +1
+extra POL epg_ripper_PL1.xml.gz +10
+extra FIN LG_Channels_FI.xml +3
+extra DIN epg_ripper_DK1.xml.gz +1
+extra FIN epg_ripper_FI1.xml.gz +1
+extra IND in.xml.gz +18
+extra IRL epg_ripper_IE1.xml.gz +1
+extra IND ['Plex', 'in.xml.gz'] sem resposta: HTTPError 404
+extra COR ['Plex', 'kr.xml.gz'] sem resposta: HTTPError 404
+extra IND LG_Channels_IN.xml +2
+extra EAU LG_Channels_AE.xml +2
+extra COR epg_ripper_KR1.xml.gz +4
+extra TUR epg_ripper_TR1.xml.gz +8
+extra EAU epg_ripper_AE1.xml.gz +11
+extra IND epg_ripper_IN1.xml.gz +30
+extra IND epg_ripper_IN2.xml.gz +1
+extra GRE epg_ripper_GR1.xml.gz +16
+extra TUR epg_ripper_TR3.xml.gz +4
+extra IND epg_ripper_IN4.xml.gz +3
+extra HUN epg_ripper_HU1.xml.gz +2
+extra ROM epg_ripper_RO1.xml.gz +19
+extra ROM epg_ripper_RO2.xml.gz +1
+extra ESL epg_ripper_SK1.xml.gz +1
+extra CRO epg_ripper_HR1.xml.gz +3
+extra BIH epg_ripper_BA1.xml.gz +1
+extra BUL epg_ripper_BG1.xml.gz +1
+extra SER epg_ripper_RS1.xml.gz +9
+extra ALB epg_ripper_AL1.xml.gz +2
+extra MKD ['epgshare01', 'epg_ripper_MK1.xml.gz'] sem resposta: HTTPError 404
+extra RUS ['epgshare01', 'epg_ripper_RU1.xml.gz'] sem resposta: HTTPError 404
+extra EGI ['epgshare01', 'epg_ripper_EG1.xml.gz'] sem resposta: HTTPError 404
+extra SAU ['epgshare01', 'epg_ripper_SA1.xml.gz'] sem resposta: HTTPError 404
+extra UCR epg_ripper_UA1.xml.gz +1
+extra LIB ['epgshare01', 'epg_ripper_LB1.xml.gz'] sem resposta: HTTPError 404
+extra ISR epg_ripper_IL1.xml.gz +2
+extra CAT ['epgshare01', 'epg_ripper_QA1.xml.gz'] sem resposta: HTTPError 404
+extra TCH epg_ripper_CZ1.xml.gz +10
+extra FIL ['epgshare01', 'epg_ripper_PH1.xml.gz'] sem resposta: HTTPError 404
+extra INA epg_ripper_ID1.xml.gz +2
+extra PAQ ['epgshare01', 'epg_ripper_PK1.xml.gz'] sem resposta: HTTPError 404
+extra VIE epg_ripper_VN1.xml.gz +3
+extra FIL epg_ripper_PH2.xml.gz +1
+extra NIG epg_ripper_NG1.xml.gz +1
+extra RSA epg_ripper_ZA1.xml.gz +1
+extra CHP epg_ripper_CY1.xml.gz +1
+extra EST ['epgshare01', 'epg_ripper_EE1.xml.gz'] sem resposta: HTTPError 404
+extra LET epg_ripper_LV1.xml.gz +1
+extra MLT epg_ripper_MT1.xml.gz +1
+extra LIT epg_ripper_LT1.xml.gz +2
+extra HON ['epgshare01', 'epg_ripper_HN1.xml.gz'] sem resposta: HTTPError 404
+extra PAR ['epgshare01', 'epg_ripper_PY1.xml.gz'] sem resposta: HTTPError 404
+extra VEN ['epgshare01', 'epg_ripper_VE1.xml.gz'] sem resposta: HTTPError 404
+extra BOL ['epgshare01', 'epg_ripper_BO1.xml.gz'] sem resposta: HTTPError 404
+extra TWN ['epgshare01', 'epg_ripper_TW1.xml.gz'] sem resposta: HTTPError 404
+extra CHN ['epgshare01', 'epg_ripper_CN1.xml.gz'] sem resposta: HTTPError 404
+extra BRA epg_ripper_BR2.xml.gz +3
+ciclos: 43 canais | guia anterior completou 1027 canais
+programacao real: 3444 | avisos fixos: 2189
+eventos: 27 nomes atualizados
